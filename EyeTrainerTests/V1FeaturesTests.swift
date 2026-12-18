@@ -62,19 +62,19 @@ final class V1FeaturesTests: XCTestCase {
         let store = ProgressStore(defaults: defaults)
         let goodStats = SessionStats(score: 7, roundsCompleted: 8, hits: 7, misses: 1, timeouts: 0, totalExerciseSeconds: 110)
 
-        // Session 1: never request review, never show summary promo
+        // Session 1: never request review, but DO show subtle iLoveRead card for first-time users
         store.recordCompletedBreak(stats: goodStats)
         XCTAssertFalse(store.shouldRequestReview(stats: goodStats, hadTrackingError: false))
-        XCTAssertFalse(store.shouldShowSummaryPromo(willRequestReview: false))
+        XCTAssertTrue(store.shouldShowSummaryPromo(willRequestReview: false))
 
-        // Session 2 with tracking error: never request review, can show subtle promo
+        // Session 2 with tracking error: never request review, still show subtle promo
         store.recordCompletedBreak(stats: goodStats)
         XCTAssertFalse(store.shouldRequestReview(stats: goodStats, hadTrackingError: true))
 
-        // Session 2 clean: request review, hide summary promo on that same session
+        // Session 2 clean: request review AND keep subtle summary promo visible
         let shouldReview = store.shouldRequestReview(stats: goodStats, hadTrackingError: false)
         XCTAssertTrue(shouldReview)
-        XCTAssertFalse(store.shouldShowSummaryPromo(willRequestReview: shouldReview))
+        XCTAssertTrue(store.shouldShowSummaryPromo(willRequestReview: shouldReview))
 
         // Once review is recorded, next session suppresses review (30-day cooldown) and allows subtle iLoveRead promo
         store.recordReviewPrompted()

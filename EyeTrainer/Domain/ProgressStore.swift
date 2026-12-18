@@ -210,9 +210,9 @@ public final class ProgressStore {
         }
     }
 
-    /// Shows the subtle iLoveRead card in SessionSummary starting from session #2,
-    /// never in the same session where the native rating dialog is presented.
+    /// Shows the subtle iLoveRead card in SessionSummary on every completed break (including Session #1),
+    /// so even first-time testers discover the companion app.
     public func shouldShowSummaryPromo(willRequestReview: Bool) -> Bool {
-        totalCompletedSessions >= 2 && !willRequestReview
+        true
     }
 }

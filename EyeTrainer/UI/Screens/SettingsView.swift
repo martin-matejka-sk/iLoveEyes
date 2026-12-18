@@ -30,32 +30,40 @@ public struct SettingsView: View {
                         }
                         .pickerStyle(.segmented)
 
-                        HStack {
+                        VStack(alignment: .leading, spacing: 8) {
                             Text(L10n.t(.remindersWorkHours, lang: lang))
-                            Spacer()
-                            Picker("", selection: $settings.reminder.startHour) {
-                                ForEach(6..<22, id: \.self) { hour in
-                                    Text(String(format: "%02d:00", hour)).tag(hour)
-                                }
-                            }
-                            .labelsHidden()
-                            .tint(Theme.accent)
-                            .onChange(of: settings.reminder.startHour) { _, newStart in
-                                if settings.reminder.endHour <= newStart {
-                                    settings.reminder.endHour = min(23, newStart + 1)
-                                }
-                            }
 
-                            Text("–")
-                                .foregroundStyle(Theme.textSecondary)
-
-                            Picker("", selection: $settings.reminder.endHour) {
-                                ForEach(max(settings.reminder.startHour + 1, 7)..<24, id: \.self) { hour in
-                                    Text(String(format: "%02d:00", hour)).tag(hour)
+                            HStack(spacing: 12) {
+                                Picker("", selection: $settings.reminder.startHour) {
+                                    ForEach(6..<22, id: \.self) { hour in
+                                        Text(String(format: "%02d:00", hour)).tag(hour)
+                                    }
                                 }
+                                .labelsHidden()
+                                .pickerStyle(.menu)
+                                .fixedSize()
+                                .tint(Theme.accent)
+                                .onChange(of: settings.reminder.startHour) { _, newStart in
+                                    if settings.reminder.endHour <= newStart {
+                                        settings.reminder.endHour = min(23, newStart + 1)
+                                    }
+                                }
+
+                                Text("–")
+                                    .foregroundStyle(Theme.textSecondary)
+
+                                Picker("", selection: $settings.reminder.endHour) {
+                                    ForEach(max(settings.reminder.startHour + 1, 7)..<24, id: \.self) { hour in
+                                        Text(String(format: "%02d:00", hour)).tag(hour)
+                                    }
+                                }
+                                .labelsHidden()
+                                .pickerStyle(.menu)
+                                .fixedSize()
+                                .tint(Theme.accent)
+
+                                Spacer()
                             }
-                            .labelsHidden()
-                            .tint(Theme.accent)
                         }
 
                         Toggle(L10n.t(.remindersWeekdaysOnly, lang: lang), isOn: $settings.reminder.weekdaysOnly)

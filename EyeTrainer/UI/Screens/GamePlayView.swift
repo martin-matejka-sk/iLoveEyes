@@ -510,41 +510,56 @@ public struct GamePlayView: View {
             }
         }()
 
-        return VStack(spacing: 14) {
+        return VStack(spacing: 12) {
             Image(systemName: icon)
-                .font(.system(size: 56))
+                .font(.system(size: 50))
                 .foregroundStyle(accent)
 
             Text(title)
-                .font(.system(size: 40, weight: .heavy, design: .rounded))
+                .font(.system(size: 36, weight: .heavy, design: .rounded))
                 .foregroundStyle(Theme.textPrimary)
+                .minimumScaleFactor(0.8)
+                .lineLimit(1)
 
             Text(subtitle)
                 .font(.headline)
                 .foregroundStyle(Theme.textPrimary.opacity(0.92))
                 .multilineTextAlignment(.center)
+                .lineLimit(nil)
+                .fixedSize(horizontal: false, vertical: true)
 
             if let explanation = question.explanation, !explanation.isEmpty {
-                Label(explanation, systemImage: "lightbulb.fill")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Theme.accent)
-                    .multilineTextAlignment(.center)
-                    .padding(.horizontal, 16)
-                    .padding(.vertical, 10)
-                    .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
+                HStack(alignment: .top, spacing: 8) {
+                    Image(systemName: "lightbulb.fill")
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.accent)
+                        .padding(.top, 2)
+                    Text(explanation)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Theme.accent)
+                        .multilineTextAlignment(.leading)
+                        .lineLimit(nil)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(.horizontal, 14)
+                .padding(.vertical, 10)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Theme.surface, in: RoundedRectangle(cornerRadius: 12))
             }
 
             Text(question.text)
                 .font(.caption)
                 .foregroundStyle(Theme.textSecondary)
                 .multilineTextAlignment(.center)
+                .lineLimit(nil)
+                .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 2)
         }
-        .padding(.horizontal, 28)
-        .padding(.vertical, 28)
+        .padding(.horizontal, 22)
+        .padding(.vertical, 22)
         .frame(maxWidth: .infinity)
-        .background(Theme.background.opacity(0.86), in: RoundedRectangle(cornerRadius: 28))
-        .padding(.horizontal, 28)
+        .background(Theme.background.opacity(0.88), in: RoundedRectangle(cornerRadius: 28))
+        .padding(.horizontal, 22)
     }
 
     // MARK: - Head Alignment Guidance Overlay
