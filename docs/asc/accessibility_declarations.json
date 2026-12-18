@@ -1,0 +1,22 @@
+{
+  "app": "iLoveEyes",
+  "version": "1.0.0",
+  "appStoreConnectAccessibilityDeclarations": {
+    "voiceOver": false,
+    "voiceControl": false,
+    "largerText": true,
+    "darkInterface": true,
+    "differentiateWithoutColorAlone": true,
+    "sufficientContrast": true,
+    "reducedMotion": true,
+    "captions": false,
+    "audioDescriptions": false
+  },
+  "notesForASC": {
+    "darkInterface": "Native dark-first night-slate palette (#0B0F14) designed specifically to reduce glare and eye fatigue.",
+    "sufficientContrast": "Primary text (#EAF2F7) on dark slate (#0B0F14) exceeds WCAG AAA (>14:1); accent (#40C7C2) and result badges maintain high contrast.",
+    "differentiateWithoutColorAlone": "All quiz directions and outcomes pair color with large directional arrows, checkmarks/crosses, text labels, and optional haptics/audio.",
+    "largerText": "Uses SwiftUI Dynamic Type styles with multi-line wrapping (.fixedSize) across onboarding, quiz cards, and summary screens.",
+    "reducedMotion": "Gentle, non-flashing transitions; core gameplay remains fully functional with Reduce Motion enabled."
+  }
+}

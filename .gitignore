@@ -1,0 +1,23 @@
+# Secrets & Keys (NEVER commit)
+*.p8
+AuthKey_*.p8
+*.p12
+*.cer
+*.mobileprovision
+.env
+.env.*
+secrets/
+fastlane/report.xml
+
+# Xcode & Build Artifacts
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+.DS_Store

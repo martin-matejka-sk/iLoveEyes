@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iLoveEyes — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b0f14;
+      --surface: #151b23;
+      --text: #eaf2f7;
+      --muted: #94a6b8;
+      --accent: #40c7c2;
+      --green: #24b85c;
+      --border: rgba(64, 199, 194, 0.25);
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 18px 64px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 2rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.25rem; margin: 28px 0 10px; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .highlight {
+      background: var(--surface);
+      border: 1px solid rgba(36, 184, 92, 0.4);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    .highlight strong { color: var(--green); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy — iLoveEyes</h1>
+      <p class="meta">Effective date: December 2026 &bull; App Privacy Label: <strong>Data Not Collected</strong></p>
+    </header>
+
+    <div class="highlight">
+      <strong>100% On-Device Guarantee:</strong> iLoveEyes does not collect, store, transmit, or sell any personal data. All eye-gaze detection runs locally on your iPhone in real time. No video, photos, or face data ever leave your device.
+    </div>
+
+    <h2>1. TrueDepth Camera &amp; Face Data</h2>
+    <p>iLoveEyes uses Apple's ARKit and the front TrueDepth camera exclusively to enable hands-free eye-break trivia:</p>
+    <ul>
+      <li><strong>What data is read:</strong> Real-time horizontal eye-gaze direction (Left / Center / Right), blink state, and relative head-framing alignment angles during an active session.</li>
+      <li><strong>Purpose of use:</strong> Solely to detect whether you look far Left (NO) or far Right (YES) to answer quiz questions, and to automatically pause the session if your eyes are closed or out of camera range.</li>
+      <li><strong>Real-time RAM-only processing (0% storage):</strong> All TrueDepth frames and gaze values are processed strictly in volatile memory (RAM) on your iPhone and discarded immediately after each frame. iLoveEyes never records, captures, or saves video, images, 3D face meshes, or biometric identifiers to disk or iCloud.</li>
+      <li><strong>Zero third-party sharing (0% sharing):</strong> Face and gaze data are never transmitted over the network and never shared with the developer, analytics providers, or any third party.</li>
+    </ul>
+
+    <h2>2. Local Settings &amp; Progress</h2>
+    <p>Your preferences (selected language, quiz topics, daily break goal, calibration offsets, and local eye-break streak counts) are stored exclusively on your device using Apple's local <code>UserDefaults</code> storage. Deleting the app permanently removes all locally stored preferences and history.</p>
+
+    <h2>3. Local Break Reminders</h2>
+    <p>If you opt in to break reminders, iLoveEyes schedules local notifications directly on your iPhone using Apple's <code>UserNotifications</code> framework. No push-notification server or device token is used.</p>
+
+    <h2>4. Analytics, Tracking &amp; Advertising</h2>
+    <p>iLoveEyes contains <strong>no third-party analytics SDKs, no ad networks, and no cross-app tracking</strong>. The app includes a static, native link to our companion e-book reader app (<em>iLoveRead</em>) presented via Apple's built-in App Store sheet (<code>SKStoreProductViewController</code>).</p>
+
+    <h2>5. Non-Medical Wellness Disclaimer</h2>
+    <p>iLoveEyes is a general wellness and screen-break companion designed to encourage regular breaks from digital displays. It is not a medical device and does not diagnose, treat, cure, or prevent any medical or ocular condition.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact the developer via the Support link on the iLoveEyes App Store product page.</p>
+
+    <footer>
+      &copy; 2026 iLoveEyes. Built with privacy by design.
+    </footer>
+  </main>
+</body>
+</html>
