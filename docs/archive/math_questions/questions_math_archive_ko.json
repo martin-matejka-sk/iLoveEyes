@@ -1,0 +1,9038 @@
+[
+  {
+    "id": 4,
+    "text": "18 + 13은(는) 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "18 + 13 = 31"
+  },
+  {
+    "id": 5,
+    "text": "11 + 19은(는) 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 6,
+    "text": "30 − 11은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "30 − 11 = 19"
+  },
+  {
+    "id": 8,
+    "text": "28 − 10은(는) 19인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 − 10 = 18"
+  },
+  {
+    "id": 21,
+    "text": "23 − 10은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 28,
+    "text": "27 + 22은(는) 51인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "27 + 22 = 49"
+  },
+  {
+    "id": 30,
+    "text": "52 − 14은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "52 − 14 = 38"
+  },
+  {
+    "id": 40,
+    "text": "21 + 16은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "21 + 16 = 37"
+  },
+  {
+    "id": 53,
+    "text": "13 + 17은(는) 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 59,
+    "text": "36 − 14은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 63,
+    "text": "26 + 21은(는) 47인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 71,
+    "text": "29 − 12은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 72,
+    "text": "48 − 10은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "48 − 10 = 38"
+  },
+  {
+    "id": 73,
+    "text": "25 + 15은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 75,
+    "text": "18 + 12은(는) 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 76,
+    "text": "20 + 11은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "20 + 11 = 31"
+  },
+  {
+    "id": 85,
+    "text": "23 + 14은(는) 37인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 86,
+    "text": "26 + 10은(는) 35인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "26 + 10 = 36"
+  },
+  {
+    "id": 90,
+    "text": "28 + 20은(는) 46인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 + 20 = 48"
+  },
+  {
+    "id": 91,
+    "text": "38 − 15은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 95,
+    "text": "52 − 16은(는) 36인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 98,
+    "text": "50 − 13은(는) 35인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "50 − 13 = 37"
+  },
+  {
+    "id": 106,
+    "text": "29 + 20은(는) 46인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "29 + 20 = 49"
+  },
+  {
+    "id": 115,
+    "text": "16 + 17은(는) 33인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 116,
+    "text": "53 − 17은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "53 − 17 = 36"
+  },
+  {
+    "id": 123,
+    "text": "29 + 19은(는) 48인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 124,
+    "text": "28 − 12은(는) 13인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 − 12 = 16"
+  },
+  {
+    "id": 125,
+    "text": "13 + 21은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 126,
+    "text": "28 − 15은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 − 15 = 13"
+  },
+  {
+    "id": 130,
+    "text": "16 + 10은(는) 25인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "16 + 10 = 26"
+  },
+  {
+    "id": 133,
+    "text": "19 + 13은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 138,
+    "text": "27 + 12은(는) 37인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "27 + 12 = 39"
+  },
+  {
+    "id": 141,
+    "text": "26 + 18은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 148,
+    "text": "28 + 10은(는) 41인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 + 10 = 38"
+  },
+  {
+    "id": 157,
+    "text": "39 − 10은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 158,
+    "text": "12 + 20은(는) 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "12 + 20 = 32"
+  },
+  {
+    "id": 160,
+    "text": "41 − 12은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "41 − 12 = 29"
+  },
+  {
+    "id": 161,
+    "text": "29 + 18은(는) 47인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 166,
+    "text": "31 − 11은(는) 22인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "31 − 11 = 20"
+  },
+  {
+    "id": 183,
+    "text": "20 − 15은(는) 5인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 185,
+    "text": "26 + 12은(는) 38인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 186,
+    "text": "33 − 16은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "33 − 16 = 17"
+  },
+  {
+    "id": 187,
+    "text": "18 + 24은(는) 42인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 189,
+    "text": "46 − 14은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 190,
+    "text": "33 − 13은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "33 − 13 = 20"
+  },
+  {
+    "id": 194,
+    "text": "32 − 19은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "32 − 19 = 13"
+  },
+  {
+    "id": 195,
+    "text": "54 − 17은(는) 37인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 196,
+    "text": "14 + 24은(는) 37인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "14 + 24 = 38"
+  },
+  {
+    "id": 197,
+    "text": "47 − 12은(는) 35인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 203,
+    "text": "21 − 9은(는) 12인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 205,
+    "text": "10 + 9은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 208,
+    "text": "39 − 13은(는) 24인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "39 − 13 = 26"
+  },
+  {
+    "id": 211,
+    "text": "6 + 12은(는) 18인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 212,
+    "text": "28 + 13은(는) 39인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 + 13 = 41"
+  },
+  {
+    "id": 217,
+    "text": "9 + 18은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 218,
+    "text": "25 + 10은(는) 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "25 + 10 = 35"
+  },
+  {
+    "id": 221,
+    "text": "47 − 11은(는) 36인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 223,
+    "text": "11 + 18은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 225,
+    "text": "31 − 8은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 227,
+    "text": "17 − 4은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 231,
+    "text": "15 − 10은(는) 5인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 233,
+    "text": "16 + 22은(는) 38인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 236,
+    "text": "54 − 12은(는) 45인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "54 − 12 = 42"
+  },
+  {
+    "id": 240,
+    "text": "31 − 14은(는) 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "31 − 14 = 17"
+  },
+  {
+    "id": 245,
+    "text": "27 − 12은(는) 15인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 247,
+    "text": "46 − 19은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 251,
+    "text": "19 − 6은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 253,
+    "text": "10 + 7은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 255,
+    "text": "19 + 18은(는) 37인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 256,
+    "text": "27 + 13은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "27 + 13 = 40"
+  },
+  {
+    "id": 262,
+    "text": "38 − 18은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "38 − 18 = 20"
+  },
+  {
+    "id": 263,
+    "text": "30 − 14은(는) 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 271,
+    "text": "29 + 24은(는) 53인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 276,
+    "text": "30 − 15은(는) 14인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "30 − 15 = 15"
+  },
+  {
+    "id": 279,
+    "text": "18 + 4은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 280,
+    "text": "46 − 3은(는) 42인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "46 − 3 = 43"
+  },
+  {
+    "id": 281,
+    "text": "17 − 11은(는) 6인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 285,
+    "text": "15 + 8은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 286,
+    "text": "32 − 7은(는) 27인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "32 − 7 = 25"
+  },
+  {
+    "id": 295,
+    "text": "53 − 8은(는) 45인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 297,
+    "text": "10 + 24은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 298,
+    "text": "49 − 13은(는) 37인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "49 − 13 = 36"
+  },
+  {
+    "id": 299,
+    "text": "30 − 5은(는) 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 300,
+    "text": "20 + 4은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "20 + 4 = 24"
+  },
+  {
+    "id": 305,
+    "text": "18 + 22은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 308,
+    "text": "49 − 16은(는) 35인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "49 − 16 = 33"
+  },
+  {
+    "id": 310,
+    "text": "11 + 7은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "11 + 7 = 18"
+  },
+  {
+    "id": 313,
+    "text": "23 − 7은(는) 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 315,
+    "text": "26 − 4은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 316,
+    "text": "15 − 3은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "15 − 3 = 12"
+  },
+  {
+    "id": 318,
+    "text": "29 + 23은(는) 49인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "29 + 23 = 52"
+  },
+  {
+    "id": 321,
+    "text": "9 + 14은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 322,
+    "text": "20 + 10은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "20 + 10 = 30"
+  },
+  {
+    "id": 328,
+    "text": "48 − 9은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "48 − 9 = 39"
+  },
+  {
+    "id": 331,
+    "text": "14 + 10은(는) 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 335,
+    "text": "30 − 17은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 336,
+    "text": "18 + 18은(는) 39인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "18 + 18 = 36"
+  },
+  {
+    "id": 337,
+    "text": "34 − 18은(는) 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 338,
+    "text": "38 − 7은(는) 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "38 − 7 = 31"
+  },
+  {
+    "id": 343,
+    "text": "21 + 14은(는) 35인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 344,
+    "text": "10 + 8은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "10 + 8 = 18"
+  },
+  {
+    "id": 345,
+    "text": "49 − 10은(는) 39인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 347,
+    "text": "15 + 19은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 348,
+    "text": "54 − 4은(는) 53인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "54 − 4 = 50"
+  },
+  {
+    "id": 350,
+    "text": "9 + 12은(는) 23인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "9 + 12 = 21"
+  },
+  {
+    "id": 360,
+    "text": "44 − 18은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "44 − 18 = 26"
+  },
+  {
+    "id": 362,
+    "text": "12 + 16은(는) 30인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "12 + 16 = 28"
+  },
+  {
+    "id": 365,
+    "text": "18 + 15은(는) 33인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 366,
+    "text": "8 + 21은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "8 + 21 = 29"
+  },
+  {
+    "id": 367,
+    "text": "15 + 5은(는) 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 368,
+    "text": "15 + 23은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "15 + 23 = 38"
+  },
+  {
+    "id": 371,
+    "text": "45 − 6은(는) 39인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 373,
+    "text": "34 − 12은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 377,
+    "text": "37 − 16은(는) 21인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 380,
+    "text": "400의 25%는 110인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "25% × 400 = 100"
+  },
+  {
+    "id": 381,
+    "text": "7 + 18은(는) 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 383,
+    "text": "49 − 8은(는) 41인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 384,
+    "text": "23 − 11은(는) 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 − 11 = 12"
+  },
+  {
+    "id": 389,
+    "text": "16 + 5은(는) 21인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 392,
+    "text": "23 − 3은(는) 19인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 − 3 = 20"
+  },
+  {
+    "id": 395,
+    "text": "33 − 4은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 398,
+    "text": "12 + 8은(는) 22인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "12 + 8 = 20"
+  },
+  {
+    "id": 402,
+    "text": "23 + 20은(는) 41인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 + 20 = 43"
+  },
+  {
+    "id": 405,
+    "text": "5 + 12은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 406,
+    "text": "48 ÷ 6은(는) 10인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "48 ÷ 6 = 8"
+  },
+  {
+    "id": 408,
+    "text": "19 + 21은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "19 + 21 = 40"
+  },
+  {
+    "id": 409,
+    "text": "11 + 9은(는) 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 410,
+    "text": "21 + 4은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "21 + 4 = 25"
+  },
+  {
+    "id": 411,
+    "text": "32 − 18은(는) 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 412,
+    "text": "17 + 24은(는) 43인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "17 + 24 = 41"
+  },
+  {
+    "id": 413,
+    "text": "28 + 12은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 415,
+    "text": "21 + 19은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 417,
+    "text": "54 − 19은(는) 35인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 420,
+    "text": "6 + 24은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "6 + 24 = 30"
+  },
+  {
+    "id": 421,
+    "text": "32 − 14은(는) 18인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 422,
+    "text": "6 + 21은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "6 + 21 = 27"
+  },
+  {
+    "id": 423,
+    "text": "18 − 13은(는) 5인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 426,
+    "text": "25 − 3은(는) 19인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "25 − 3 = 22"
+  },
+  {
+    "id": 428,
+    "text": "50 − 4은(는) 47인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "50 − 4 = 46"
+  },
+  {
+    "id": 430,
+    "text": "22 + 8은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "22 + 8 = 30"
+  },
+  {
+    "id": 434,
+    "text": "24 + 5은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 + 5 = 29"
+  },
+  {
+    "id": 435,
+    "text": "27 + 7은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 438,
+    "text": "42 − 4은(는) 37인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "42 − 4 = 38"
+  },
+  {
+    "id": 440,
+    "text": "31 − 10은(는) 22인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "31 − 10 = 21"
+  },
+  {
+    "id": 444,
+    "text": "22 + 15은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "22 + 15 = 37"
+  },
+  {
+    "id": 448,
+    "text": "22 − 17은(는) 3인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "22 − 17 = 5"
+  },
+  {
+    "id": 455,
+    "text": "26 + 17은(는) 43인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 457,
+    "text": "29 − 7은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 460,
+    "text": "17 + 12은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "17 + 12 = 29"
+  },
+  {
+    "id": 464,
+    "text": "10 + 21은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "10 + 21 = 31"
+  },
+  {
+    "id": 467,
+    "text": "17 + 9은(는) 26인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 469,
+    "text": "14 + 12은(는) 26인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 470,
+    "text": "14 + 22은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "14 + 22 = 36"
+  },
+  {
+    "id": 473,
+    "text": "25 + 4은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 474,
+    "text": "36 ÷ 4은(는) 10인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "36 ÷ 4 = 9"
+  },
+  {
+    "id": 475,
+    "text": "9 + 17은(는) 26인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 478,
+    "text": "51 − 5은(는) 49인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "51 − 5 = 46"
+  },
+  {
+    "id": 479,
+    "text": "52 − 10은(는) 42인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 480,
+    "text": "24 + 21은(는) 47인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 + 21 = 45"
+  },
+  {
+    "id": 483,
+    "text": "11 + 16은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 484,
+    "text": "24 + 8은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 + 8 = 32"
+  },
+  {
+    "id": 485,
+    "text": "27 − 5은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 486,
+    "text": "17 − 10은(는) 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "17 − 10 = 7"
+  },
+  {
+    "id": 488,
+    "text": "7 + 10은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "7 + 10 = 17"
+  },
+  {
+    "id": 491,
+    "text": "54 − 8은(는) 46인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 492,
+    "text": "47 − 9은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "47 − 9 = 38"
+  },
+  {
+    "id": 494,
+    "text": "17 − 8은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "17 − 8 = 9"
+  },
+  {
+    "id": 495,
+    "text": "14 + 8은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 496,
+    "text": "24 + 9은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 + 9 = 33"
+  },
+  {
+    "id": 500,
+    "text": "46 − 10은(는) 35인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "46 − 10 = 36"
+  },
+  {
+    "id": 503,
+    "text": "10 + 19은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 504,
+    "text": "23 + 5은(는) 27인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 + 5 = 28"
+  },
+  {
+    "id": 508,
+    "text": "20 − 5은(는) 13인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "20 − 5 = 15"
+  },
+  {
+    "id": 509,
+    "text": "32 − 10은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 512,
+    "text": "26 − 10은(는) 18인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "26 − 10 = 16"
+  },
+  {
+    "id": 515,
+    "text": "27 + 6은(는) 33인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 516,
+    "text": "24 + 10은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 + 10 = 34"
+  },
+  {
+    "id": 517,
+    "text": "25 + 9은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 518,
+    "text": "44 − 15은(는) 32인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "44 − 15 = 29"
+  },
+  {
+    "id": 520,
+    "text": "6 + 14은(는) 19인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "6 + 14 = 20"
+  },
+  {
+    "id": 522,
+    "text": "22 − 11은(는) 10인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "22 − 11 = 11"
+  },
+  {
+    "id": 523,
+    "text": "44 − 13은(는) 31인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 524,
+    "text": "39 − 12은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "39 − 12 = 27"
+  },
+  {
+    "id": 528,
+    "text": "25 + 23은(는) 51인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "25 + 23 = 48"
+  },
+  {
+    "id": 530,
+    "text": "24 − 7은(는) 19인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 − 7 = 17"
+  },
+  {
+    "id": 532,
+    "text": "25 − 17은(는) 6인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "25 − 17 = 8"
+  },
+  {
+    "id": 536,
+    "text": "36 − 6은(는) 32인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "36 − 6 = 30"
+  },
+  {
+    "id": 537,
+    "text": "43 − 14은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 540,
+    "text": "20 − 18은(는) 4인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "20 − 18 = 2"
+  },
+  {
+    "id": 542,
+    "text": "25 + 11은(는) 39인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "25 + 11 = 36"
+  },
+  {
+    "id": 543,
+    "text": "10 + 11은(는) 21인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 544,
+    "text": "48 − 14은(는) 33인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "48 − 14 = 34"
+  },
+  {
+    "id": 547,
+    "text": "28 − 4은(는) 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 548,
+    "text": "37 − 14은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "37 − 14 = 23"
+  },
+  {
+    "id": 550,
+    "text": "18 + 20은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "18 + 20 = 38"
+  },
+  {
+    "id": 552,
+    "text": "28 + 7은(는) 32인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 + 7 = 35"
+  },
+  {
+    "id": 553,
+    "text": "18 + 7은(는) 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 555,
+    "text": "47 − 7은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 561,
+    "text": "14 + 9은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 563,
+    "text": "14 + 13은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 567,
+    "text": "54 − 13은(는) 41인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 568,
+    "text": "47 − 19은(는) 30인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "47 − 19 = 28"
+  },
+  {
+    "id": 569,
+    "text": "21 + 5은(는) 26인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 579,
+    "text": "44 − 10은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 582,
+    "text": "20 + 18은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "20 + 18 = 38"
+  },
+  {
+    "id": 588,
+    "text": "27 + 15은(는) 43인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "27 + 15 = 42"
+  },
+  {
+    "id": 589,
+    "text": "22 − 15은(는) 7인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 590,
+    "text": "19 − 12은(는) 8인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "19 − 12 = 7"
+  },
+  {
+    "id": 591,
+    "text": "26 − 18은(는) 8인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 594,
+    "text": "13 + 5은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "13 + 5 = 18"
+  },
+  {
+    "id": 598,
+    "text": "38 − 8은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "38 − 8 = 30"
+  },
+  {
+    "id": 603,
+    "text": "5 + 23은(는) 28인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 605,
+    "text": "21 + 23은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 608,
+    "text": "12 + 21은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "12 + 21 = 33"
+  },
+  {
+    "id": 609,
+    "text": "12 + 10은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 610,
+    "text": "18 − 15은(는) 4인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "18 − 15 = 3"
+  },
+  {
+    "id": 611,
+    "text": "24 − 17은(는) 7인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 613,
+    "text": "10 + 23은(는) 33인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 614,
+    "text": "27 + 8은(는) 32인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "27 + 8 = 35"
+  },
+  {
+    "id": 617,
+    "text": "35 − 18은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 624,
+    "text": "15 + 20은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "15 + 20 = 35"
+  },
+  {
+    "id": 625,
+    "text": "21 + 9은(는) 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 627,
+    "text": "15 + 12은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 628,
+    "text": "21 − 5은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "21 − 5 = 16"
+  },
+  {
+    "id": 629,
+    "text": "29 + 4은(는) 33인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 632,
+    "text": "26 − 7은(는) 22인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "26 − 7 = 19"
+  },
+  {
+    "id": 633,
+    "text": "6 + 17은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 637,
+    "text": "20 − 9은(는) 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 639,
+    "text": "6 + 19은(는) 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 640,
+    "text": "34 − 7은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "34 − 7 = 27"
+  },
+  {
+    "id": 642,
+    "text": "28 + 6은(는) 33인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "28 + 6 = 34"
+  },
+  {
+    "id": 643,
+    "text": "19 − 5은(는) 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 644,
+    "text": "29 − 8은(는) 23인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "29 − 8 = 21"
+  },
+  {
+    "id": 652,
+    "text": "17 + 4은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "17 + 4 = 21"
+  },
+  {
+    "id": 653,
+    "text": "40 − 16은(는) 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 654,
+    "text": "45 − 3은(는) 45인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "45 − 3 = 42"
+  },
+  {
+    "id": 656,
+    "text": "23 + 22은(는) 47인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 + 22 = 45"
+  },
+  {
+    "id": 659,
+    "text": "5 + 22은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 660,
+    "text": "23 + 19은(는) 44인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 + 19 = 42"
+  },
+  {
+    "id": 661,
+    "text": "34 − 9은(는) 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 663,
+    "text": "40 − 14은(는) 26인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 666,
+    "text": "15 + 17은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "15 + 17 = 32"
+  },
+  {
+    "id": 670,
+    "text": "23 + 16은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "23 + 16 = 39"
+  },
+  {
+    "id": 671,
+    "text": "11 + 13은(는) 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 672,
+    "text": "47 − 15은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "47 − 15 = 32"
+  },
+  {
+    "id": 673,
+    "text": "40 − 19은(는) 21인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 674,
+    "text": "13 + 4은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "13 + 4 = 17"
+  },
+  {
+    "id": 675,
+    "text": "53 − 18은(는) 35인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 678,
+    "text": "38 − 13은(는) 24인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "38 − 13 = 25"
+  },
+  {
+    "id": 679,
+    "text": "45 − 15은(는) 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 683,
+    "text": "7 + 13은(는) 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 684,
+    "text": "46 − 5은(는) 42인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "46 − 5 = 41"
+  },
+  {
+    "id": 687,
+    "text": "28 + 11은(는) 39인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 690,
+    "text": "24 + 13은(는) 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "24 + 13 = 37"
+  },
+  {
+    "id": 695,
+    "text": "38 − 6은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 696,
+    "text": "27 + 19은(는) 44인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "27 + 19 = 46"
+  },
+  {
+    "id": 697,
+    "text": "40 − 8은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 1
+  },
+  {
+    "id": 700,
+    "text": "18 + 5은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 1,
+    "explanation": "18 + 5 = 23"
+  },
+  {
+    "id": 701,
+    "text": "96 ÷ 8은(는) 12인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 702,
+    "text": "39 + 17은(는) 46인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "39 + 17 = 56"
+  },
+  {
+    "id": 703,
+    "text": "114 − 41은(는) 73인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 704,
+    "text": "17 × 9은(는) 161인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "17 × 9 = 153"
+  },
+  {
+    "id": 706,
+    "text": "70 − 26은(는) 46인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "70 − 26 = 44"
+  },
+  {
+    "id": 707,
+    "text": "66 − 35은(는) 31인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 708,
+    "text": "143 ÷ 11은(는) 14인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "143 ÷ 11 = 13"
+  },
+  {
+    "id": 711,
+    "text": "112 ÷ 7은(는) 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 712,
+    "text": "12 × 3은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "12 × 3 = 36"
+  },
+  {
+    "id": 714,
+    "text": "114 − 32은(는) 92인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "114 − 32 = 82"
+  },
+  {
+    "id": 715,
+    "text": "104 ÷ 8은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 716,
+    "text": "39 + 47은(는) 88인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "39 + 47 = 86"
+  },
+  {
+    "id": 722,
+    "text": "13 × 3은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "13 × 3 = 39"
+  },
+  {
+    "id": 723,
+    "text": "87 − 43은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 724,
+    "text": "105 ÷ 5은(는) 23인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "105 ÷ 5 = 21"
+  },
+  {
+    "id": 726,
+    "text": "96 − 44은(는) 54인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "96 − 44 = 52"
+  },
+  {
+    "id": 728,
+    "text": "98 − 47은(는) 41인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "98 − 47 = 51"
+  },
+  {
+    "id": 730,
+    "text": "16 × 4은(는) 72인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "16 × 4 = 64"
+  },
+  {
+    "id": 731,
+    "text": "114 − 62은(는) 52인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 734,
+    "text": "51 + 17은(는) 78인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "51 + 17 = 68"
+  },
+  {
+    "id": 735,
+    "text": "120의 30%는 36인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 740,
+    "text": "176 ÷ 11은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "176 ÷ 11 = 16"
+  },
+  {
+    "id": 741,
+    "text": "16 × 7은(는) 112인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 743,
+    "text": "53 + 59은(는) 112인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 744,
+    "text": "92 − 23은(는) 67인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "92 − 23 = 69"
+  },
+  {
+    "id": 745,
+    "text": "108 − 71은(는) 37인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 746,
+    "text": "118 − 29은(는) 99인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "118 − 29 = 89"
+  },
+  {
+    "id": 747,
+    "text": "100 − 23은(는) 77인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 750,
+    "text": "112 − 35은(는) 79인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "112 − 35 = 77"
+  },
+  {
+    "id": 751,
+    "text": "39 + 59은(는) 98인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 752,
+    "text": "300의 30%는 85인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "30% × 300 = 90"
+  },
+  {
+    "id": 755,
+    "text": "76 − 20은(는) 56인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 757,
+    "text": "44 ÷ 4은(는) 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 758,
+    "text": "74 − 38은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "74 − 38 = 36"
+  },
+  {
+    "id": 760,
+    "text": "32 ÷ 4은(는) 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "32 ÷ 4 = 8"
+  },
+  {
+    "id": 762,
+    "text": "112 − 29은(는) 73인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "112 − 29 = 83"
+  },
+  {
+    "id": 763,
+    "text": "89 + 23은(는) 112인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 764,
+    "text": "55 + 23은(는) 88인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "55 + 23 = 78"
+  },
+  {
+    "id": 765,
+    "text": "48 ÷ 6은(는) 8인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 766,
+    "text": "53 + 53은(는) 116인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "53 + 53 = 106"
+  },
+  {
+    "id": 767,
+    "text": "85 + 71은(는) 156인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 768,
+    "text": "71 + 17은(는) 98인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "71 + 17 = 88"
+  },
+  {
+    "id": 769,
+    "text": "116 − 65은(는) 51인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 770,
+    "text": "87 − 55은(는) 22인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "87 − 55 = 32"
+  },
+  {
+    "id": 771,
+    "text": "60의 60%는 36인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 772,
+    "text": "63 + 17은(는) 70인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "63 + 17 = 80"
+  },
+  {
+    "id": 773,
+    "text": "200 ÷ 10은(는) 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 774,
+    "text": "98 − 41은(는) 59인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "98 − 41 = 57"
+  },
+  {
+    "id": 775,
+    "text": "17 × 7은(는) 119인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 777,
+    "text": "93 + 68은(는) 161인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 778,
+    "text": "53 + 26은(는) 69인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "53 + 26 = 79"
+  },
+  {
+    "id": 780,
+    "text": "74 − 35은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "74 − 35 = 39"
+  },
+  {
+    "id": 782,
+    "text": "81 − 43은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "81 − 43 = 38"
+  },
+  {
+    "id": 783,
+    "text": "93 + 38은(는) 131인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 784,
+    "text": "65 + 29은(는) 96인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "65 + 29 = 94"
+  },
+  {
+    "id": 785,
+    "text": "49 + 17은(는) 66인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 789,
+    "text": "90 − 47은(는) 43인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 791,
+    "text": "88 − 53은(는) 35인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 794,
+    "text": "99 ÷ 11은(는) 10인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "99 ÷ 11 = 9"
+  },
+  {
+    "id": 795,
+    "text": "132 ÷ 12은(는) 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 796,
+    "text": "80의 5%는 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "5% × 80 = 4"
+  },
+  {
+    "id": 798,
+    "text": "86 − 56은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "86 − 56 = 30"
+  },
+  {
+    "id": 799,
+    "text": "41 + 26은(는) 67인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 801,
+    "text": "100 − 71은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 802,
+    "text": "69 − 41은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "69 − 41 = 28"
+  },
+  {
+    "id": 803,
+    "text": "88 − 38은(는) 50인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 804,
+    "text": "59 + 23은(는) 92인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "59 + 23 = 82"
+  },
+  {
+    "id": 805,
+    "text": "43 + 68은(는) 111인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 807,
+    "text": "12 × 8은(는) 96인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 808,
+    "text": "104 − 53은(는) 41인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "104 − 53 = 51"
+  },
+  {
+    "id": 810,
+    "text": "126 ÷ 6은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "126 ÷ 6 = 21"
+  },
+  {
+    "id": 811,
+    "text": "90 − 20은(는) 70인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 812,
+    "text": "19 × 8은(는) 144인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "19 × 8 = 152"
+  },
+  {
+    "id": 813,
+    "text": "74 − 44은(는) 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 814,
+    "text": "65 + 68은(는) 131인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "65 + 68 = 133"
+  },
+  {
+    "id": 815,
+    "text": "41 + 41은(는) 82인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 816,
+    "text": "69 + 35은(는) 102인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "69 + 35 = 104"
+  },
+  {
+    "id": 817,
+    "text": "144 ÷ 12은(는) 12인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 818,
+    "text": "33 + 53은(는) 84인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "33 + 53 = 86"
+  },
+  {
+    "id": 819,
+    "text": "17 × 6은(는) 102인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 820,
+    "text": "102 − 37은(는) 55인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "102 − 37 = 65"
+  },
+  {
+    "id": 821,
+    "text": "87 + 77은(는) 164인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 822,
+    "text": "73 + 71은(는) 142인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "73 + 71 = 144"
+  },
+  {
+    "id": 823,
+    "text": "75 − 33은(는) 42인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 824,
+    "text": "100 ÷ 5은(는) 18인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "100 ÷ 5 = 20"
+  },
+  {
+    "id": 828,
+    "text": "12 × 7은(는) 92인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "12 × 7 = 84"
+  },
+  {
+    "id": 830,
+    "text": "72 − 38은(는) 24인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "72 − 38 = 34"
+  },
+  {
+    "id": 831,
+    "text": "73 + 35은(는) 108인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 832,
+    "text": "112 − 41은(는) 73인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "112 − 41 = 71"
+  },
+  {
+    "id": 833,
+    "text": "16 × 3은(는) 48인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 834,
+    "text": "49 + 50은(는) 89인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "49 + 50 = 99"
+  },
+  {
+    "id": 839,
+    "text": "96 − 45은(는) 51인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 841,
+    "text": "40의 30%는 12인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 842,
+    "text": "150의 60%는 85인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "60% × 150 = 90"
+  },
+  {
+    "id": 843,
+    "text": "80의 40%는 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 846,
+    "text": "187 ÷ 11은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "187 ÷ 11 = 17"
+  },
+  {
+    "id": 848,
+    "text": "20 × 4은(는) 88인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "20 × 4 = 80"
+  },
+  {
+    "id": 849,
+    "text": "51 + 50은(는) 101인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 850,
+    "text": "71 + 65은(는) 126인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "71 + 65 = 136"
+  },
+  {
+    "id": 851,
+    "text": "84 − 45은(는) 39인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 852,
+    "text": "132 ÷ 11은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "132 ÷ 11 = 12"
+  },
+  {
+    "id": 853,
+    "text": "228 ÷ 12은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 856,
+    "text": "60의 80%는 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80% × 60 = 48"
+  },
+  {
+    "id": 858,
+    "text": "95 + 53은(는) 138인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "95 + 53 = 148"
+  },
+  {
+    "id": 859,
+    "text": "18 × 8은(는) 144인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 861,
+    "text": "61 + 77은(는) 138인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 862,
+    "text": "96 − 65은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "96 − 65 = 31"
+  },
+  {
+    "id": 865,
+    "text": "11 × 5은(는) 55인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 867,
+    "text": "78 − 51은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 869,
+    "text": "300의 60%는 180인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 873,
+    "text": "33 + 26은(는) 59인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 875,
+    "text": "43 + 50은(는) 93인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 876,
+    "text": "73 + 68은(는) 151인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "73 + 68 = 141"
+  },
+  {
+    "id": 877,
+    "text": "120 − 44은(는) 76인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 878,
+    "text": "13 × 7은(는) 99인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "13 × 7 = 91"
+  },
+  {
+    "id": 879,
+    "text": "93 − 47은(는) 46인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 880,
+    "text": "64 − 32은(는) 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "64 − 32 = 32"
+  },
+  {
+    "id": 882,
+    "text": "200의 15%는 35인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15% × 200 = 30"
+  },
+  {
+    "id": 883,
+    "text": "49 + 32은(는) 81인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 889,
+    "text": "108 − 44은(는) 64인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 891,
+    "text": "118 − 44은(는) 74인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 892,
+    "text": "95 + 20은(는) 113인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "95 + 20 = 115"
+  },
+  {
+    "id": 893,
+    "text": "81 + 35은(는) 116인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 895,
+    "text": "120의 80%는 96인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 896,
+    "text": "61 + 53은(는) 104인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "61 + 53 = 114"
+  },
+  {
+    "id": 897,
+    "text": "19 × 5은(는) 95인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 899,
+    "text": "87 + 17은(는) 104인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 902,
+    "text": "93 + 77은(는) 180인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "93 + 77 = 170"
+  },
+  {
+    "id": 903,
+    "text": "106 − 50은(는) 56인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 904,
+    "text": "66 ÷ 6은(는) 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "66 ÷ 6 = 11"
+  },
+  {
+    "id": 906,
+    "text": "140 ÷ 10은(는) 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "140 ÷ 10 = 14"
+  },
+  {
+    "id": 909,
+    "text": "110 − 50은(는) 60인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 910,
+    "text": "89 + 65은(는) 144인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "89 + 65 = 154"
+  },
+  {
+    "id": 912,
+    "text": "150의 20%는 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "20% × 150 = 30"
+  },
+  {
+    "id": 914,
+    "text": "37 + 62은(는) 101인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "37 + 62 = 99"
+  },
+  {
+    "id": 915,
+    "text": "66 − 20은(는) 46인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 916,
+    "text": "51 + 38은(는) 99인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "51 + 38 = 89"
+  },
+  {
+    "id": 917,
+    "text": "15 × 5은(는) 75인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 918,
+    "text": "500의 75%는 380인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "75% × 500 = 375"
+  },
+  {
+    "id": 919,
+    "text": "14 × 4은(는) 56인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 920,
+    "text": "71 + 47은(는) 120인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "71 + 47 = 118"
+  },
+  {
+    "id": 923,
+    "text": "45 + 17은(는) 62인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 925,
+    "text": "45 + 38은(는) 83인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 926,
+    "text": "120 − 17은(는) 101인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "120 − 17 = 103"
+  },
+  {
+    "id": 927,
+    "text": "45 + 29은(는) 74인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 928,
+    "text": "90 − 65은(는) 23인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "90 − 65 = 25"
+  },
+  {
+    "id": 929,
+    "text": "61 + 26은(는) 87인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 930,
+    "text": "120의 5%는 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "5% × 120 = 6"
+  },
+  {
+    "id": 931,
+    "text": "14 × 5은(는) 70인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 932,
+    "text": "87 − 39은(는) 58인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "87 − 39 = 48"
+  },
+  {
+    "id": 933,
+    "text": "49 + 29은(는) 78인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 934,
+    "text": "78 − 44은(는) 24인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "78 − 44 = 34"
+  },
+  {
+    "id": 935,
+    "text": "43 + 71은(는) 114인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 936,
+    "text": "91 + 74은(는) 163인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "91 + 74 = 165"
+  },
+  {
+    "id": 939,
+    "text": "112 − 44은(는) 68인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 942,
+    "text": "11 × 3은(는) 41인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "11 × 3 = 33"
+  },
+  {
+    "id": 947,
+    "text": "73 + 53은(는) 126인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 948,
+    "text": "96 − 47은(는) 59인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "96 − 47 = 49"
+  },
+  {
+    "id": 949,
+    "text": "40의 75%는 30인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 952,
+    "text": "88 − 50은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "88 − 50 = 38"
+  },
+  {
+    "id": 953,
+    "text": "92 − 50은(는) 42인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 954,
+    "text": "144 ÷ 9은(는) 18인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "144 ÷ 9 = 16"
+  },
+  {
+    "id": 955,
+    "text": "77 ÷ 7은(는) 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 957,
+    "text": "76 ÷ 4은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 958,
+    "text": "110 − 74은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "110 − 74 = 36"
+  },
+  {
+    "id": 960,
+    "text": "200의 60%는 110인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "60% × 200 = 120"
+  },
+  {
+    "id": 963,
+    "text": "102 − 65은(는) 37인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 966,
+    "text": "12 × 9은(는) 100인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "12 × 9 = 108"
+  },
+  {
+    "id": 967,
+    "text": "11 × 4은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 969,
+    "text": "114 ÷ 6은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 970,
+    "text": "110 − 53은(는) 59인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "110 − 53 = 57"
+  },
+  {
+    "id": 976,
+    "text": "65 + 77은(는) 144인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "65 + 77 = 142"
+  },
+  {
+    "id": 978,
+    "text": "55 + 35은(는) 80인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "55 + 35 = 90"
+  },
+  {
+    "id": 979,
+    "text": "15 × 9은(는) 135인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 981,
+    "text": "300의 40%는 120인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 982,
+    "text": "99 − 73은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "99 − 73 = 26"
+  },
+  {
+    "id": 983,
+    "text": "60의 75%는 45인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 985,
+    "text": "154 ÷ 11은(는) 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 986,
+    "text": "72 ÷ 6은(는) 13인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "72 ÷ 6 = 12"
+  },
+  {
+    "id": 987,
+    "text": "33 + 23은(는) 56인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 988,
+    "text": "106 − 68은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "106 − 68 = 38"
+  },
+  {
+    "id": 989,
+    "text": "94 − 62은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 990,
+    "text": "84 − 38은(는) 48인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "84 − 38 = 46"
+  },
+  {
+    "id": 993,
+    "text": "76 − 44은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 994,
+    "text": "80의 15%는 2인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15% × 80 = 12"
+  },
+  {
+    "id": 995,
+    "text": "96 − 32은(는) 64인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 997,
+    "text": "160 ÷ 10은(는) 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 998,
+    "text": "16 × 6은(는) 88인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "16 × 6 = 96"
+  },
+  {
+    "id": 999,
+    "text": "71 + 59은(는) 130인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1001,
+    "text": "37 + 44은(는) 81인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1003,
+    "text": "56 ÷ 4은(는) 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1005,
+    "text": "17 × 5은(는) 85인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1006,
+    "text": "64 − 26은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "64 − 26 = 38"
+  },
+  {
+    "id": 1008,
+    "text": "106 − 65은(는) 51인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "106 − 65 = 41"
+  },
+  {
+    "id": 1009,
+    "text": "189 ÷ 9은(는) 21인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1012,
+    "text": "150의 80%는 115인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80% × 150 = 120"
+  },
+  {
+    "id": 1014,
+    "text": "63 + 20은(는) 81인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "63 + 20 = 83"
+  },
+  {
+    "id": 1016,
+    "text": "91 ÷ 7은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "91 ÷ 7 = 13"
+  },
+  {
+    "id": 1020,
+    "text": "118 − 74은(는) 54인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "118 − 74 = 44"
+  },
+  {
+    "id": 1024,
+    "text": "57 + 47은(는) 106인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "57 + 47 = 104"
+  },
+  {
+    "id": 1025,
+    "text": "106 − 38은(는) 68인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1027,
+    "text": "70 − 20은(는) 50인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1028,
+    "text": "108 ÷ 6은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "108 ÷ 6 = 18"
+  },
+  {
+    "id": 1030,
+    "text": "120 − 23은(는) 107인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "120 − 23 = 97"
+  },
+  {
+    "id": 1031,
+    "text": "104 − 56은(는) 48인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1032,
+    "text": "120 ÷ 6은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "120 ÷ 6 = 20"
+  },
+  {
+    "id": 1034,
+    "text": "51 + 71은(는) 132인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "51 + 71 = 122"
+  },
+  {
+    "id": 1036,
+    "text": "168 ÷ 8은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "168 ÷ 8 = 21"
+  },
+  {
+    "id": 1038,
+    "text": "81 − 51은(는) 32인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "81 − 51 = 30"
+  },
+  {
+    "id": 1039,
+    "text": "77 + 47은(는) 124인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1041,
+    "text": "57 + 41은(는) 98인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1044,
+    "text": "40 ÷ 4은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "40 ÷ 4 = 10"
+  },
+  {
+    "id": 1046,
+    "text": "55 + 50은(는) 95인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "55 + 50 = 105"
+  },
+  {
+    "id": 1048,
+    "text": "93 − 61은(는) 42인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "93 − 61 = 32"
+  },
+  {
+    "id": 1050,
+    "text": "57 + 74은(는) 141인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "57 + 74 = 131"
+  },
+  {
+    "id": 1052,
+    "text": "92 − 53은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "92 − 53 = 39"
+  },
+  {
+    "id": 1058,
+    "text": "63 + 77은(는) 130인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "63 + 77 = 140"
+  },
+  {
+    "id": 1059,
+    "text": "49 + 77은(는) 126인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1060,
+    "text": "85 + 26은(는) 101인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "85 + 26 = 111"
+  },
+  {
+    "id": 1061,
+    "text": "84 − 35은(는) 49인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1062,
+    "text": "13 × 8은(는) 108인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "13 × 8 = 104"
+  },
+  {
+    "id": 1063,
+    "text": "41 + 32은(는) 73인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1065,
+    "text": "79 + 62은(는) 141인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1066,
+    "text": "53 + 29은(는) 84인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "53 + 29 = 82"
+  },
+  {
+    "id": 1068,
+    "text": "41 + 23은(는) 74인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "41 + 23 = 64"
+  },
+  {
+    "id": 1072,
+    "text": "14 × 6은(는) 80인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "14 × 6 = 84"
+  },
+  {
+    "id": 1073,
+    "text": "11 × 6은(는) 66인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1077,
+    "text": "62 − 20은(는) 42인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1078,
+    "text": "93 − 67은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "93 − 67 = 26"
+  },
+  {
+    "id": 1079,
+    "text": "73 + 56은(는) 129인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1080,
+    "text": "91 + 62은(는) 151인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "91 + 62 = 153"
+  },
+  {
+    "id": 1081,
+    "text": "90 − 33은(는) 57인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1082,
+    "text": "114 − 50은(는) 54인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "114 − 50 = 64"
+  },
+  {
+    "id": 1084,
+    "text": "80 ÷ 8은(는) 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80 ÷ 8 = 10"
+  },
+  {
+    "id": 1085,
+    "text": "69 + 65은(는) 134인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1086,
+    "text": "49 + 41은(는) 92인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "49 + 41 = 90"
+  },
+  {
+    "id": 1087,
+    "text": "200의 80%는 160인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1089,
+    "text": "43 + 53은(는) 96인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1094,
+    "text": "92 − 59은(는) 23인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "92 − 59 = 33"
+  },
+  {
+    "id": 1095,
+    "text": "110 ÷ 11은(는) 10인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1096,
+    "text": "59 + 56은(는) 113인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "59 + 56 = 115"
+  },
+  {
+    "id": 1097,
+    "text": "95 ÷ 5은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1098,
+    "text": "80 ÷ 5은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80 ÷ 5 = 16"
+  },
+  {
+    "id": 1099,
+    "text": "94 − 47은(는) 47인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1100,
+    "text": "75 + 68은(는) 133인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "75 + 68 = 143"
+  },
+  {
+    "id": 1103,
+    "text": "110 − 65은(는) 45인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1104,
+    "text": "121 ÷ 11은(는) 13인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "121 ÷ 11 = 11"
+  },
+  {
+    "id": 1106,
+    "text": "106 − 23은(는) 85인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "106 − 23 = 83"
+  },
+  {
+    "id": 1111,
+    "text": "108 − 23은(는) 85인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1112,
+    "text": "90 ÷ 10은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "90 ÷ 10 = 9"
+  },
+  {
+    "id": 1113,
+    "text": "19 × 7은(는) 133인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1115,
+    "text": "102 − 29은(는) 73인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1116,
+    "text": "120의 60%는 77인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "60% × 120 = 72"
+  },
+  {
+    "id": 1117,
+    "text": "91 + 71은(는) 162인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1119,
+    "text": "300의 20%는 60인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1120,
+    "text": "99 − 39은(는) 70인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "99 − 39 = 60"
+  },
+  {
+    "id": 1122,
+    "text": "59 + 68은(는) 117인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "59 + 68 = 127"
+  },
+  {
+    "id": 1127,
+    "text": "14 × 7은(는) 98인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1130,
+    "text": "78 ÷ 6은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "78 ÷ 6 = 13"
+  },
+  {
+    "id": 1131,
+    "text": "126 ÷ 9은(는) 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1132,
+    "text": "171 ÷ 9은(는) 17인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "171 ÷ 9 = 19"
+  },
+  {
+    "id": 1133,
+    "text": "84 − 20은(는) 64인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1134,
+    "text": "93 + 17은(는) 100인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "93 + 17 = 110"
+  },
+  {
+    "id": 1135,
+    "text": "91 + 38은(는) 129인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1136,
+    "text": "144 ÷ 8은(는) 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "144 ÷ 8 = 18"
+  },
+  {
+    "id": 1137,
+    "text": "65 + 47은(는) 112인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1139,
+    "text": "99 − 47은(는) 52인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1140,
+    "text": "86 − 29은(는) 47인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "86 − 29 = 57"
+  },
+  {
+    "id": 1141,
+    "text": "95 + 41은(는) 136인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1143,
+    "text": "43 + 59은(는) 102인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1145,
+    "text": "14 × 9은(는) 126인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1147,
+    "text": "100 − 32은(는) 68인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1148,
+    "text": "84 − 37은(는) 49인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "84 − 37 = 47"
+  },
+  {
+    "id": 1149,
+    "text": "47 + 23은(는) 70인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1150,
+    "text": "13 × 9은(는) 125인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "13 × 9 = 117"
+  },
+  {
+    "id": 1152,
+    "text": "64 ÷ 4은(는) 18인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "64 ÷ 4 = 16"
+  },
+  {
+    "id": 1155,
+    "text": "52 ÷ 4은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1157,
+    "text": "102 − 77은(는) 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1159,
+    "text": "77 + 62은(는) 139인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1160,
+    "text": "15 × 4은(는) 56인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15 × 4 = 60"
+  },
+  {
+    "id": 1161,
+    "text": "79 + 20은(는) 99인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1164,
+    "text": "45 + 68은(는) 103인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "45 + 68 = 113"
+  },
+  {
+    "id": 1165,
+    "text": "20 × 8은(는) 160인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1166,
+    "text": "14 × 3은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "14 × 3 = 42"
+  },
+  {
+    "id": 1167,
+    "text": "114 − 68은(는) 46인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1168,
+    "text": "500의 80%는 410인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80% × 500 = 400"
+  },
+  {
+    "id": 1171,
+    "text": "43 + 20은(는) 63인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1172,
+    "text": "53 + 38은(는) 101인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "53 + 38 = 91"
+  },
+  {
+    "id": 1174,
+    "text": "31 + 68은(는) 109인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "31 + 68 = 99"
+  },
+  {
+    "id": 1176,
+    "text": "81 ÷ 9은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "81 ÷ 9 = 9"
+  },
+  {
+    "id": 1177,
+    "text": "85 + 62은(는) 147인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1178,
+    "text": "45 + 47은(는) 82인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "45 + 47 = 92"
+  },
+  {
+    "id": 1179,
+    "text": "120의 75%는 90인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1181,
+    "text": "47 + 44은(는) 91인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1184,
+    "text": "78 − 41은(는) 27인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "78 − 41 = 37"
+  },
+  {
+    "id": 1187,
+    "text": "102 − 45은(는) 57인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1188,
+    "text": "65 + 32은(는) 99인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "65 + 32 = 97"
+  },
+  {
+    "id": 1190,
+    "text": "75 + 17은(는) 94인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "75 + 17 = 92"
+  },
+  {
+    "id": 1191,
+    "text": "41 + 47은(는) 88인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1195,
+    "text": "70 − 35은(는) 35인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1196,
+    "text": "59 + 17은(는) 86인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "59 + 17 = 76"
+  },
+  {
+    "id": 1197,
+    "text": "96 − 23은(는) 73인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1199,
+    "text": "47 + 26은(는) 73인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1204,
+    "text": "81 + 47은(는) 126인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "81 + 47 = 128"
+  },
+  {
+    "id": 1205,
+    "text": "76 − 26은(는) 50인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1206,
+    "text": "43 + 74은(는) 107인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "43 + 74 = 117"
+  },
+  {
+    "id": 1207,
+    "text": "57 + 23은(는) 80인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1208,
+    "text": "108 − 77은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "108 − 77 = 31"
+  },
+  {
+    "id": 1210,
+    "text": "14 × 8은(는) 108인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "14 × 8 = 112"
+  },
+  {
+    "id": 1211,
+    "text": "112 − 50은(는) 62인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1212,
+    "text": "114 − 29은(는) 87인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "114 − 29 = 85"
+  },
+  {
+    "id": 1213,
+    "text": "87 + 59은(는) 146인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1214,
+    "text": "79 + 68은(는) 157인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "79 + 68 = 147"
+  },
+  {
+    "id": 1215,
+    "text": "96 − 56은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1221,
+    "text": "90 − 59은(는) 31인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1222,
+    "text": "20 × 9은(는) 172인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "20 × 9 = 180"
+  },
+  {
+    "id": 1223,
+    "text": "60의 5%는 3인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1224,
+    "text": "80의 60%는 58인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "60% × 80 = 48"
+  },
+  {
+    "id": 1225,
+    "text": "153 ÷ 9은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1227,
+    "text": "133 ÷ 7은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1229,
+    "text": "84 − 57은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1230,
+    "text": "47 + 56은(는) 113인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "47 + 56 = 103"
+  },
+  {
+    "id": 1234,
+    "text": "60의 40%는 14인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "40% × 60 = 24"
+  },
+  {
+    "id": 1235,
+    "text": "71 + 50은(는) 121인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1236,
+    "text": "15 × 7은(는) 113인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15 × 7 = 105"
+  },
+  {
+    "id": 1242,
+    "text": "78 − 31은(는) 45인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "78 − 31 = 47"
+  },
+  {
+    "id": 1245,
+    "text": "300의 80%는 240인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1246,
+    "text": "17 × 3은(는) 43인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "17 × 3 = 51"
+  },
+  {
+    "id": 1247,
+    "text": "150 ÷ 10은(는) 15인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1248,
+    "text": "15 × 3은(는) 53인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15 × 3 = 45"
+  },
+  {
+    "id": 1249,
+    "text": "85 + 68은(는) 153인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1252,
+    "text": "37 + 68은(는) 103인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "37 + 68 = 105"
+  },
+  {
+    "id": 1253,
+    "text": "64 − 35은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1254,
+    "text": "150의 30%는 50인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "30% × 150 = 45"
+  },
+  {
+    "id": 1255,
+    "text": "500의 15%는 75인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1256,
+    "text": "35 + 65은(는) 110인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "35 + 65 = 100"
+  },
+  {
+    "id": 1257,
+    "text": "72 − 35은(는) 37인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1258,
+    "text": "77 + 74은(는) 153인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "77 + 74 = 151"
+  },
+  {
+    "id": 1262,
+    "text": "66 − 37은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "66 − 37 = 29"
+  },
+  {
+    "id": 1265,
+    "text": "40의 60%는 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1268,
+    "text": "71 + 26은(는) 95인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "71 + 26 = 97"
+  },
+  {
+    "id": 1271,
+    "text": "47 + 20은(는) 67인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1272,
+    "text": "60 − 33은(는) 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "60 − 33 = 27"
+  },
+  {
+    "id": 1274,
+    "text": "200의 75%는 155인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "75% × 200 = 150"
+  },
+  {
+    "id": 1275,
+    "text": "100 − 74은(는) 26인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1277,
+    "text": "17 × 4은(는) 68인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1278,
+    "text": "20 × 5은(는) 104인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "20 × 5 = 100"
+  },
+  {
+    "id": 1279,
+    "text": "104 − 47은(는) 57인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1280,
+    "text": "156 ÷ 12은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "156 ÷ 12 = 13"
+  },
+  {
+    "id": 1282,
+    "text": "80 ÷ 4은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80 ÷ 4 = 20"
+  },
+  {
+    "id": 1284,
+    "text": "90 ÷ 9은(는) 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "90 ÷ 9 = 10"
+  },
+  {
+    "id": 1285,
+    "text": "117 ÷ 9은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1286,
+    "text": "104 − 38은(는) 64인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "104 − 38 = 66"
+  },
+  {
+    "id": 1287,
+    "text": "94 − 23은(는) 71인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1289,
+    "text": "90 − 61은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1290,
+    "text": "200의 40%는 70인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "40% × 200 = 80"
+  },
+  {
+    "id": 1292,
+    "text": "61 + 74은(는) 133인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "61 + 74 = 135"
+  },
+  {
+    "id": 1293,
+    "text": "20 × 3은(는) 60인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1294,
+    "text": "110 − 41은(는) 79인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "110 − 41 = 69"
+  },
+  {
+    "id": 1295,
+    "text": "45 + 74은(는) 119인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1296,
+    "text": "69 + 17은(는) 96인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "69 + 17 = 86"
+  },
+  {
+    "id": 1297,
+    "text": "98 − 62은(는) 36인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1298,
+    "text": "92 − 32은(는) 58인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "92 − 32 = 60"
+  },
+  {
+    "id": 1299,
+    "text": "204 ÷ 12은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1300,
+    "text": "96 − 63은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "96 − 63 = 33"
+  },
+  {
+    "id": 1301,
+    "text": "19 × 6은(는) 114인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1302,
+    "text": "45 + 65은(는) 120인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "45 + 65 = 110"
+  },
+  {
+    "id": 1304,
+    "text": "93 − 55은(는) 48인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "93 − 55 = 38"
+  },
+  {
+    "id": 1308,
+    "text": "94 − 32은(는) 72인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "94 − 32 = 62"
+  },
+  {
+    "id": 1310,
+    "text": "13 × 6은(는) 74인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "13 × 6 = 78"
+  },
+  {
+    "id": 1311,
+    "text": "31 + 62은(는) 93인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1312,
+    "text": "69 + 74은(는) 153인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "69 + 74 = 143"
+  },
+  {
+    "id": 1313,
+    "text": "16 × 5은(는) 80인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1314,
+    "text": "18 × 7은(는) 130인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "18 × 7 = 126"
+  },
+  {
+    "id": 1315,
+    "text": "75 + 35은(는) 110인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1318,
+    "text": "63 − 31은(는) 42인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "63 − 31 = 32"
+  },
+  {
+    "id": 1319,
+    "text": "65 ÷ 5은(는) 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1320,
+    "text": "57 + 35은(는) 82인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "57 + 35 = 92"
+  },
+  {
+    "id": 1321,
+    "text": "12 × 4은(는) 48인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1322,
+    "text": "99 − 59은(는) 38인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "99 − 59 = 40"
+  },
+  {
+    "id": 1323,
+    "text": "87 + 74은(는) 161인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1325,
+    "text": "180 ÷ 10은(는) 18인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1328,
+    "text": "112 − 62은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "112 − 62 = 50"
+  },
+  {
+    "id": 1332,
+    "text": "168 ÷ 12은(는) 15인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "168 ÷ 12 = 14"
+  },
+  {
+    "id": 1333,
+    "text": "62 − 26은(는) 36인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1334,
+    "text": "53 + 65은(는) 116인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "53 + 65 = 118"
+  },
+  {
+    "id": 1338,
+    "text": "84 − 55은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "84 − 55 = 29"
+  },
+  {
+    "id": 1340,
+    "text": "31 + 77은(는) 106인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "31 + 77 = 108"
+  },
+  {
+    "id": 1342,
+    "text": "70 ÷ 5은(는) 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "70 ÷ 5 = 14"
+  },
+  {
+    "id": 1343,
+    "text": "33 + 68은(는) 101인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1344,
+    "text": "61 + 59은(는) 118인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "61 + 59 = 120"
+  },
+  {
+    "id": 1346,
+    "text": "19 × 3은(는) 65인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "19 × 3 = 57"
+  },
+  {
+    "id": 1347,
+    "text": "55 ÷ 5은(는) 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1348,
+    "text": "33 + 41은(는) 76인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "33 + 41 = 74"
+  },
+  {
+    "id": 1349,
+    "text": "162 ÷ 9은(는) 18인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1351,
+    "text": "18 × 5은(는) 90인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1352,
+    "text": "20 × 7은(는) 148인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "20 × 7 = 140"
+  },
+  {
+    "id": 1353,
+    "text": "47 + 47은(는) 94인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1354,
+    "text": "43 + 23은(는) 76인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "43 + 23 = 66"
+  },
+  {
+    "id": 1356,
+    "text": "135 ÷ 9은(는) 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "135 ÷ 9 = 15"
+  },
+  {
+    "id": 1357,
+    "text": "180 ÷ 9은(는) 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1358,
+    "text": "16 × 9은(는) 152인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "16 × 9 = 144"
+  },
+  {
+    "id": 1359,
+    "text": "300의 75%는 225인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1361,
+    "text": "19 × 9은(는) 171인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1362,
+    "text": "13 × 5은(는) 57인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "13 × 5 = 65"
+  },
+  {
+    "id": 1365,
+    "text": "91 + 59은(는) 150인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1366,
+    "text": "43 + 77은(는) 118인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "43 + 77 = 120"
+  },
+  {
+    "id": 1367,
+    "text": "500의 20%는 100인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1369,
+    "text": "86 − 23은(는) 63인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1370,
+    "text": "40의 5%는 7인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "5% × 40 = 2"
+  },
+  {
+    "id": 1371,
+    "text": "11 × 8은(는) 88인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1372,
+    "text": "40의 15%는 1인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15% × 40 = 6"
+  },
+  {
+    "id": 1373,
+    "text": "500의 40%는 200인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1375,
+    "text": "500의 60%는 300인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1377,
+    "text": "100 ÷ 10은(는) 10인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1378,
+    "text": "80의 80%는 69인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "80% × 80 = 64"
+  },
+  {
+    "id": 1379,
+    "text": "12 × 6은(는) 72인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1381,
+    "text": "198 ÷ 11은(는) 18인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1383,
+    "text": "40의 80%는 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1384,
+    "text": "75 + 20은(는) 97인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "75 + 20 = 95"
+  },
+  {
+    "id": 1385,
+    "text": "17 × 8은(는) 136인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1388,
+    "text": "190 ÷ 10은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "190 ÷ 10 = 19"
+  },
+  {
+    "id": 1389,
+    "text": "77 + 56은(는) 133인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1391,
+    "text": "108 − 65은(는) 43인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1392,
+    "text": "15 × 8은(는) 124인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1393,
+    "text": "90 − 50은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1394,
+    "text": "100 − 38은(는) 52인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "100 − 38 = 62"
+  },
+  {
+    "id": 1395,
+    "text": "87 + 32은(는) 119인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1397,
+    "text": "91 + 29은(는) 120인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1398,
+    "text": "69 + 77은(는) 148인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "69 + 77 = 146"
+  },
+  {
+    "id": 1399,
+    "text": "60 ÷ 6은(는) 10인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 2
+  },
+  {
+    "id": 1400,
+    "text": "18 × 3은(는) 46인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 2,
+    "explanation": "18 × 3 = 54"
+  },
+  {
+    "id": 1401,
+    "text": "2진수 11000은(는) 10진수로 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1403,
+    "text": "20²은(는) 400인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1406,
+    "text": "409은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "409 ÷ 12 = 34 (나머지 1)"
+  },
+  {
+    "id": 1408,
+    "text": "16 + 8 × 2은(는) 48인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 + (8 × 2) = 32"
+  },
+  {
+    "id": 1411,
+    "text": "6 + 9 × 8은(는) 78인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1412,
+    "text": "365은(는) 11로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "365 ÷ 11 = 33 (나머지 2)"
+  },
+  {
+    "id": 1413,
+    "text": "로마 숫자 LXXV은(는) 75인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1415,
+    "text": "18 × 13은(는) 234인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1416,
+    "text": "16 + 9 × 5은(는) 125인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 + (9 × 5) = 61"
+  },
+  {
+    "id": 1417,
+    "text": "19²은(는) 361인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1419,
+    "text": "16 + 7 × 6은(는) 58인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1420,
+    "text": "143은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "143 = 11 × 13"
+  },
+  {
+    "id": 1421,
+    "text": "288은(는) 12로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1422,
+    "text": "110은(는) 6로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "110 ÷ 6 = 18 (나머지 2)"
+  },
+  {
+    "id": 1424,
+    "text": "13 × 11은(는) 153인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13 × 11 = 143"
+  },
+  {
+    "id": 1425,
+    "text": "13 + 6 × 8은(는) 61인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1427,
+    "text": "7각형의 내각의 합은 900°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1428,
+    "text": "19 × 10은(는) 196인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "19 × 10 = 190"
+  },
+  {
+    "id": 1430,
+    "text": "268은(는) 7로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "268 ÷ 7 = 38 (나머지 2)"
+  },
+  {
+    "id": 1431,
+    "text": "341은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1433,
+    "text": "266은(는) 7로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1434,
+    "text": "로마 숫자 CM은(는) 1100인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "CM = 900"
+  },
+  {
+    "id": 1435,
+    "text": "19 × 15은(는) 285인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1436,
+    "text": "9각형의 내각의 합은 1170°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(9 − 2) × 180° = 1260°"
+  },
+  {
+    "id": 1437,
+    "text": "4 + 8 × 5은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1438,
+    "text": "2진수 1001은(는) 10진수로 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1001₂ = 9"
+  },
+  {
+    "id": 1441,
+    "text": "로마 숫자 MCM은(는) 1900인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1442,
+    "text": "24 × 8은(는) 198인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24 × 8 = 192"
+  },
+  {
+    "id": 1443,
+    "text": "156은(는) 12로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1444,
+    "text": "484의 제곱근은 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√484 = 22"
+  },
+  {
+    "id": 1445,
+    "text": "200은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1446,
+    "text": "4 + 3 × 4은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "4 + (3 × 4) = 16"
+  },
+  {
+    "id": 1447,
+    "text": "270은(는) 9로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1448,
+    "text": "19 × 12은(는) 238인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "19 × 12 = 228"
+  },
+  {
+    "id": 1450,
+    "text": "576의 제곱근은 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√576 = 24"
+  },
+  {
+    "id": 1452,
+    "text": "2진수 100000은(는) 10진수로 34인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "100000₂ = 32"
+  },
+  {
+    "id": 1453,
+    "text": "7 + 7 × 2은(는) 21인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1454,
+    "text": "10 + 7 × 8은(는) 136인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10 + (7 × 8) = 66"
+  },
+  {
+    "id": 1456,
+    "text": "169의 제곱근은 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√169 = 13"
+  },
+  {
+    "id": 1457,
+    "text": "193은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1458,
+    "text": "15 × 11은(는) 175인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 × 11 = 165"
+  },
+  {
+    "id": 1459,
+    "text": "2진수 1101은(는) 10진수로 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1460,
+    "text": "13 + 4 × 8은(는) 136인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13 + (4 × 8) = 45"
+  },
+  {
+    "id": 1461,
+    "text": "13 × 9은(는) 117인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1462,
+    "text": "213은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "213 = 3 × 71"
+  },
+  {
+    "id": 1463,
+    "text": "405은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1464,
+    "text": "22²은(는) 494인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "22² = 484"
+  },
+  {
+    "id": 1465,
+    "text": "189은(는) 9로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1466,
+    "text": "12²은(는) 156인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "12² = 144"
+  },
+  {
+    "id": 1467,
+    "text": "23 × 10은(는) 230인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1468,
+    "text": "로마 숫자 XXIX은(는) 31인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XXIX = 29"
+  },
+  {
+    "id": 1469,
+    "text": "로마 숫자 XXIX은(는) 29인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1472,
+    "text": "16 + 4 × 3은(는) 60인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 + (4 × 3) = 28"
+  },
+  {
+    "id": 1473,
+    "text": "22 × 13은(는) 286인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1475,
+    "text": "3³은(는) 27인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1476,
+    "text": "16 × 7은(는) 118인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 × 7 = 112"
+  },
+  {
+    "id": 1477,
+    "text": "12 + 8 × 5은(는) 52인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1478,
+    "text": "21 × 9은(는) 179인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "21 × 9 = 189"
+  },
+  {
+    "id": 1480,
+    "text": "2⁷은(는) 124인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "2⁷ = 128"
+  },
+  {
+    "id": 1481,
+    "text": "14 × 15은(는) 210인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1482,
+    "text": "15 × 10은(는) 144인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 × 10 = 150"
+  },
+  {
+    "id": 1483,
+    "text": "27 × 10은(는) 270인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1484,
+    "text": "21 × 13은(는) 263인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "21 × 13 = 273"
+  },
+  {
+    "id": 1485,
+    "text": "21 × 14은(는) 294인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1486,
+    "text": "141은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "141 = 3 × 47"
+  },
+  {
+    "id": 1487,
+    "text": "26 × 11은(는) 286인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1488,
+    "text": "12각형의 내각의 합은 1890°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(12 − 2) × 180° = 1800°"
+  },
+  {
+    "id": 1489,
+    "text": "22 × 12은(는) 264인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1490,
+    "text": "169은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "169 = 13 × 13"
+  },
+  {
+    "id": 1491,
+    "text": "4³은(는) 64인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1492,
+    "text": "17 × 11은(는) 177인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17 × 11 = 187"
+  },
+  {
+    "id": 1494,
+    "text": "26 × 9은(는) 228인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "26 × 9 = 234"
+  },
+  {
+    "id": 1496,
+    "text": "2진수 11000은(는) 10진수로 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "11000₂ = 24"
+  },
+  {
+    "id": 1497,
+    "text": "17 + 7 × 3은(는) 38인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1498,
+    "text": "로마 숫자 MCM은(는) 2100인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "MCM = 1900"
+  },
+  {
+    "id": 1499,
+    "text": "17 × 14은(는) 238인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1500,
+    "text": "221은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "221 = 13 × 17"
+  },
+  {
+    "id": 1501,
+    "text": "2진수 10100은(는) 10진수로 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1502,
+    "text": "69은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "69 = 3 × 23"
+  },
+  {
+    "id": 1504,
+    "text": "17 + 7 × 7은(는) 168인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17 + (7 × 7) = 66"
+  },
+  {
+    "id": 1505,
+    "text": "14 + 4 × 2은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1506,
+    "text": "4각형의 내각의 합은 450°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(4 − 2) × 180° = 360°"
+  },
+  {
+    "id": 1507,
+    "text": "53은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1508,
+    "text": "23 × 15은(는) 335인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "23 × 15 = 345"
+  },
+  {
+    "id": 1510,
+    "text": "2⁶은(는) 36인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "2⁶ = 64"
+  },
+  {
+    "id": 1512,
+    "text": "로마 숫자 XL은(는) 60인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XL = 40"
+  },
+  {
+    "id": 1513,
+    "text": "120은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1514,
+    "text": "2¹⁰은(는) 1000인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "2¹⁰ = 1024"
+  },
+  {
+    "id": 1515,
+    "text": "11 + 7 × 6은(는) 53인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1517,
+    "text": "240은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1518,
+    "text": "7각형의 내각의 합은 810°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(7 − 2) × 180° = 900°"
+  },
+  {
+    "id": 1519,
+    "text": "로마 숫자 LX은(는) 60인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1520,
+    "text": "193은(는) 6로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "193 ÷ 6 = 32 (나머지 1)"
+  },
+  {
+    "id": 1521,
+    "text": "59은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1523,
+    "text": "7 + 4 × 6은(는) 31인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1526,
+    "text": "209은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "209 = 11 × 19"
+  },
+  {
+    "id": 1527,
+    "text": "197은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1528,
+    "text": "로마 숫자 XLII은(는) 62인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XLII = 42"
+  },
+  {
+    "id": 1530,
+    "text": "20 × 12은(는) 230인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "20 × 12 = 240"
+  },
+  {
+    "id": 1534,
+    "text": "로마 숫자 LXXV은(는) 85인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "LXXV = 75"
+  },
+  {
+    "id": 1535,
+    "text": "3⁵은(는) 243인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1537,
+    "text": "17 × 9은(는) 153인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1538,
+    "text": "20 × 11은(는) 210인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "20 × 11 = 220"
+  },
+  {
+    "id": 1539,
+    "text": "18²은(는) 324인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1542,
+    "text": "177은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "177 ÷ 8 = 22 (나머지 1)"
+  },
+  {
+    "id": 1543,
+    "text": "131은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1545,
+    "text": "385은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1546,
+    "text": "4⁴은(는) 128인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "4⁴ = 256"
+  },
+  {
+    "id": 1548,
+    "text": "14 × 13은(는) 188인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 × 13 = 182"
+  },
+  {
+    "id": 1549,
+    "text": "27 × 13은(는) 351인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1550,
+    "text": "로마 숫자 MC은(는) 900인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "MC = 1100"
+  },
+  {
+    "id": 1551,
+    "text": "6각형의 내각의 합은 720°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1552,
+    "text": "7³은(는) 349인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "7³ = 343"
+  },
+  {
+    "id": 1553,
+    "text": "로마 숫자 XIV은(는) 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1555,
+    "text": "10⁴은(는) 10000인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1556,
+    "text": "2진수 1111은(는) 10진수로 19인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1111₂ = 15"
+  },
+  {
+    "id": 1557,
+    "text": "2진수 1001은(는) 10진수로 9인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1558,
+    "text": "183은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "183 = 3 × 61"
+  },
+  {
+    "id": 1559,
+    "text": "43은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1561,
+    "text": "2진수 1111은(는) 10진수로 15인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1562,
+    "text": "3⁵은(는) 216인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "3⁵ = 243"
+  },
+  {
+    "id": 1563,
+    "text": "로마 숫자 XXIV은(는) 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1565,
+    "text": "336은(는) 12로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1566,
+    "text": "272은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "272 ÷ 9 = 30 (나머지 2)"
+  },
+  {
+    "id": 1567,
+    "text": "3⁴은(는) 81인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1568,
+    "text": "33은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "33 = 3 × 11"
+  },
+  {
+    "id": 1569,
+    "text": "173은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1570,
+    "text": "196의 제곱근은 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√196 = 14"
+  },
+  {
+    "id": 1571,
+    "text": "360은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1573,
+    "text": "25 × 10은(는) 250인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1574,
+    "text": "219은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "219 = 3 × 73"
+  },
+  {
+    "id": 1575,
+    "text": "223은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1576,
+    "text": "8 + 5 × 3은(는) 39인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "8 + (5 × 3) = 23"
+  },
+  {
+    "id": 1577,
+    "text": "495은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1579,
+    "text": "107은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1581,
+    "text": "6³은(는) 216인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1583,
+    "text": "11²은(는) 121인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1586,
+    "text": "170은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "170 ÷ 8 = 21 (나머지 2)"
+  },
+  {
+    "id": 1588,
+    "text": "16²은(는) 252인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16² = 256"
+  },
+  {
+    "id": 1589,
+    "text": "8 + 3 × 8은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1590,
+    "text": "13 + 6 × 3은(는) 57인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13 + (6 × 3) = 31"
+  },
+  {
+    "id": 1592,
+    "text": "171은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "171 = 3 × 57"
+  },
+  {
+    "id": 1594,
+    "text": "17 × 13은(는) 211인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17 × 13 = 221"
+  },
+  {
+    "id": 1595,
+    "text": "79은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1596,
+    "text": "7 + 4 × 4은(는) 44인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "7 + (4 × 4) = 23"
+  },
+  {
+    "id": 1597,
+    "text": "288은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1598,
+    "text": "625의 제곱근은 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√625 = 25"
+  },
+  {
+    "id": 1599,
+    "text": "167은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1600,
+    "text": "57은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "57 = 3 × 19"
+  },
+  {
+    "id": 1602,
+    "text": "119은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "119 = 7 × 17"
+  },
+  {
+    "id": 1603,
+    "text": "로마 숫자 XC은(는) 90인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1604,
+    "text": "6³은(는) 196인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "6³ = 216"
+  },
+  {
+    "id": 1605,
+    "text": "2⁸은(는) 256인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1606,
+    "text": "13²은(는) 181인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13² = 169"
+  },
+  {
+    "id": 1607,
+    "text": "11 + 9 × 6은(는) 65인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1609,
+    "text": "10 + 7 × 6은(는) 52인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1611,
+    "text": "12²은(는) 144인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1613,
+    "text": "13²은(는) 169인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1614,
+    "text": "152은(는) 6로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "152 ÷ 6 = 25 (나머지 2)"
+  },
+  {
+    "id": 1615,
+    "text": "198은(는) 6로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1616,
+    "text": "316은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "316 ÷ 9 = 35 (나머지 1)"
+  },
+  {
+    "id": 1617,
+    "text": "9 + 5 × 7은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1618,
+    "text": "22 × 14은(는) 302인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "22 × 14 = 308"
+  },
+  {
+    "id": 1619,
+    "text": "25 × 8은(는) 200인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1620,
+    "text": "14 + 4 × 8은(는) 144인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 + (4 × 8) = 46"
+  },
+  {
+    "id": 1622,
+    "text": "2진수 1110은(는) 10진수로 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1110₂ = 14"
+  },
+  {
+    "id": 1624,
+    "text": "14 + 9 × 5은(는) 115인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 + (9 × 5) = 59"
+  },
+  {
+    "id": 1625,
+    "text": "4 + 5 × 8은(는) 44인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1626,
+    "text": "338은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "338 ÷ 12 = 28 (나머지 2)"
+  },
+  {
+    "id": 1627,
+    "text": "로마 숫자 DC은(는) 600인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1628,
+    "text": "19²은(는) 357인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "19² = 361"
+  },
+  {
+    "id": 1630,
+    "text": "16 × 13은(는) 198인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 × 13 = 208"
+  },
+  {
+    "id": 1632,
+    "text": "4 + 6 × 2은(는) 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "4 + (6 × 2) = 16"
+  },
+  {
+    "id": 1633,
+    "text": "529의 제곱근은 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1635,
+    "text": "19은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1636,
+    "text": "7 + 5 × 4은(는) 48인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "7 + (5 × 4) = 27"
+  },
+  {
+    "id": 1637,
+    "text": "9각형의 내각의 합은 1260°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1638,
+    "text": "2진수 10100은(는) 10진수로 24인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10100₂ = 20"
+  },
+  {
+    "id": 1639,
+    "text": "로마 숫자 XL은(는) 40인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1640,
+    "text": "115은(는) 6로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "115 ÷ 6 = 19 (나머지 1)"
+  },
+  {
+    "id": 1642,
+    "text": "121은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "121 = 11 × 11"
+  },
+  {
+    "id": 1643,
+    "text": "176은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1644,
+    "text": "441의 제곱근은 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√441 = 21"
+  },
+  {
+    "id": 1645,
+    "text": "199은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1648,
+    "text": "153은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "153 = 3 × 51"
+  },
+  {
+    "id": 1649,
+    "text": "270은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1650,
+    "text": "11 + 5 × 2은(는) 32인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "11 + (5 × 2) = 21"
+  },
+  {
+    "id": 1652,
+    "text": "15 × 12은(는) 174인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 × 12 = 180"
+  },
+  {
+    "id": 1653,
+    "text": "210은(는) 7로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1654,
+    "text": "15 + 4 × 8은(는) 152인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 + (4 × 8) = 47"
+  },
+  {
+    "id": 1655,
+    "text": "2⁴은(는) 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1656,
+    "text": "7 + 4 × 3은(는) 33인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "7 + (4 × 3) = 19"
+  },
+  {
+    "id": 1657,
+    "text": "23²은(는) 529인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1658,
+    "text": "3⁴은(는) 64인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "3⁴ = 81"
+  },
+  {
+    "id": 1659,
+    "text": "10각형의 내각의 합은 1440°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1660,
+    "text": "로마 숫자 XLIX은(는) 51인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XLIX = 49"
+  },
+  {
+    "id": 1664,
+    "text": "5⁴은(는) 500인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "5⁴ = 625"
+  },
+  {
+    "id": 1665,
+    "text": "로마 숫자 MC은(는) 1100인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1669,
+    "text": "2진수 10010은(는) 10진수로 18인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1670,
+    "text": "22 × 10은(는) 226인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "22 × 10 = 220"
+  },
+  {
+    "id": 1671,
+    "text": "102은(는) 6로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1672,
+    "text": "로마 숫자 LX은(는) 40인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "LX = 60"
+  },
+  {
+    "id": 1675,
+    "text": "25 × 15은(는) 375인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1676,
+    "text": "10 + 5 × 8은(는) 120인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10 + (5 × 8) = 50"
+  },
+  {
+    "id": 1677,
+    "text": "315은(는) 9로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1678,
+    "text": "248은(는) 6로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "248 ÷ 6 = 41 (나머지 2)"
+  },
+  {
+    "id": 1679,
+    "text": "264은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1680,
+    "text": "371은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "371 ÷ 9 = 41 (나머지 2)"
+  },
+  {
+    "id": 1681,
+    "text": "121의 제곱근은 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1682,
+    "text": "288은(는) 7로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "288 ÷ 7 = 41 (나머지 1)"
+  },
+  {
+    "id": 1683,
+    "text": "21 × 12은(는) 252인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1687,
+    "text": "47은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1690,
+    "text": "177은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "177 = 3 × 59"
+  },
+  {
+    "id": 1691,
+    "text": "285은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1693,
+    "text": "25 × 14은(는) 350인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1696,
+    "text": "22 × 9은(는) 204인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "22 × 9 = 198"
+  },
+  {
+    "id": 1697,
+    "text": "24 × 6은(는) 144인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1698,
+    "text": "로마 숫자 XIX은(는) 21인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XIX = 19"
+  },
+  {
+    "id": 1700,
+    "text": "17 + 6 × 6은(는) 138인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17 + (6 × 6) = 53"
+  },
+  {
+    "id": 1701,
+    "text": "8 + 6 × 8은(는) 56인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1702,
+    "text": "320은(는) 11로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "320 ÷ 11 = 29 (나머지 1)"
+  },
+  {
+    "id": 1703,
+    "text": "4각형의 내각의 합은 360°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1704,
+    "text": "26 × 15은(는) 396인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "26 × 15 = 390"
+  },
+  {
+    "id": 1705,
+    "text": "14²은(는) 196인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1706,
+    "text": "93은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "93 = 3 × 31"
+  },
+  {
+    "id": 1708,
+    "text": "105은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "105 = 3 × 35"
+  },
+  {
+    "id": 1709,
+    "text": "429은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1712,
+    "text": "199은(는) 11로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "199 ÷ 11 = 18 (나머지 1)"
+  },
+  {
+    "id": 1713,
+    "text": "256의 제곱근은 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1714,
+    "text": "18 × 15은(는) 276인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "18 × 15 = 270"
+  },
+  {
+    "id": 1716,
+    "text": "374은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "374 ÷ 12 = 31 (나머지 2)"
+  },
+  {
+    "id": 1717,
+    "text": "144은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1719,
+    "text": "12 + 9 × 8은(는) 84인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1721,
+    "text": "5 + 3 × 2은(는) 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1723,
+    "text": "252은(는) 9로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1724,
+    "text": "253은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "253 ÷ 12 = 21 (나머지 1)"
+  },
+  {
+    "id": 1726,
+    "text": "2진수 110은(는) 10진수로 8인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "110₂ = 6"
+  },
+  {
+    "id": 1727,
+    "text": "21 × 8은(는) 168인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1728,
+    "text": "10⁴은(는) 1000인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10⁴ = 10000"
+  },
+  {
+    "id": 1730,
+    "text": "24 × 15은(는) 366인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24 × 15 = 360"
+  },
+  {
+    "id": 1732,
+    "text": "17 × 10은(는) 180인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17 × 10 = 170"
+  },
+  {
+    "id": 1733,
+    "text": "5 + 8 × 8은(는) 69인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1734,
+    "text": "9³은(는) 719인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "9³ = 729"
+  },
+  {
+    "id": 1736,
+    "text": "2⁹은(는) 256인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "2⁹ = 512"
+  },
+  {
+    "id": 1737,
+    "text": "10⁵은(는) 100000인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1739,
+    "text": "8³은(는) 512인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1740,
+    "text": "2진수 1011은(는) 10진수로 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1011₂ = 11"
+  },
+  {
+    "id": 1741,
+    "text": "3각형의 내각의 합은 180°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1742,
+    "text": "로마 숫자 XCIX은(는) 101인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XCIX = 99"
+  },
+  {
+    "id": 1743,
+    "text": "225의 제곱근은 15인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1744,
+    "text": "25²은(는) 615인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "25² = 625"
+  },
+  {
+    "id": 1745,
+    "text": "5 + 7 × 8은(는) 61인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1746,
+    "text": "203은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "203 = 7 × 29"
+  },
+  {
+    "id": 1747,
+    "text": "13 + 3 × 3은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1748,
+    "text": "289의 제곱근은 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√289 = 17"
+  },
+  {
+    "id": 1749,
+    "text": "2진수 1011은(는) 10진수로 11인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1750,
+    "text": "24 × 13은(는) 302인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24 × 13 = 312"
+  },
+  {
+    "id": 1751,
+    "text": "2진수 1010은(는) 10진수로 10인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1752,
+    "text": "63은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "63 = 3 × 21"
+  },
+  {
+    "id": 1753,
+    "text": "로마 숫자 XIX은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1754,
+    "text": "161은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "161 = 7 × 23"
+  },
+  {
+    "id": 1756,
+    "text": "241은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "241 ÷ 8 = 30 (나머지 1)"
+  },
+  {
+    "id": 1757,
+    "text": "6 + 4 × 4은(는) 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1759,
+    "text": "169의 제곱근은 13인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1760,
+    "text": "14 + 8 × 8은(는) 176인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 + (8 × 8) = 78"
+  },
+  {
+    "id": 1763,
+    "text": "7³은(는) 343인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1764,
+    "text": "117은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "117 = 3 × 39"
+  },
+  {
+    "id": 1765,
+    "text": "22 × 8은(는) 176인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1767,
+    "text": "13 + 3 × 2은(는) 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1768,
+    "text": "24 × 9은(는) 206인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24 × 9 = 216"
+  },
+  {
+    "id": 1769,
+    "text": "191은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1770,
+    "text": "15²은(는) 235인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15² = 225"
+  },
+  {
+    "id": 1771,
+    "text": "179은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1773,
+    "text": "22 × 7은(는) 154인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1774,
+    "text": "10 + 7 × 3은(는) 51인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10 + (7 × 3) = 31"
+  },
+  {
+    "id": 1775,
+    "text": "168은(는) 12로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1776,
+    "text": "99은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "99 = 3 × 33"
+  },
+  {
+    "id": 1777,
+    "text": "2진수 100000은(는) 10진수로 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1779,
+    "text": "2진수 11111은(는) 10진수로 31인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1780,
+    "text": "4 + 4 × 8은(는) 64인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "4 + (4 × 8) = 36"
+  },
+  {
+    "id": 1785,
+    "text": "14 × 12은(는) 168인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1786,
+    "text": "8³은(는) 504인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "8³ = 512"
+  },
+  {
+    "id": 1787,
+    "text": "61은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1789,
+    "text": "83은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1790,
+    "text": "22 × 11은(는) 252인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "22 × 11 = 242"
+  },
+  {
+    "id": 1791,
+    "text": "26 × 8은(는) 208인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1793,
+    "text": "71은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1794,
+    "text": "225의 제곱근은 13인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√225 = 15"
+  },
+  {
+    "id": 1795,
+    "text": "2¹⁰은(는) 1024인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1798,
+    "text": "159은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "159 = 3 × 53"
+  },
+  {
+    "id": 1799,
+    "text": "5⁴은(는) 625인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1800,
+    "text": "211은(는) 11로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "211 ÷ 11 = 19 (나머지 2)"
+  },
+  {
+    "id": 1802,
+    "text": "253은(는) 7로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "253 ÷ 7 = 36 (나머지 1)"
+  },
+  {
+    "id": 1803,
+    "text": "14 × 10은(는) 140인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1804,
+    "text": "8 + 4 × 5은(는) 60인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "8 + (4 × 5) = 28"
+  },
+  {
+    "id": 1805,
+    "text": "17 + 3 × 2은(는) 23인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1806,
+    "text": "로마 숫자 MMXX은(는) 2010인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "MMXX = 2020"
+  },
+  {
+    "id": 1808,
+    "text": "8 + 3 × 4은(는) 44인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "8 + (3 × 4) = 20"
+  },
+  {
+    "id": 1809,
+    "text": "625의 제곱근은 25인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1812,
+    "text": "235은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "235 ÷ 9 = 26 (나머지 1)"
+  },
+  {
+    "id": 1816,
+    "text": "21 × 7은(는) 137인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "21 × 7 = 147"
+  },
+  {
+    "id": 1817,
+    "text": "37은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1818,
+    "text": "로마 숫자 MM은(는) 1000인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "MM = 2000"
+  },
+  {
+    "id": 1819,
+    "text": "로마 숫자 CX은(는) 110인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1820,
+    "text": "324의 제곱근은 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√324 = 18"
+  },
+  {
+    "id": 1823,
+    "text": "198은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1825,
+    "text": "127은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1826,
+    "text": "135은(는) 7로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "135 ÷ 7 = 19 (나머지 2)"
+  },
+  {
+    "id": 1828,
+    "text": "14²은(는) 208인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14² = 196"
+  },
+  {
+    "id": 1829,
+    "text": "27 × 11은(는) 297인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1831,
+    "text": "25 × 7은(는) 175인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1832,
+    "text": "183은(는) 7로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "183 ÷ 7 = 26 (나머지 1)"
+  },
+  {
+    "id": 1835,
+    "text": "23 × 11은(는) 253인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1837,
+    "text": "163은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1838,
+    "text": "13 × 15은(는) 189인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13 × 15 = 195"
+  },
+  {
+    "id": 1839,
+    "text": "143은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1840,
+    "text": "2진수 101은(는) 10진수로 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "101₂ = 5"
+  },
+  {
+    "id": 1841,
+    "text": "26 × 7은(는) 182인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1842,
+    "text": "193은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "193 ÷ 8 = 24 (나머지 1)"
+  },
+  {
+    "id": 1843,
+    "text": "41은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1844,
+    "text": "2진수 1100은(는) 10진수로 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1100₂ = 12"
+  },
+  {
+    "id": 1845,
+    "text": "484의 제곱근은 22인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1848,
+    "text": "4³은(는) 48인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "4³ = 64"
+  },
+  {
+    "id": 1849,
+    "text": "25 × 13은(는) 325인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1850,
+    "text": "5각형의 내각의 합은 450°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(5 − 2) × 180° = 540°"
+  },
+  {
+    "id": 1851,
+    "text": "로마 숫자 XCIX은(는) 99인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1852,
+    "text": "201은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "201 = 3 × 67"
+  },
+  {
+    "id": 1855,
+    "text": "227은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "text": "362은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "362 ÷ 9 = 40 (나머지 2)"
+  },
+  {
+    "id": 1857,
+    "text": "2진수 10000은(는) 10진수로 16인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1858,
+    "text": "18²은(는) 336인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "18² = 324"
+  },
+  {
+    "id": 1859,
+    "text": "2⁶은(는) 64인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1860,
+    "text": "182은(는) 15로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "182 ÷ 15 = 12 (나머지 2)"
+  },
+  {
+    "id": 1861,
+    "text": "16 × 9은(는) 144인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1864,
+    "text": "256의 제곱근은 18인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√256 = 16"
+  },
+  {
+    "id": 1867,
+    "text": "137은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1868,
+    "text": "15 + 9 × 6은(는) 144인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 + (9 × 6) = 69"
+  },
+  {
+    "id": 1869,
+    "text": "233은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1870,
+    "text": "182은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "182 ÷ 12 = 15 (나머지 2)"
+  },
+  {
+    "id": 1871,
+    "text": "289의 제곱근은 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1872,
+    "text": "361의 제곱근은 17인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√361 = 19"
+  },
+  {
+    "id": 1873,
+    "text": "24 × 14은(는) 336인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1874,
+    "text": "2진수 10000은(는) 10진수로 20인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10000₂ = 16"
+  },
+  {
+    "id": 1875,
+    "text": "15 + 5 × 6은(는) 45인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1876,
+    "text": "51은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "51 = 3 × 17"
+  },
+  {
+    "id": 1877,
+    "text": "109은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1878,
+    "text": "21 × 10은(는) 220인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "21 × 10 = 210"
+  },
+  {
+    "id": 1880,
+    "text": "14 + 3 × 5은(는) 85인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 + (3 × 5) = 29"
+  },
+  {
+    "id": 1881,
+    "text": "19 × 13은(는) 247인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1882,
+    "text": "9 + 4 × 3은(는) 39인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "9 + (4 × 3) = 21"
+  },
+  {
+    "id": 1883,
+    "text": "440은(는) 11로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1884,
+    "text": "25 × 6은(는) 156인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "25 × 6 = 150"
+  },
+  {
+    "id": 1885,
+    "text": "31은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1886,
+    "text": "123은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "123 = 3 × 41"
+  },
+  {
+    "id": 1888,
+    "text": "27 × 6은(는) 172인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "27 × 6 = 162"
+  },
+  {
+    "id": 1889,
+    "text": "101은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1890,
+    "text": "144의 제곱근은 11인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√144 = 12"
+  },
+  {
+    "id": 1891,
+    "text": "204은(는) 12로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1892,
+    "text": "12 + 5 × 6은(는) 102인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "12 + (5 × 6) = 42"
+  },
+  {
+    "id": 1893,
+    "text": "113은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1895,
+    "text": "231은(는) 7로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1896,
+    "text": "21 × 6은(는) 136인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "21 × 6 = 126"
+  },
+  {
+    "id": 1897,
+    "text": "12 + 5 × 4은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1898,
+    "text": "로마 숫자 XIV은(는) 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XIV = 14"
+  },
+  {
+    "id": 1899,
+    "text": "128은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1902,
+    "text": "195은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "195 = 3 × 65"
+  },
+  {
+    "id": 1904,
+    "text": "2진수 11111은(는) 10진수로 29인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "11111₂ = 31"
+  },
+  {
+    "id": 1905,
+    "text": "23은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1906,
+    "text": "19 × 11은(는) 215인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "19 × 11 = 209"
+  },
+  {
+    "id": 1907,
+    "text": "272은(는) 8로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1908,
+    "text": "13 + 8 × 4은(는) 84인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13 + (8 × 4) = 45"
+  },
+  {
+    "id": 1909,
+    "text": "15 × 13은(는) 195인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1912,
+    "text": "5³은(는) 75인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "5³ = 125"
+  },
+  {
+    "id": 1914,
+    "text": "20²은(는) 396인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "20² = 400"
+  },
+  {
+    "id": 1916,
+    "text": "24²은(는) 588인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24² = 576"
+  },
+  {
+    "id": 1917,
+    "text": "16²은(는) 256인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1918,
+    "text": "13 + 8 × 6은(는) 126인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "13 + (8 × 6) = 61"
+  },
+  {
+    "id": 1919,
+    "text": "2진수 110은(는) 10진수로 6인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1920,
+    "text": "24 × 10은(는) 234인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24 × 10 = 240"
+  },
+  {
+    "id": 1922,
+    "text": "207은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "207 = 3 × 69"
+  },
+  {
+    "id": 1924,
+    "text": "10 + 9 × 7은(는) 133인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10 + (9 × 7) = 73"
+  },
+  {
+    "id": 1925,
+    "text": "17은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1926,
+    "text": "2진수 111은(는) 10진수로 9인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "111₂ = 7"
+  },
+  {
+    "id": 1928,
+    "text": "27 × 8은(는) 210인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "27 × 8 = 216"
+  },
+  {
+    "id": 1930,
+    "text": "14 + 8 × 2은(는) 44인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 + (8 × 2) = 30"
+  },
+  {
+    "id": 1931,
+    "text": "13 + 6 × 7은(는) 55인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1932,
+    "text": "8각형의 내각의 합은 990°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(8 − 2) × 180° = 1080°"
+  },
+  {
+    "id": 1933,
+    "text": "324은(는) 9로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1934,
+    "text": "3각형의 내각의 합은 270°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(3 − 2) × 180° = 180°"
+  },
+  {
+    "id": 1935,
+    "text": "22 × 6은(는) 132인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1936,
+    "text": "10각형의 내각의 합은 1530°인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "(10 − 2) × 180° = 1440°"
+  },
+  {
+    "id": 1937,
+    "text": "로마 숫자 XLII은(는) 42인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1938,
+    "text": "451은(는) 15로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "451 ÷ 15 = 30 (나머지 1)"
+  },
+  {
+    "id": 1941,
+    "text": "73은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1942,
+    "text": "129은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "129 = 3 × 43"
+  },
+  {
+    "id": 1944,
+    "text": "6 + 8 × 2은(는) 28인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "6 + (8 × 2) = 22"
+  },
+  {
+    "id": 1946,
+    "text": "169은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "169 ÷ 12 = 14 (나머지 1)"
+  },
+  {
+    "id": 1949,
+    "text": "149은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1950,
+    "text": "11²은(는) 125인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "11² = 121"
+  },
+  {
+    "id": 1951,
+    "text": "15²은(는) 225인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1952,
+    "text": "21²은(는) 445인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "21² = 441"
+  },
+  {
+    "id": 1953,
+    "text": "2⁹은(는) 512인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1955,
+    "text": "22²은(는) 484인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1957,
+    "text": "4⁴은(는) 256인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1958,
+    "text": "17 × 12은(는) 214인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17 × 12 = 204"
+  },
+  {
+    "id": 1959,
+    "text": "181은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1961,
+    "text": "13 + 5 × 5은(는) 38인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1965,
+    "text": "2진수 1110은(는) 10진수로 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1966,
+    "text": "154은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "154 ÷ 8 = 19 (나머지 2)"
+  },
+  {
+    "id": 1967,
+    "text": "576의 제곱근은 24인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1969,
+    "text": "5각형의 내각의 합은 540°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1971,
+    "text": "23 × 9은(는) 207인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1972,
+    "text": "로마 숫자 CX은(는) 90인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "CX = 110"
+  },
+  {
+    "id": 1974,
+    "text": "17²은(는) 279인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "17² = 289"
+  },
+  {
+    "id": 1975,
+    "text": "2⁷은(는) 128인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1976,
+    "text": "137은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "137 ÷ 8 = 17 (나머지 1)"
+  },
+  {
+    "id": 1977,
+    "text": "21 × 15은(는) 315인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1978,
+    "text": "350은(는) 12로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "350 ÷ 12 = 29 (나머지 2)"
+  },
+  {
+    "id": 1979,
+    "text": "25 × 9은(는) 225인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1981,
+    "text": "로마 숫자 CM은(는) 900인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1982,
+    "text": "15 × 8은(는) 110인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1985,
+    "text": "20 × 14은(는) 280인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1986,
+    "text": "로마 숫자 XXIV은(는) 26인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XXIV = 24"
+  },
+  {
+    "id": 1987,
+    "text": "6 + 4 × 7은(는) 34인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1988,
+    "text": "로마 숫자 DC은(는) 400인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "DC = 600"
+  },
+  {
+    "id": 1990,
+    "text": "16 + 7 × 5은(는) 115인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 + (7 × 5) = 51"
+  },
+  {
+    "id": 1992,
+    "text": "14 × 11은(는) 148인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "14 × 11 = 154"
+  },
+  {
+    "id": 1993,
+    "text": "211은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1994,
+    "text": "254은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "254 ÷ 9 = 28 (나머지 2)"
+  },
+  {
+    "id": 1995,
+    "text": "11 + 8 × 4은(는) 43인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1996,
+    "text": "23²은(는) 533인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "23² = 529"
+  },
+  {
+    "id": 1997,
+    "text": "8 + 4 × 6은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 1998,
+    "text": "27 × 7은(는) 199인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "27 × 7 = 189"
+  },
+  {
+    "id": 1999,
+    "text": "361의 제곱근은 19인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2003,
+    "text": "16 × 14은(는) 224인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2004,
+    "text": "255은(는) 11로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "255 ÷ 11 = 23 (나머지 2)"
+  },
+  {
+    "id": 2005,
+    "text": "7 + 5 × 2은(는) 17인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2006,
+    "text": "26 × 14은(는) 358인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "26 × 14 = 364"
+  },
+  {
+    "id": 2007,
+    "text": "25²은(는) 625인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2008,
+    "text": "16 × 8은(는) 138인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 × 8 = 128"
+  },
+  {
+    "id": 2009,
+    "text": "157은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2010,
+    "text": "로마 숫자 XC은(는) 110인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "XC = 90"
+  },
+  {
+    "id": 2011,
+    "text": "139은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2012,
+    "text": "111은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "111 = 3 × 37"
+  },
+  {
+    "id": 2014,
+    "text": "7 + 9 × 8은(는) 128인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "7 + (9 × 8) = 79"
+  },
+  {
+    "id": 2015,
+    "text": "24²은(는) 576인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2016,
+    "text": "133은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "133 = 7 × 19"
+  },
+  {
+    "id": 2018,
+    "text": "15 × 14은(는) 220인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 × 14 = 210"
+  },
+  {
+    "id": 2019,
+    "text": "29은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2021,
+    "text": "196은(는) 7로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2022,
+    "text": "121의 제곱근은 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√121 = 11"
+  },
+  {
+    "id": 2025,
+    "text": "420은(는) 15로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2026,
+    "text": "18 × 11은(는) 208인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "18 × 11 = 198"
+  },
+  {
+    "id": 2027,
+    "text": "21²은(는) 441인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2029,
+    "text": "6 + 7 × 8은(는) 62인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2030,
+    "text": "27은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "27 = 3 × 9"
+  },
+  {
+    "id": 2031,
+    "text": "182은(는) 7로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2034,
+    "text": "18 × 14은(는) 258인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "18 × 14 = 252"
+  },
+  {
+    "id": 2035,
+    "text": "400의 제곱근은 20인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2036,
+    "text": "8 + 9 × 3은(는) 51인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "8 + (9 × 3) = 35"
+  },
+  {
+    "id": 2037,
+    "text": "97은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2038,
+    "text": "39은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "39 = 3 × 13"
+  },
+  {
+    "id": 2039,
+    "text": "20 × 15은(는) 300인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2040,
+    "text": "187은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "187 = 11 × 17"
+  },
+  {
+    "id": 2041,
+    "text": "2진수 101은(는) 10진수로 5인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2042,
+    "text": "231은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "231 = 3 × 77"
+  },
+  {
+    "id": 2044,
+    "text": "400의 제곱근은 22인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√400 = 20"
+  },
+  {
+    "id": 2045,
+    "text": "103은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2046,
+    "text": "326은(는) 9로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "326 ÷ 9 = 36 (나머지 2)"
+  },
+  {
+    "id": 2047,
+    "text": "133은(는) 7로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2048,
+    "text": "2진수 1010은(는) 10진수로 8인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1010₂ = 10"
+  },
+  {
+    "id": 2049,
+    "text": "로마 숫자 MMXX은(는) 2020인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2050,
+    "text": "237은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "237 = 3 × 79"
+  },
+  {
+    "id": 2051,
+    "text": "2진수 111은(는) 10진수로 7인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2052,
+    "text": "로마 숫자 MD은(는) 1400인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "MD = 1500"
+  },
+  {
+    "id": 2053,
+    "text": "12 + 7 × 6은(는) 54인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2054,
+    "text": "로마 숫자 CD은(는) 600인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "CD = 400"
+  },
+  {
+    "id": 2055,
+    "text": "22 × 15은(는) 330인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2056,
+    "text": "2진수 10010은(는) 10진수로 16인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10010₂ = 18"
+  },
+  {
+    "id": 2057,
+    "text": "196의 제곱근은 14인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2059,
+    "text": "로마 숫자 XLIX은(는) 49인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2060,
+    "text": "15 + 4 × 4은(는) 76인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "15 + (4 × 4) = 31"
+  },
+  {
+    "id": 2061,
+    "text": "12각형의 내각의 합은 1800°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2062,
+    "text": "2진수 1101은(는) 10진수로 17인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "1101₂ = 13"
+  },
+  {
+    "id": 2063,
+    "text": "23 × 14은(는) 322인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2065,
+    "text": "8각형의 내각의 합은 1080°인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2067,
+    "text": "16 × 10은(는) 160인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2069,
+    "text": "18 × 7은(는) 126인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2070,
+    "text": "6 + 7 × 5은(는) 65인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "6 + (7 × 5) = 41"
+  },
+  {
+    "id": 2071,
+    "text": "로마 숫자 CD은(는) 400인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2072,
+    "text": "282은(는) 8로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "282 ÷ 8 = 35 (나머지 2)"
+  },
+  {
+    "id": 2073,
+    "text": "17²은(는) 289인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2074,
+    "text": "7 + 4 × 8은(는) 88인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "7 + (4 × 8) = 39"
+  },
+  {
+    "id": 2075,
+    "text": "2진수 1100은(는) 10진수로 12인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2076,
+    "text": "10⁵은(는) 10000인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "10⁵ = 100000"
+  },
+  {
+    "id": 2077,
+    "text": "9³은(는) 729인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2078,
+    "text": "81은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "81 = 3 × 27"
+  },
+  {
+    "id": 2080,
+    "text": "217은(는) 소수인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "217 = 7 × 31"
+  },
+  {
+    "id": 2081,
+    "text": "67은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2084,
+    "text": "19 × 9은(는) 165인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "19 × 9 = 171"
+  },
+  {
+    "id": 2085,
+    "text": "229은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2087,
+    "text": "2⁵은(는) 32인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2088,
+    "text": "225은(는) 7로 나누어떨어지나요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "225 ÷ 7 = 32 (나머지 1)"
+  },
+  {
+    "id": 2089,
+    "text": "27 × 12은(는) 324인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2090,
+    "text": "2⁴은(는) 12인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "2⁴ = 16"
+  },
+  {
+    "id": 2091,
+    "text": "151은(는) 소수인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2092,
+    "text": "27 × 9은(는) 249인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "27 × 9 = 243"
+  },
+  {
+    "id": 2093,
+    "text": "144의 제곱근은 12인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2094,
+    "text": "2⁸은(는) 128인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "2⁸ = 256"
+  },
+  {
+    "id": 2095,
+    "text": "로마 숫자 MM은(는) 2000인가요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2096,
+    "text": "16 × 15은(는) 230인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "16 × 15 = 240"
+  },
+  {
+    "id": 2097,
+    "text": "300은(는) 12로 나누어떨어지나요?",
+    "answer": true,
+    "category": "수학·논리",
+    "level": 3
+  },
+  {
+    "id": 2098,
+    "text": "24 × 7은(는) 178인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "24 × 7 = 168"
+  },
+  {
+    "id": 2100,
+    "text": "529의 제곱근은 25인가요?",
+    "answer": false,
+    "category": "수학·논리",
+    "level": 3,
+    "explanation": "√529 = 23"
+  }
+]

@@ -12,7 +12,7 @@ public struct StoreProductSheet: UIViewControllerRepresentable {
     public let campaignToken: String
     @Environment(\.dismiss) private var dismiss
 
-    public init(appID: Int = StoreProductSheet.iLoveReadAppID, campaignToken: String = "iloveeyes") {
+    public init(appID: Int = StoreProductSheet.iLoveReadAppID, campaignToken: String = "ilovereset") {
         self.appID = appID
         self.campaignToken = campaignToken
     }

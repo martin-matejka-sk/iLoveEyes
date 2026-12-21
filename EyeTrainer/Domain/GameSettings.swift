@@ -99,6 +99,29 @@ public struct GameSettings: Sendable, Equatable, Codable {
     /// Optional live sensor diagnostics HUD (gaze bar, head angle, face distance).
     public var showDiagnosticsHUD: Bool
 
+    /// Active workout mode (Eyes, Neck, Back, or Mix). Defaults to `.eyes`.
+    public var exerciseMode: ExerciseMode
+
+    /// Dynamic estimated session duration in seconds based on round count, reading, answering, and result timings.
+    public var estimatedSessionSeconds: Int? {
+        guard let rounds = totalRounds, rounds > 0 else { return nil }
+        var totalSeconds = 2.0 // initial calibration
+        for round in 1...rounds {
+            let ex = exerciseMode.exercise(forRound: round, totalRounds: rounds)
+            // Stretch rounds typically lock in around ~2.6s (grace + 2s hold); eye rounds use answeringInterval.
+            let answerSec = ex.isStretch ? 2.6 : answeringInterval
+            totalSeconds += readingInterval + answerSec + min(resultDisplayDuration, 3.5)
+        }
+        return Int(totalSeconds.rounded())
+    }
+
+    /// Concise dynamic duration label (e.g. `~1 min`, `~2 min`, `∞`) matching actual session settings.
+    public var estimatedDurationLabel: String {
+        guard let secs = estimatedSessionSeconds else { return "∞" }
+        let minutes = max(1, Int((Double(secs) / 60.0).rounded()))
+        return "~\(minutes) min"
+    }
+
     public init(
         readingInterval: TimeInterval = 5.0,
         answeringInterval: TimeInterval = 3.0,
@@ -114,7 +137,8 @@ public struct GameSettings: Sendable, Equatable, Codable {
         headTurnToleranceDegrees: Double = 18.0,
         resultDisplayDuration: TimeInterval = 4.0,
         language: AppLanguage = .systemDefault,
-        showDiagnosticsHUD: Bool = false
+        showDiagnosticsHUD: Bool = false,
+        exerciseMode: ExerciseMode = .eyes
     ) {
         self.readingInterval = readingInterval
         self.answeringInterval = answeringInterval
@@ -131,5 +155,27 @@ public struct GameSettings: Sendable, Equatable, Codable {
         self.resultDisplayDuration = resultDisplayDuration
         self.language = language
         self.showDiagnosticsHUD = showDiagnosticsHUD
+        self.exerciseMode = exerciseMode
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        self.readingInterval = try c.decodeIfPresent(TimeInterval.self, forKey: .readingInterval) ?? 5.0
+        self.answeringInterval = try c.decodeIfPresent(TimeInterval.self, forKey: .answeringInterval) ?? 3.0
+        self.detectionGraceDelay = try c.decodeIfPresent(TimeInterval.self, forKey: .detectionGraceDelay) ?? 0.75
+        self.totalRounds = try c.decodeIfPresent(Int?.self, forKey: .totalRounds) ?? 8
+        self.difficultyMode = try c.decodeIfPresent(DifficultyMode.self, forKey: .difficultyMode) ?? .adaptive
+        let decodedCats = try c.decodeIfPresent(Set<QuizCategory>.self, forKey: .selectedCategories) ?? QuizCategory.defaultTriviaSelection
+        self.selectedCategories = decodedCats.isEmpty ? QuizCategory.defaultTriviaSelection : decodedCats
+        self.dailyBreakGoal = max(1, try c.decodeIfPresent(Int.self, forKey: .dailyBreakGoal) ?? 5)
+        self.reminder = try c.decodeIfPresent(ReminderSettings.self, forKey: .reminder) ?? ReminderSettings()
+        self.glassesMode = try c.decodeIfPresent(Bool.self, forKey: .glassesMode) ?? false
+        self.soundEnabled = try c.decodeIfPresent(Bool.self, forKey: .soundEnabled) ?? true
+        self.hapticsEnabled = try c.decodeIfPresent(Bool.self, forKey: .hapticsEnabled) ?? true
+        self.headTurnToleranceDegrees = try c.decodeIfPresent(Double.self, forKey: .headTurnToleranceDegrees) ?? 18.0
+        self.resultDisplayDuration = try c.decodeIfPresent(TimeInterval.self, forKey: .resultDisplayDuration) ?? 4.0
+        self.language = try c.decodeIfPresent(AppLanguage.self, forKey: .language) ?? .systemDefault
+        self.showDiagnosticsHUD = try c.decodeIfPresent(Bool.self, forKey: .showDiagnosticsHUD) ?? false
+        self.exerciseMode = try c.decodeIfPresent(ExerciseMode.self, forKey: .exerciseMode) ?? .eyes
     }
 }

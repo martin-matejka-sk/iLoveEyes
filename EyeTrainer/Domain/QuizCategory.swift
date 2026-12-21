@@ -6,13 +6,14 @@ public enum QuizCategory: String, CaseIterable, Sendable, Codable, Identifiable,
     case history
     case nature
     case geography
+    case bodyAndMyths
     case math
 
     public var id: String { rawValue }
 
-    /// Default "Smart Trivia" selection (Curiosity Gap focus; quick arithmetic is opt-in).
+    /// Default "Smart Trivia" selection (Curiosity Gap & Wellness focus; quick arithmetic is opt-in).
     public static let defaultTriviaSelection: Set<QuizCategory> = [
-        .science, .history, .nature, .geography
+        .science, .history, .nature, .geography, .bodyAndMyths
     ]
 
     public var symbolName: String {
@@ -21,6 +22,7 @@ public enum QuizCategory: String, CaseIterable, Sendable, Codable, Identifiable,
         case .history: return "clock.arrow.circlepath"
         case .nature: return "leaf.fill"
         case .geography: return "globe.europe.africa.fill"
+        case .bodyAndMyths: return "heart.text.square.fill"
         case .math: return "function"
         }
     }
@@ -31,6 +33,7 @@ public enum QuizCategory: String, CaseIterable, Sendable, Codable, Identifiable,
         case .history: return L10n.t(.catHistory, lang: lang)
         case .nature: return L10n.t(.catNature, lang: lang)
         case .geography: return L10n.t(.catGeography, lang: lang)
+        case .bodyAndMyths: return L10n.t(.catBodyAndMyths, lang: lang)
         case .math: return L10n.t(.catMath, lang: lang)
         }
     }
@@ -57,6 +60,14 @@ public enum QuizCategory: String, CaseIterable, Sendable, Codable, Identifiable,
         if lower.contains("geo") || lower.contains("géo") || lower.contains("erd")
             || lower.contains("地理") || lower.contains("지리") || lower.contains("الجغرافيا") {
             return .geography
+        }
+
+        // Body, Ergonomics & Myths
+        if lower.contains("mýt") || lower.contains("myt") || lower.contains("ergonom")
+            || lower.contains("telo") || lower.contains("tělo") || lower.contains("mito")
+            || lower.contains("mythe") || lower.contains("körper & mythen") || lower.contains("健康")
+            || lower.contains("神話") || lower.contains("신체") || lower.contains("خرافات") {
+            return .bodyAndMyths
         }
 
         // Nature & Body

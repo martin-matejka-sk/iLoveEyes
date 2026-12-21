@@ -1,0 +1,9038 @@
+[
+  {
+    "id": 4,
+    "text": "18 + 13 は 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "18 + 13 = 31"
+  },
+  {
+    "id": 5,
+    "text": "11 + 19 は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 6,
+    "text": "30 − 11 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "30 − 11 = 19"
+  },
+  {
+    "id": 8,
+    "text": "28 − 10 は 19 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 − 10 = 18"
+  },
+  {
+    "id": 21,
+    "text": "23 − 10 は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 28,
+    "text": "27 + 22 は 51 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "27 + 22 = 49"
+  },
+  {
+    "id": 30,
+    "text": "52 − 14 は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "52 − 14 = 38"
+  },
+  {
+    "id": 33,
+    "text": "60 の 10% は 6 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 40,
+    "text": "21 + 16 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "21 + 16 = 37"
+  },
+  {
+    "id": 53,
+    "text": "13 + 17 は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 59,
+    "text": "36 − 14 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 63,
+    "text": "26 + 21 は 47 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 64,
+    "text": "40 の 25% は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25% × 40 = 10"
+  },
+  {
+    "id": 69,
+    "text": "80 の 50% は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 71,
+    "text": "29 − 12 は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 72,
+    "text": "48 − 10 は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "48 − 10 = 38"
+  },
+  {
+    "id": 73,
+    "text": "25 + 15 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 75,
+    "text": "18 + 12 は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 76,
+    "text": "20 + 11 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "20 + 11 = 31"
+  },
+  {
+    "id": 85,
+    "text": "23 + 14 は 37 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 86,
+    "text": "26 + 10 は 35 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "26 + 10 = 36"
+  },
+  {
+    "id": 90,
+    "text": "28 + 20 は 46 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 + 20 = 48"
+  },
+  {
+    "id": 91,
+    "text": "38 − 15 は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 95,
+    "text": "52 − 16 は 36 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 97,
+    "text": "200 の 50% は 100 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 98,
+    "text": "50 − 13 は 35 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "50 − 13 = 37"
+  },
+  {
+    "id": 106,
+    "text": "29 + 20 は 46 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "29 + 20 = 49"
+  },
+  {
+    "id": 115,
+    "text": "16 + 17 は 33 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 116,
+    "text": "53 − 17 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "53 − 17 = 36"
+  },
+  {
+    "id": 118,
+    "text": "100 の 10% は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "10% × 100 = 10"
+  },
+  {
+    "id": 123,
+    "text": "29 + 19 は 48 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 124,
+    "text": "28 − 12 は 13 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 − 12 = 16"
+  },
+  {
+    "id": 125,
+    "text": "13 + 21 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 126,
+    "text": "28 − 15 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 − 15 = 13"
+  },
+  {
+    "id": 130,
+    "text": "16 + 10 は 25 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "16 + 10 = 26"
+  },
+  {
+    "id": 133,
+    "text": "19 + 13 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 138,
+    "text": "27 + 12 は 37 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "27 + 12 = 39"
+  },
+  {
+    "id": 141,
+    "text": "26 + 18 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 148,
+    "text": "28 + 10 は 41 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 + 10 = 38"
+  },
+  {
+    "id": 152,
+    "text": "400 の 50% は 205 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "50% × 400 = 200"
+  },
+  {
+    "id": 157,
+    "text": "39 − 10 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 158,
+    "text": "12 + 20 は 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "12 + 20 = 32"
+  },
+  {
+    "id": 160,
+    "text": "41 − 12 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "41 − 12 = 29"
+  },
+  {
+    "id": 161,
+    "text": "29 + 18 は 47 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 166,
+    "text": "31 − 11 は 22 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "31 − 11 = 20"
+  },
+  {
+    "id": 185,
+    "text": "26 + 12 は 38 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 186,
+    "text": "33 − 16 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "33 − 16 = 17"
+  },
+  {
+    "id": 187,
+    "text": "18 + 24 は 42 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 189,
+    "text": "46 − 14 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 190,
+    "text": "33 − 13 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "33 − 13 = 20"
+  },
+  {
+    "id": 194,
+    "text": "32 − 19 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "32 − 19 = 13"
+  },
+  {
+    "id": 195,
+    "text": "54 − 17 は 37 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 196,
+    "text": "14 + 24 は 37 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "14 + 24 = 38"
+  },
+  {
+    "id": 197,
+    "text": "47 − 12 は 35 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 202,
+    "text": "100 の 25% は 30 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25% × 100 = 25"
+  },
+  {
+    "id": 208,
+    "text": "39 − 13 は 24 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "39 − 13 = 26"
+  },
+  {
+    "id": 212,
+    "text": "28 + 13 は 39 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 + 13 = 41"
+  },
+  {
+    "id": 218,
+    "text": "25 + 10 は 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25 + 10 = 35"
+  },
+  {
+    "id": 221,
+    "text": "47 − 11 は 36 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 223,
+    "text": "11 + 18 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 228,
+    "text": "100 の 50% は 60 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "50% × 100 = 50"
+  },
+  {
+    "id": 233,
+    "text": "16 + 22 は 38 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 236,
+    "text": "54 − 12 は 45 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "54 − 12 = 42"
+  },
+  {
+    "id": 240,
+    "text": "31 − 14 は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "31 − 14 = 17"
+  },
+  {
+    "id": 245,
+    "text": "27 − 12 は 15 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 247,
+    "text": "46 − 19 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 255,
+    "text": "19 + 18 は 37 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 256,
+    "text": "27 + 13 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "27 + 13 = 40"
+  },
+  {
+    "id": 257,
+    "text": "40 の 50% は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 261,
+    "text": "200 の 25% は 50 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 262,
+    "text": "38 − 18 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "38 − 18 = 20"
+  },
+  {
+    "id": 263,
+    "text": "30 − 14 は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 271,
+    "text": "29 + 24 は 53 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 276,
+    "text": "30 − 15 は 14 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "30 − 15 = 15"
+  },
+  {
+    "id": 279,
+    "text": "18 + 4 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 281,
+    "text": "17 − 11 は 6 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 285,
+    "text": "15 + 8 は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 295,
+    "text": "53 − 8 は 45 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 297,
+    "text": "10 + 24 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 298,
+    "text": "49 − 13 は 37 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "49 − 13 = 36"
+  },
+  {
+    "id": 299,
+    "text": "30 − 5 は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 305,
+    "text": "18 + 22 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 308,
+    "text": "49 − 16 は 35 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "49 − 16 = 33"
+  },
+  {
+    "id": 313,
+    "text": "23 − 7 は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 315,
+    "text": "26 − 4 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 318,
+    "text": "29 + 23 は 49 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "29 + 23 = 52"
+  },
+  {
+    "id": 321,
+    "text": "9 + 14 は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 322,
+    "text": "20 + 10 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "20 + 10 = 30"
+  },
+  {
+    "id": 331,
+    "text": "14 + 10 は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 335,
+    "text": "30 − 17 は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 336,
+    "text": "18 + 18 は 39 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "18 + 18 = 36"
+  },
+  {
+    "id": 337,
+    "text": "34 − 18 は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 338,
+    "text": "38 − 7 は 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "38 − 7 = 31"
+  },
+  {
+    "id": 343,
+    "text": "21 + 14 は 35 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 344,
+    "text": "10 + 8 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "10 + 8 = 18"
+  },
+  {
+    "id": 345,
+    "text": "49 − 10 は 39 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 347,
+    "text": "15 + 19 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 348,
+    "text": "54 − 4 は 53 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "54 − 4 = 50"
+  },
+  {
+    "id": 350,
+    "text": "9 + 12 は 23 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "9 + 12 = 21"
+  },
+  {
+    "id": 351,
+    "text": "20 の 25% は 5 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 360,
+    "text": "44 − 18 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "44 − 18 = 26"
+  },
+  {
+    "id": 362,
+    "text": "12 + 16 は 30 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "12 + 16 = 28"
+  },
+  {
+    "id": 365,
+    "text": "18 + 15 は 33 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 366,
+    "text": "8 + 21 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "8 + 21 = 29"
+  },
+  {
+    "id": 367,
+    "text": "15 + 5 は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 368,
+    "text": "15 + 23 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "15 + 23 = 38"
+  },
+  {
+    "id": 371,
+    "text": "45 − 6 は 39 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 373,
+    "text": "34 − 12 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 375,
+    "text": "60 の 50% は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 377,
+    "text": "37 − 16 は 21 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 380,
+    "text": "400 の 25% は 110 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25% × 400 = 100"
+  },
+  {
+    "id": 381,
+    "text": "7 + 18 は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 383,
+    "text": "49 − 8 は 41 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 384,
+    "text": "23 − 11 は 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 − 11 = 12"
+  },
+  {
+    "id": 389,
+    "text": "16 + 5 は 21 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 392,
+    "text": "23 − 3 は 19 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 − 3 = 20"
+  },
+  {
+    "id": 395,
+    "text": "33 − 4 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 398,
+    "text": "12 + 8 は 22 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "12 + 8 = 20"
+  },
+  {
+    "id": 402,
+    "text": "23 + 20 は 41 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 + 20 = 43"
+  },
+  {
+    "id": 405,
+    "text": "5 + 12 は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 406,
+    "text": "48 ÷ 6 は 10 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "48 ÷ 6 = 8"
+  },
+  {
+    "id": 408,
+    "text": "19 + 21 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "19 + 21 = 40"
+  },
+  {
+    "id": 409,
+    "text": "11 + 9 は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 410,
+    "text": "21 + 4 は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "21 + 4 = 25"
+  },
+  {
+    "id": 411,
+    "text": "32 − 18 は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 412,
+    "text": "17 + 24 は 43 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "17 + 24 = 41"
+  },
+  {
+    "id": 413,
+    "text": "28 + 12 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 415,
+    "text": "21 + 19 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 417,
+    "text": "54 − 19 は 35 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 420,
+    "text": "6 + 24 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "6 + 24 = 30"
+  },
+  {
+    "id": 421,
+    "text": "32 − 14 は 18 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 422,
+    "text": "6 + 21 は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "6 + 21 = 27"
+  },
+  {
+    "id": 423,
+    "text": "18 − 13 は 5 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 426,
+    "text": "25 − 3 は 19 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25 − 3 = 22"
+  },
+  {
+    "id": 428,
+    "text": "50 − 4 は 47 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "50 − 4 = 46"
+  },
+  {
+    "id": 430,
+    "text": "22 + 8 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "22 + 8 = 30"
+  },
+  {
+    "id": 434,
+    "text": "24 + 5 は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 + 5 = 29"
+  },
+  {
+    "id": 435,
+    "text": "27 + 7 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 438,
+    "text": "42 − 4 は 37 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "42 − 4 = 38"
+  },
+  {
+    "id": 440,
+    "text": "31 − 10 は 22 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "31 − 10 = 21"
+  },
+  {
+    "id": 444,
+    "text": "22 + 15 は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "22 + 15 = 37"
+  },
+  {
+    "id": 448,
+    "text": "22 − 17 は 3 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "22 − 17 = 5"
+  },
+  {
+    "id": 455,
+    "text": "26 + 17 は 43 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 457,
+    "text": "29 − 7 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 460,
+    "text": "17 + 12 は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "17 + 12 = 29"
+  },
+  {
+    "id": 464,
+    "text": "10 + 21 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "10 + 21 = 31"
+  },
+  {
+    "id": 467,
+    "text": "17 + 9 は 26 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 469,
+    "text": "14 + 12 は 26 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 470,
+    "text": "14 + 22 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "14 + 22 = 36"
+  },
+  {
+    "id": 473,
+    "text": "25 + 4 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 474,
+    "text": "36 ÷ 4 は 10 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "36 ÷ 4 = 9"
+  },
+  {
+    "id": 475,
+    "text": "9 + 17 は 26 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 478,
+    "text": "51 − 5 は 49 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "51 − 5 = 46"
+  },
+  {
+    "id": 479,
+    "text": "52 − 10 は 42 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 480,
+    "text": "24 + 21 は 47 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 + 21 = 45"
+  },
+  {
+    "id": 483,
+    "text": "11 + 16 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 484,
+    "text": "24 + 8 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 + 8 = 32"
+  },
+  {
+    "id": 485,
+    "text": "27 − 5 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 486,
+    "text": "17 − 10 は 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "17 − 10 = 7"
+  },
+  {
+    "id": 487,
+    "text": "80 の 25% は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 488,
+    "text": "7 + 10 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "7 + 10 = 17"
+  },
+  {
+    "id": 491,
+    "text": "54 − 8 は 46 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 492,
+    "text": "47 − 9 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "47 − 9 = 38"
+  },
+  {
+    "id": 494,
+    "text": "17 − 8 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "17 − 8 = 9"
+  },
+  {
+    "id": 495,
+    "text": "14 + 8 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 496,
+    "text": "24 + 9 は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 + 9 = 33"
+  },
+  {
+    "id": 500,
+    "text": "46 − 10 は 35 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "46 − 10 = 36"
+  },
+  {
+    "id": 503,
+    "text": "10 + 19 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 504,
+    "text": "23 + 5 は 27 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 + 5 = 28"
+  },
+  {
+    "id": 508,
+    "text": "20 − 5 は 13 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "20 − 5 = 15"
+  },
+  {
+    "id": 509,
+    "text": "32 − 10 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 512,
+    "text": "26 − 10 は 18 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "26 − 10 = 16"
+  },
+  {
+    "id": 515,
+    "text": "27 + 6 は 33 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 516,
+    "text": "24 + 10 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 + 10 = 34"
+  },
+  {
+    "id": 517,
+    "text": "25 + 9 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 518,
+    "text": "44 − 15 は 32 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "44 − 15 = 29"
+  },
+  {
+    "id": 520,
+    "text": "6 + 14 は 19 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "6 + 14 = 20"
+  },
+  {
+    "id": 522,
+    "text": "22 − 11 は 10 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "22 − 11 = 11"
+  },
+  {
+    "id": 523,
+    "text": "44 − 13 は 31 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 524,
+    "text": "39 − 12 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "39 − 12 = 27"
+  },
+  {
+    "id": 528,
+    "text": "25 + 23 は 51 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25 + 23 = 48"
+  },
+  {
+    "id": 530,
+    "text": "24 − 7 は 19 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 − 7 = 17"
+  },
+  {
+    "id": 532,
+    "text": "25 − 17 は 6 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25 − 17 = 8"
+  },
+  {
+    "id": 536,
+    "text": "36 − 6 は 32 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "36 − 6 = 30"
+  },
+  {
+    "id": 537,
+    "text": "43 − 14 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 540,
+    "text": "20 − 18 は 4 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "20 − 18 = 2"
+  },
+  {
+    "id": 542,
+    "text": "25 + 11 は 39 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "25 + 11 = 36"
+  },
+  {
+    "id": 543,
+    "text": "10 + 11 は 21 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 544,
+    "text": "48 − 14 は 33 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "48 − 14 = 34"
+  },
+  {
+    "id": 547,
+    "text": "28 − 4 は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 548,
+    "text": "37 − 14 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "37 − 14 = 23"
+  },
+  {
+    "id": 550,
+    "text": "18 + 20 は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "18 + 20 = 38"
+  },
+  {
+    "id": 552,
+    "text": "28 + 7 は 32 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 + 7 = 35"
+  },
+  {
+    "id": 553,
+    "text": "18 + 7 は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 555,
+    "text": "47 − 7 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 561,
+    "text": "14 + 9 は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 563,
+    "text": "14 + 13 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 567,
+    "text": "54 − 13 は 41 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 568,
+    "text": "47 − 19 は 30 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "47 − 19 = 28"
+  },
+  {
+    "id": 569,
+    "text": "21 + 5 は 26 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 573,
+    "text": "20 の 50% は 10 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 579,
+    "text": "44 − 10 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 582,
+    "text": "20 + 18 は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "20 + 18 = 38"
+  },
+  {
+    "id": 588,
+    "text": "27 + 15 は 43 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "27 + 15 = 42"
+  },
+  {
+    "id": 589,
+    "text": "22 − 15 は 7 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 590,
+    "text": "19 − 12 は 8 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "19 − 12 = 7"
+  },
+  {
+    "id": 591,
+    "text": "26 − 18 は 8 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 594,
+    "text": "13 + 5 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "13 + 5 = 18"
+  },
+  {
+    "id": 598,
+    "text": "38 − 8 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "38 − 8 = 30"
+  },
+  {
+    "id": 601,
+    "text": "80 の 10% は 8 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 603,
+    "text": "5 + 23 は 28 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 605,
+    "text": "21 + 23 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 608,
+    "text": "12 + 21 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "12 + 21 = 33"
+  },
+  {
+    "id": 609,
+    "text": "12 + 10 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 610,
+    "text": "18 − 15 は 4 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "18 − 15 = 3"
+  },
+  {
+    "id": 611,
+    "text": "24 − 17 は 7 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 613,
+    "text": "10 + 23 は 33 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 614,
+    "text": "27 + 8 は 32 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "27 + 8 = 35"
+  },
+  {
+    "id": 617,
+    "text": "35 − 18 は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 624,
+    "text": "15 + 20 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "15 + 20 = 35"
+  },
+  {
+    "id": 625,
+    "text": "21 + 9 は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 627,
+    "text": "15 + 12 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 628,
+    "text": "21 − 5 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "21 − 5 = 16"
+  },
+  {
+    "id": 629,
+    "text": "29 + 4 は 33 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 632,
+    "text": "26 − 7 は 22 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "26 − 7 = 19"
+  },
+  {
+    "id": 633,
+    "text": "6 + 17 は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 637,
+    "text": "20 − 9 は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 639,
+    "text": "6 + 19 は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 640,
+    "text": "34 − 7 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "34 − 7 = 27"
+  },
+  {
+    "id": 642,
+    "text": "28 + 6 は 33 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "28 + 6 = 34"
+  },
+  {
+    "id": 643,
+    "text": "19 − 5 は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 644,
+    "text": "29 − 8 は 23 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "29 − 8 = 21"
+  },
+  {
+    "id": 652,
+    "text": "17 + 4 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "17 + 4 = 21"
+  },
+  {
+    "id": 653,
+    "text": "40 − 16 は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 654,
+    "text": "45 − 3 は 45 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "45 − 3 = 42"
+  },
+  {
+    "id": 656,
+    "text": "23 + 22 は 47 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 + 22 = 45"
+  },
+  {
+    "id": 659,
+    "text": "5 + 22 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 660,
+    "text": "23 + 19 は 44 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 + 19 = 42"
+  },
+  {
+    "id": 661,
+    "text": "34 − 9 は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 662,
+    "text": "20 の 10% は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "10% × 20 = 2"
+  },
+  {
+    "id": 663,
+    "text": "40 − 14 は 26 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 666,
+    "text": "15 + 17 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "15 + 17 = 32"
+  },
+  {
+    "id": 670,
+    "text": "23 + 16 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "23 + 16 = 39"
+  },
+  {
+    "id": 671,
+    "text": "11 + 13 は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 672,
+    "text": "47 − 15 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "47 − 15 = 32"
+  },
+  {
+    "id": 673,
+    "text": "40 − 19 は 21 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 674,
+    "text": "13 + 4 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "13 + 4 = 17"
+  },
+  {
+    "id": 675,
+    "text": "53 − 18 は 35 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 678,
+    "text": "38 − 13 は 24 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "38 − 13 = 25"
+  },
+  {
+    "id": 679,
+    "text": "45 − 15 は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 683,
+    "text": "7 + 13 は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 684,
+    "text": "46 − 5 は 42 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "46 − 5 = 41"
+  },
+  {
+    "id": 687,
+    "text": "28 + 11 は 39 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 690,
+    "text": "24 + 13 は 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "24 + 13 = 37"
+  },
+  {
+    "id": 695,
+    "text": "38 − 6 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 696,
+    "text": "27 + 19 は 44 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "27 + 19 = 46"
+  },
+  {
+    "id": 697,
+    "text": "40 − 8 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 1
+  },
+  {
+    "id": 700,
+    "text": "18 + 5 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 1,
+    "explanation": "18 + 5 = 23"
+  },
+  {
+    "id": 701,
+    "text": "96 ÷ 8 は 12 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 702,
+    "text": "39 + 17 は 46 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "39 + 17 = 56"
+  },
+  {
+    "id": 703,
+    "text": "114 − 41 は 73 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 704,
+    "text": "17 × 9 は 161 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "17 × 9 = 153"
+  },
+  {
+    "id": 706,
+    "text": "70 − 26 は 46 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "70 − 26 = 44"
+  },
+  {
+    "id": 707,
+    "text": "66 − 35 は 31 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 708,
+    "text": "143 ÷ 11 は 14 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "143 ÷ 11 = 13"
+  },
+  {
+    "id": 711,
+    "text": "112 ÷ 7 は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 712,
+    "text": "12 × 3 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "12 × 3 = 36"
+  },
+  {
+    "id": 714,
+    "text": "114 − 32 は 92 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "114 − 32 = 82"
+  },
+  {
+    "id": 715,
+    "text": "104 ÷ 8 は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 716,
+    "text": "39 + 47 は 88 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "39 + 47 = 86"
+  },
+  {
+    "id": 722,
+    "text": "13 × 3 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "13 × 3 = 39"
+  },
+  {
+    "id": 723,
+    "text": "87 − 43 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 724,
+    "text": "105 ÷ 5 は 23 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "105 ÷ 5 = 21"
+  },
+  {
+    "id": 726,
+    "text": "96 − 44 は 54 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "96 − 44 = 52"
+  },
+  {
+    "id": 728,
+    "text": "98 − 47 は 41 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "98 − 47 = 51"
+  },
+  {
+    "id": 730,
+    "text": "16 × 4 は 72 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "16 × 4 = 64"
+  },
+  {
+    "id": 731,
+    "text": "114 − 62 は 52 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 734,
+    "text": "51 + 17 は 78 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "51 + 17 = 68"
+  },
+  {
+    "id": 735,
+    "text": "120 の 30% は 36 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 740,
+    "text": "176 ÷ 11 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "176 ÷ 11 = 16"
+  },
+  {
+    "id": 741,
+    "text": "16 × 7 は 112 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 743,
+    "text": "53 + 59 は 112 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 744,
+    "text": "92 − 23 は 67 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "92 − 23 = 69"
+  },
+  {
+    "id": 745,
+    "text": "108 − 71 は 37 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 746,
+    "text": "118 − 29 は 99 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "118 − 29 = 89"
+  },
+  {
+    "id": 747,
+    "text": "100 − 23 は 77 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 750,
+    "text": "112 − 35 は 79 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "112 − 35 = 77"
+  },
+  {
+    "id": 751,
+    "text": "39 + 59 は 98 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 752,
+    "text": "300 の 30% は 85 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "30% × 300 = 90"
+  },
+  {
+    "id": 755,
+    "text": "76 − 20 は 56 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 757,
+    "text": "44 ÷ 4 は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 758,
+    "text": "74 − 38 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "74 − 38 = 36"
+  },
+  {
+    "id": 760,
+    "text": "32 ÷ 4 は 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "32 ÷ 4 = 8"
+  },
+  {
+    "id": 762,
+    "text": "112 − 29 は 73 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "112 − 29 = 83"
+  },
+  {
+    "id": 763,
+    "text": "89 + 23 は 112 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 764,
+    "text": "55 + 23 は 88 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "55 + 23 = 78"
+  },
+  {
+    "id": 765,
+    "text": "48 ÷ 6 は 8 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 766,
+    "text": "53 + 53 は 116 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "53 + 53 = 106"
+  },
+  {
+    "id": 767,
+    "text": "85 + 71 は 156 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 768,
+    "text": "71 + 17 は 98 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "71 + 17 = 88"
+  },
+  {
+    "id": 769,
+    "text": "116 − 65 は 51 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 770,
+    "text": "87 − 55 は 22 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "87 − 55 = 32"
+  },
+  {
+    "id": 771,
+    "text": "60 の 60% は 36 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 772,
+    "text": "63 + 17 は 70 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "63 + 17 = 80"
+  },
+  {
+    "id": 773,
+    "text": "200 ÷ 10 は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 774,
+    "text": "98 − 41 は 59 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "98 − 41 = 57"
+  },
+  {
+    "id": 775,
+    "text": "17 × 7 は 119 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 777,
+    "text": "93 + 68 は 161 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 778,
+    "text": "53 + 26 は 69 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "53 + 26 = 79"
+  },
+  {
+    "id": 780,
+    "text": "74 − 35 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "74 − 35 = 39"
+  },
+  {
+    "id": 782,
+    "text": "81 − 43 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "81 − 43 = 38"
+  },
+  {
+    "id": 783,
+    "text": "93 + 38 は 131 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 784,
+    "text": "65 + 29 は 96 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "65 + 29 = 94"
+  },
+  {
+    "id": 785,
+    "text": "49 + 17 は 66 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 789,
+    "text": "90 − 47 は 43 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 791,
+    "text": "88 − 53 は 35 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 794,
+    "text": "99 ÷ 11 は 10 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "99 ÷ 11 = 9"
+  },
+  {
+    "id": 795,
+    "text": "132 ÷ 12 は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 796,
+    "text": "80 の 5% は 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "5% × 80 = 4"
+  },
+  {
+    "id": 798,
+    "text": "86 − 56 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "86 − 56 = 30"
+  },
+  {
+    "id": 799,
+    "text": "41 + 26 は 67 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 801,
+    "text": "100 − 71 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 802,
+    "text": "69 − 41 は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "69 − 41 = 28"
+  },
+  {
+    "id": 803,
+    "text": "88 − 38 は 50 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 804,
+    "text": "59 + 23 は 92 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "59 + 23 = 82"
+  },
+  {
+    "id": 805,
+    "text": "43 + 68 は 111 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 807,
+    "text": "12 × 8 は 96 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 808,
+    "text": "104 − 53 は 41 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "104 − 53 = 51"
+  },
+  {
+    "id": 810,
+    "text": "126 ÷ 6 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "126 ÷ 6 = 21"
+  },
+  {
+    "id": 811,
+    "text": "90 − 20 は 70 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 812,
+    "text": "19 × 8 は 144 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "19 × 8 = 152"
+  },
+  {
+    "id": 813,
+    "text": "74 − 44 は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 814,
+    "text": "65 + 68 は 131 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "65 + 68 = 133"
+  },
+  {
+    "id": 815,
+    "text": "41 + 41 は 82 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 816,
+    "text": "69 + 35 は 102 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "69 + 35 = 104"
+  },
+  {
+    "id": 817,
+    "text": "144 ÷ 12 は 12 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 818,
+    "text": "33 + 53 は 84 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "33 + 53 = 86"
+  },
+  {
+    "id": 819,
+    "text": "17 × 6 は 102 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 820,
+    "text": "102 − 37 は 55 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "102 − 37 = 65"
+  },
+  {
+    "id": 821,
+    "text": "87 + 77 は 164 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 822,
+    "text": "73 + 71 は 142 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "73 + 71 = 144"
+  },
+  {
+    "id": 823,
+    "text": "75 − 33 は 42 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 824,
+    "text": "100 ÷ 5 は 18 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "100 ÷ 5 = 20"
+  },
+  {
+    "id": 828,
+    "text": "12 × 7 は 92 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "12 × 7 = 84"
+  },
+  {
+    "id": 830,
+    "text": "72 − 38 は 24 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "72 − 38 = 34"
+  },
+  {
+    "id": 831,
+    "text": "73 + 35 は 108 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 832,
+    "text": "112 − 41 は 73 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "112 − 41 = 71"
+  },
+  {
+    "id": 833,
+    "text": "16 × 3 は 48 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 834,
+    "text": "49 + 50 は 89 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "49 + 50 = 99"
+  },
+  {
+    "id": 839,
+    "text": "96 − 45 は 51 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 841,
+    "text": "40 の 30% は 12 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 842,
+    "text": "150 の 60% は 85 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "60% × 150 = 90"
+  },
+  {
+    "id": 843,
+    "text": "80 の 40% は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 846,
+    "text": "187 ÷ 11 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "187 ÷ 11 = 17"
+  },
+  {
+    "id": 848,
+    "text": "20 × 4 は 88 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "20 × 4 = 80"
+  },
+  {
+    "id": 849,
+    "text": "51 + 50 は 101 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 850,
+    "text": "71 + 65 は 126 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "71 + 65 = 136"
+  },
+  {
+    "id": 851,
+    "text": "84 − 45 は 39 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 852,
+    "text": "132 ÷ 11 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "132 ÷ 11 = 12"
+  },
+  {
+    "id": 853,
+    "text": "228 ÷ 12 は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 856,
+    "text": "60 の 80% は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80% × 60 = 48"
+  },
+  {
+    "id": 858,
+    "text": "95 + 53 は 138 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "95 + 53 = 148"
+  },
+  {
+    "id": 859,
+    "text": "18 × 8 は 144 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 861,
+    "text": "61 + 77 は 138 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 862,
+    "text": "96 − 65 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "96 − 65 = 31"
+  },
+  {
+    "id": 865,
+    "text": "11 × 5 は 55 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 867,
+    "text": "78 − 51 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 869,
+    "text": "300 の 60% は 180 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 873,
+    "text": "33 + 26 は 59 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 875,
+    "text": "43 + 50 は 93 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 876,
+    "text": "73 + 68 は 151 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "73 + 68 = 141"
+  },
+  {
+    "id": 877,
+    "text": "120 − 44 は 76 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 878,
+    "text": "13 × 7 は 99 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "13 × 7 = 91"
+  },
+  {
+    "id": 879,
+    "text": "93 − 47 は 46 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 880,
+    "text": "64 − 32 は 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "64 − 32 = 32"
+  },
+  {
+    "id": 882,
+    "text": "200 の 15% は 35 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15% × 200 = 30"
+  },
+  {
+    "id": 883,
+    "text": "49 + 32 は 81 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 889,
+    "text": "108 − 44 は 64 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 891,
+    "text": "118 − 44 は 74 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 892,
+    "text": "95 + 20 は 113 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "95 + 20 = 115"
+  },
+  {
+    "id": 893,
+    "text": "81 + 35 は 116 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 895,
+    "text": "120 の 80% は 96 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 896,
+    "text": "61 + 53 は 104 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "61 + 53 = 114"
+  },
+  {
+    "id": 897,
+    "text": "19 × 5 は 95 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 899,
+    "text": "87 + 17 は 104 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 902,
+    "text": "93 + 77 は 180 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "93 + 77 = 170"
+  },
+  {
+    "id": 903,
+    "text": "106 − 50 は 56 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 904,
+    "text": "66 ÷ 6 は 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "66 ÷ 6 = 11"
+  },
+  {
+    "id": 906,
+    "text": "140 ÷ 10 は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "140 ÷ 10 = 14"
+  },
+  {
+    "id": 909,
+    "text": "110 − 50 は 60 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 910,
+    "text": "89 + 65 は 144 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "89 + 65 = 154"
+  },
+  {
+    "id": 912,
+    "text": "150 の 20% は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "20% × 150 = 30"
+  },
+  {
+    "id": 914,
+    "text": "37 + 62 は 101 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "37 + 62 = 99"
+  },
+  {
+    "id": 915,
+    "text": "66 − 20 は 46 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 916,
+    "text": "51 + 38 は 99 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "51 + 38 = 89"
+  },
+  {
+    "id": 917,
+    "text": "15 × 5 は 75 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 918,
+    "text": "500 の 75% は 380 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "75% × 500 = 375"
+  },
+  {
+    "id": 919,
+    "text": "14 × 4 は 56 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 920,
+    "text": "71 + 47 は 120 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "71 + 47 = 118"
+  },
+  {
+    "id": 923,
+    "text": "45 + 17 は 62 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 925,
+    "text": "45 + 38 は 83 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 926,
+    "text": "120 − 17 は 101 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "120 − 17 = 103"
+  },
+  {
+    "id": 927,
+    "text": "45 + 29 は 74 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 928,
+    "text": "90 − 65 は 23 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "90 − 65 = 25"
+  },
+  {
+    "id": 929,
+    "text": "61 + 26 は 87 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 930,
+    "text": "120 の 5% は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "5% × 120 = 6"
+  },
+  {
+    "id": 931,
+    "text": "14 × 5 は 70 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 932,
+    "text": "87 − 39 は 58 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "87 − 39 = 48"
+  },
+  {
+    "id": 933,
+    "text": "49 + 29 は 78 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 934,
+    "text": "78 − 44 は 24 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "78 − 44 = 34"
+  },
+  {
+    "id": 935,
+    "text": "43 + 71 は 114 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 936,
+    "text": "91 + 74 は 163 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "91 + 74 = 165"
+  },
+  {
+    "id": 939,
+    "text": "112 − 44 は 68 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 942,
+    "text": "11 × 3 は 41 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "11 × 3 = 33"
+  },
+  {
+    "id": 947,
+    "text": "73 + 53 は 126 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 948,
+    "text": "96 − 47 は 59 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "96 − 47 = 49"
+  },
+  {
+    "id": 949,
+    "text": "40 の 75% は 30 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 952,
+    "text": "88 − 50 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "88 − 50 = 38"
+  },
+  {
+    "id": 953,
+    "text": "92 − 50 は 42 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 954,
+    "text": "144 ÷ 9 は 18 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "144 ÷ 9 = 16"
+  },
+  {
+    "id": 955,
+    "text": "77 ÷ 7 は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 957,
+    "text": "76 ÷ 4 は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 958,
+    "text": "110 − 74 は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "110 − 74 = 36"
+  },
+  {
+    "id": 960,
+    "text": "200 の 60% は 110 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "60% × 200 = 120"
+  },
+  {
+    "id": 963,
+    "text": "102 − 65 は 37 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 966,
+    "text": "12 × 9 は 100 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "12 × 9 = 108"
+  },
+  {
+    "id": 967,
+    "text": "11 × 4 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 969,
+    "text": "114 ÷ 6 は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 970,
+    "text": "110 − 53 は 59 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "110 − 53 = 57"
+  },
+  {
+    "id": 976,
+    "text": "65 + 77 は 144 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "65 + 77 = 142"
+  },
+  {
+    "id": 978,
+    "text": "55 + 35 は 80 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "55 + 35 = 90"
+  },
+  {
+    "id": 979,
+    "text": "15 × 9 は 135 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 981,
+    "text": "300 の 40% は 120 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 982,
+    "text": "99 − 73 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "99 − 73 = 26"
+  },
+  {
+    "id": 983,
+    "text": "60 の 75% は 45 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 985,
+    "text": "154 ÷ 11 は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 986,
+    "text": "72 ÷ 6 は 13 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "72 ÷ 6 = 12"
+  },
+  {
+    "id": 987,
+    "text": "33 + 23 は 56 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 988,
+    "text": "106 − 68 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "106 − 68 = 38"
+  },
+  {
+    "id": 989,
+    "text": "94 − 62 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 990,
+    "text": "84 − 38 は 48 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "84 − 38 = 46"
+  },
+  {
+    "id": 993,
+    "text": "76 − 44 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 994,
+    "text": "80 の 15% は 2 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15% × 80 = 12"
+  },
+  {
+    "id": 995,
+    "text": "96 − 32 は 64 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 997,
+    "text": "160 ÷ 10 は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 998,
+    "text": "16 × 6 は 88 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "16 × 6 = 96"
+  },
+  {
+    "id": 999,
+    "text": "71 + 59 は 130 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1001,
+    "text": "37 + 44 は 81 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1003,
+    "text": "56 ÷ 4 は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1005,
+    "text": "17 × 5 は 85 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1006,
+    "text": "64 − 26 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "64 − 26 = 38"
+  },
+  {
+    "id": 1008,
+    "text": "106 − 65 は 51 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "106 − 65 = 41"
+  },
+  {
+    "id": 1009,
+    "text": "189 ÷ 9 は 21 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1012,
+    "text": "150 の 80% は 115 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80% × 150 = 120"
+  },
+  {
+    "id": 1014,
+    "text": "63 + 20 は 81 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "63 + 20 = 83"
+  },
+  {
+    "id": 1016,
+    "text": "91 ÷ 7 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "91 ÷ 7 = 13"
+  },
+  {
+    "id": 1020,
+    "text": "118 − 74 は 54 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "118 − 74 = 44"
+  },
+  {
+    "id": 1024,
+    "text": "57 + 47 は 106 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "57 + 47 = 104"
+  },
+  {
+    "id": 1025,
+    "text": "106 − 38 は 68 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1027,
+    "text": "70 − 20 は 50 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1028,
+    "text": "108 ÷ 6 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "108 ÷ 6 = 18"
+  },
+  {
+    "id": 1030,
+    "text": "120 − 23 は 107 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "120 − 23 = 97"
+  },
+  {
+    "id": 1031,
+    "text": "104 − 56 は 48 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1032,
+    "text": "120 ÷ 6 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "120 ÷ 6 = 20"
+  },
+  {
+    "id": 1034,
+    "text": "51 + 71 は 132 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "51 + 71 = 122"
+  },
+  {
+    "id": 1036,
+    "text": "168 ÷ 8 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "168 ÷ 8 = 21"
+  },
+  {
+    "id": 1038,
+    "text": "81 − 51 は 32 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "81 − 51 = 30"
+  },
+  {
+    "id": 1039,
+    "text": "77 + 47 は 124 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1041,
+    "text": "57 + 41 は 98 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1044,
+    "text": "40 ÷ 4 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "40 ÷ 4 = 10"
+  },
+  {
+    "id": 1046,
+    "text": "55 + 50 は 95 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "55 + 50 = 105"
+  },
+  {
+    "id": 1048,
+    "text": "93 − 61 は 42 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "93 − 61 = 32"
+  },
+  {
+    "id": 1050,
+    "text": "57 + 74 は 141 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "57 + 74 = 131"
+  },
+  {
+    "id": 1052,
+    "text": "92 − 53 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "92 − 53 = 39"
+  },
+  {
+    "id": 1058,
+    "text": "63 + 77 は 130 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "63 + 77 = 140"
+  },
+  {
+    "id": 1059,
+    "text": "49 + 77 は 126 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1060,
+    "text": "85 + 26 は 101 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "85 + 26 = 111"
+  },
+  {
+    "id": 1061,
+    "text": "84 − 35 は 49 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1062,
+    "text": "13 × 8 は 108 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "13 × 8 = 104"
+  },
+  {
+    "id": 1063,
+    "text": "41 + 32 は 73 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1065,
+    "text": "79 + 62 は 141 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1066,
+    "text": "53 + 29 は 84 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "53 + 29 = 82"
+  },
+  {
+    "id": 1068,
+    "text": "41 + 23 は 74 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "41 + 23 = 64"
+  },
+  {
+    "id": 1072,
+    "text": "14 × 6 は 80 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "14 × 6 = 84"
+  },
+  {
+    "id": 1073,
+    "text": "11 × 6 は 66 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1077,
+    "text": "62 − 20 は 42 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1078,
+    "text": "93 − 67 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "93 − 67 = 26"
+  },
+  {
+    "id": 1079,
+    "text": "73 + 56 は 129 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1080,
+    "text": "91 + 62 は 151 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "91 + 62 = 153"
+  },
+  {
+    "id": 1081,
+    "text": "90 − 33 は 57 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1082,
+    "text": "114 − 50 は 54 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "114 − 50 = 64"
+  },
+  {
+    "id": 1084,
+    "text": "80 ÷ 8 は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80 ÷ 8 = 10"
+  },
+  {
+    "id": 1085,
+    "text": "69 + 65 は 134 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1086,
+    "text": "49 + 41 は 92 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "49 + 41 = 90"
+  },
+  {
+    "id": 1087,
+    "text": "200 の 80% は 160 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1089,
+    "text": "43 + 53 は 96 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1094,
+    "text": "92 − 59 は 23 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "92 − 59 = 33"
+  },
+  {
+    "id": 1095,
+    "text": "110 ÷ 11 は 10 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1096,
+    "text": "59 + 56 は 113 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "59 + 56 = 115"
+  },
+  {
+    "id": 1097,
+    "text": "95 ÷ 5 は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1098,
+    "text": "80 ÷ 5 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80 ÷ 5 = 16"
+  },
+  {
+    "id": 1099,
+    "text": "94 − 47 は 47 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1100,
+    "text": "75 + 68 は 133 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "75 + 68 = 143"
+  },
+  {
+    "id": 1103,
+    "text": "110 − 65 は 45 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1104,
+    "text": "121 ÷ 11 は 13 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "121 ÷ 11 = 11"
+  },
+  {
+    "id": 1106,
+    "text": "106 − 23 は 85 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "106 − 23 = 83"
+  },
+  {
+    "id": 1111,
+    "text": "108 − 23 は 85 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1112,
+    "text": "90 ÷ 10 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "90 ÷ 10 = 9"
+  },
+  {
+    "id": 1113,
+    "text": "19 × 7 は 133 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1115,
+    "text": "102 − 29 は 73 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1116,
+    "text": "120 の 60% は 77 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "60% × 120 = 72"
+  },
+  {
+    "id": 1117,
+    "text": "91 + 71 は 162 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1119,
+    "text": "300 の 20% は 60 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1120,
+    "text": "99 − 39 は 70 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "99 − 39 = 60"
+  },
+  {
+    "id": 1122,
+    "text": "59 + 68 は 117 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "59 + 68 = 127"
+  },
+  {
+    "id": 1127,
+    "text": "14 × 7 は 98 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1130,
+    "text": "78 ÷ 6 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "78 ÷ 6 = 13"
+  },
+  {
+    "id": 1131,
+    "text": "126 ÷ 9 は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1132,
+    "text": "171 ÷ 9 は 17 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "171 ÷ 9 = 19"
+  },
+  {
+    "id": 1133,
+    "text": "84 − 20 は 64 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1134,
+    "text": "93 + 17 は 100 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "93 + 17 = 110"
+  },
+  {
+    "id": 1135,
+    "text": "91 + 38 は 129 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1136,
+    "text": "144 ÷ 8 は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "144 ÷ 8 = 18"
+  },
+  {
+    "id": 1137,
+    "text": "65 + 47 は 112 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1139,
+    "text": "99 − 47 は 52 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1140,
+    "text": "86 − 29 は 47 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "86 − 29 = 57"
+  },
+  {
+    "id": 1141,
+    "text": "95 + 41 は 136 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1143,
+    "text": "43 + 59 は 102 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1145,
+    "text": "14 × 9 は 126 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1147,
+    "text": "100 − 32 は 68 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1148,
+    "text": "84 − 37 は 49 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "84 − 37 = 47"
+  },
+  {
+    "id": 1149,
+    "text": "47 + 23 は 70 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1150,
+    "text": "13 × 9 は 125 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "13 × 9 = 117"
+  },
+  {
+    "id": 1152,
+    "text": "64 ÷ 4 は 18 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "64 ÷ 4 = 16"
+  },
+  {
+    "id": 1155,
+    "text": "52 ÷ 4 は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1157,
+    "text": "102 − 77 は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1159,
+    "text": "77 + 62 は 139 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1160,
+    "text": "15 × 4 は 56 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15 × 4 = 60"
+  },
+  {
+    "id": 1161,
+    "text": "79 + 20 は 99 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1164,
+    "text": "45 + 68 は 103 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "45 + 68 = 113"
+  },
+  {
+    "id": 1165,
+    "text": "20 × 8 は 160 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1166,
+    "text": "14 × 3 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "14 × 3 = 42"
+  },
+  {
+    "id": 1167,
+    "text": "114 − 68 は 46 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1168,
+    "text": "500 の 80% は 410 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80% × 500 = 400"
+  },
+  {
+    "id": 1171,
+    "text": "43 + 20 は 63 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1172,
+    "text": "53 + 38 は 101 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "53 + 38 = 91"
+  },
+  {
+    "id": 1174,
+    "text": "31 + 68 は 109 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "31 + 68 = 99"
+  },
+  {
+    "id": 1176,
+    "text": "81 ÷ 9 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "81 ÷ 9 = 9"
+  },
+  {
+    "id": 1177,
+    "text": "85 + 62 は 147 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1178,
+    "text": "45 + 47 は 82 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "45 + 47 = 92"
+  },
+  {
+    "id": 1179,
+    "text": "120 の 75% は 90 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1181,
+    "text": "47 + 44 は 91 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1184,
+    "text": "78 − 41 は 27 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "78 − 41 = 37"
+  },
+  {
+    "id": 1187,
+    "text": "102 − 45 は 57 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1188,
+    "text": "65 + 32 は 99 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "65 + 32 = 97"
+  },
+  {
+    "id": 1190,
+    "text": "75 + 17 は 94 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "75 + 17 = 92"
+  },
+  {
+    "id": 1191,
+    "text": "41 + 47 は 88 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1195,
+    "text": "70 − 35 は 35 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1196,
+    "text": "59 + 17 は 86 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "59 + 17 = 76"
+  },
+  {
+    "id": 1197,
+    "text": "96 − 23 は 73 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1199,
+    "text": "47 + 26 は 73 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1204,
+    "text": "81 + 47 は 126 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "81 + 47 = 128"
+  },
+  {
+    "id": 1205,
+    "text": "76 − 26 は 50 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1206,
+    "text": "43 + 74 は 107 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "43 + 74 = 117"
+  },
+  {
+    "id": 1207,
+    "text": "57 + 23 は 80 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1208,
+    "text": "108 − 77 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "108 − 77 = 31"
+  },
+  {
+    "id": 1210,
+    "text": "14 × 8 は 108 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "14 × 8 = 112"
+  },
+  {
+    "id": 1211,
+    "text": "112 − 50 は 62 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1212,
+    "text": "114 − 29 は 87 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "114 − 29 = 85"
+  },
+  {
+    "id": 1213,
+    "text": "87 + 59 は 146 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1214,
+    "text": "79 + 68 は 157 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "79 + 68 = 147"
+  },
+  {
+    "id": 1215,
+    "text": "96 − 56 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1221,
+    "text": "90 − 59 は 31 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1222,
+    "text": "20 × 9 は 172 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "20 × 9 = 180"
+  },
+  {
+    "id": 1223,
+    "text": "60 の 5% は 3 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1224,
+    "text": "80 の 60% は 58 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "60% × 80 = 48"
+  },
+  {
+    "id": 1225,
+    "text": "153 ÷ 9 は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1227,
+    "text": "133 ÷ 7 は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1229,
+    "text": "84 − 57 は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1230,
+    "text": "47 + 56 は 113 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "47 + 56 = 103"
+  },
+  {
+    "id": 1234,
+    "text": "60 の 40% は 14 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "40% × 60 = 24"
+  },
+  {
+    "id": 1235,
+    "text": "71 + 50 は 121 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1236,
+    "text": "15 × 7 は 113 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15 × 7 = 105"
+  },
+  {
+    "id": 1242,
+    "text": "78 − 31 は 45 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "78 − 31 = 47"
+  },
+  {
+    "id": 1245,
+    "text": "300 の 80% は 240 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1246,
+    "text": "17 × 3 は 43 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "17 × 3 = 51"
+  },
+  {
+    "id": 1247,
+    "text": "150 ÷ 10 は 15 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1248,
+    "text": "15 × 3 は 53 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15 × 3 = 45"
+  },
+  {
+    "id": 1249,
+    "text": "85 + 68 は 153 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1252,
+    "text": "37 + 68 は 103 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "37 + 68 = 105"
+  },
+  {
+    "id": 1253,
+    "text": "64 − 35 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1254,
+    "text": "150 の 30% は 50 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "30% × 150 = 45"
+  },
+  {
+    "id": 1255,
+    "text": "500 の 15% は 75 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1256,
+    "text": "35 + 65 は 110 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "35 + 65 = 100"
+  },
+  {
+    "id": 1257,
+    "text": "72 − 35 は 37 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1258,
+    "text": "77 + 74 は 153 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "77 + 74 = 151"
+  },
+  {
+    "id": 1262,
+    "text": "66 − 37 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "66 − 37 = 29"
+  },
+  {
+    "id": 1265,
+    "text": "40 の 60% は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1268,
+    "text": "71 + 26 は 95 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "71 + 26 = 97"
+  },
+  {
+    "id": 1271,
+    "text": "47 + 20 は 67 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1272,
+    "text": "60 − 33 は 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "60 − 33 = 27"
+  },
+  {
+    "id": 1274,
+    "text": "200 の 75% は 155 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "75% × 200 = 150"
+  },
+  {
+    "id": 1275,
+    "text": "100 − 74 は 26 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1277,
+    "text": "17 × 4 は 68 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1278,
+    "text": "20 × 5 は 104 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "20 × 5 = 100"
+  },
+  {
+    "id": 1279,
+    "text": "104 − 47 は 57 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1280,
+    "text": "156 ÷ 12 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "156 ÷ 12 = 13"
+  },
+  {
+    "id": 1282,
+    "text": "80 ÷ 4 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80 ÷ 4 = 20"
+  },
+  {
+    "id": 1284,
+    "text": "90 ÷ 9 は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "90 ÷ 9 = 10"
+  },
+  {
+    "id": 1285,
+    "text": "117 ÷ 9 は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1286,
+    "text": "104 − 38 は 64 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "104 − 38 = 66"
+  },
+  {
+    "id": 1287,
+    "text": "94 − 23 は 71 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1289,
+    "text": "90 − 61 は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1290,
+    "text": "200 の 40% は 70 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "40% × 200 = 80"
+  },
+  {
+    "id": 1292,
+    "text": "61 + 74 は 133 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "61 + 74 = 135"
+  },
+  {
+    "id": 1293,
+    "text": "20 × 3 は 60 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1294,
+    "text": "110 − 41 は 79 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "110 − 41 = 69"
+  },
+  {
+    "id": 1295,
+    "text": "45 + 74 は 119 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1296,
+    "text": "69 + 17 は 96 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "69 + 17 = 86"
+  },
+  {
+    "id": 1297,
+    "text": "98 − 62 は 36 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1298,
+    "text": "92 − 32 は 58 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "92 − 32 = 60"
+  },
+  {
+    "id": 1299,
+    "text": "204 ÷ 12 は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1300,
+    "text": "96 − 63 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "96 − 63 = 33"
+  },
+  {
+    "id": 1301,
+    "text": "19 × 6 は 114 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1302,
+    "text": "45 + 65 は 120 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "45 + 65 = 110"
+  },
+  {
+    "id": 1304,
+    "text": "93 − 55 は 48 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "93 − 55 = 38"
+  },
+  {
+    "id": 1308,
+    "text": "94 − 32 は 72 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "94 − 32 = 62"
+  },
+  {
+    "id": 1310,
+    "text": "13 × 6 は 74 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "13 × 6 = 78"
+  },
+  {
+    "id": 1311,
+    "text": "31 + 62 は 93 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1312,
+    "text": "69 + 74 は 153 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "69 + 74 = 143"
+  },
+  {
+    "id": 1313,
+    "text": "16 × 5 は 80 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1314,
+    "text": "18 × 7 は 130 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "18 × 7 = 126"
+  },
+  {
+    "id": 1315,
+    "text": "75 + 35 は 110 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1318,
+    "text": "63 − 31 は 42 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "63 − 31 = 32"
+  },
+  {
+    "id": 1319,
+    "text": "65 ÷ 5 は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1320,
+    "text": "57 + 35 は 82 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "57 + 35 = 92"
+  },
+  {
+    "id": 1321,
+    "text": "12 × 4 は 48 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1322,
+    "text": "99 − 59 は 38 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "99 − 59 = 40"
+  },
+  {
+    "id": 1323,
+    "text": "87 + 74 は 161 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1325,
+    "text": "180 ÷ 10 は 18 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1328,
+    "text": "112 − 62 は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "112 − 62 = 50"
+  },
+  {
+    "id": 1332,
+    "text": "168 ÷ 12 は 15 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "168 ÷ 12 = 14"
+  },
+  {
+    "id": 1333,
+    "text": "62 − 26 は 36 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1334,
+    "text": "53 + 65 は 116 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "53 + 65 = 118"
+  },
+  {
+    "id": 1338,
+    "text": "84 − 55 は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "84 − 55 = 29"
+  },
+  {
+    "id": 1340,
+    "text": "31 + 77 は 106 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "31 + 77 = 108"
+  },
+  {
+    "id": 1342,
+    "text": "70 ÷ 5 は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "70 ÷ 5 = 14"
+  },
+  {
+    "id": 1343,
+    "text": "33 + 68 は 101 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1344,
+    "text": "61 + 59 は 118 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "61 + 59 = 120"
+  },
+  {
+    "id": 1346,
+    "text": "19 × 3 は 65 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "19 × 3 = 57"
+  },
+  {
+    "id": 1347,
+    "text": "55 ÷ 5 は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1348,
+    "text": "33 + 41 は 76 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "33 + 41 = 74"
+  },
+  {
+    "id": 1349,
+    "text": "162 ÷ 9 は 18 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1351,
+    "text": "18 × 5 は 90 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1352,
+    "text": "20 × 7 は 148 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "20 × 7 = 140"
+  },
+  {
+    "id": 1353,
+    "text": "47 + 47 は 94 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1354,
+    "text": "43 + 23 は 76 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "43 + 23 = 66"
+  },
+  {
+    "id": 1356,
+    "text": "135 ÷ 9 は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "135 ÷ 9 = 15"
+  },
+  {
+    "id": 1357,
+    "text": "180 ÷ 9 は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1358,
+    "text": "16 × 9 は 152 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "16 × 9 = 144"
+  },
+  {
+    "id": 1359,
+    "text": "300 の 75% は 225 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1361,
+    "text": "19 × 9 は 171 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1362,
+    "text": "13 × 5 は 57 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "13 × 5 = 65"
+  },
+  {
+    "id": 1365,
+    "text": "91 + 59 は 150 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1366,
+    "text": "43 + 77 は 118 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "43 + 77 = 120"
+  },
+  {
+    "id": 1367,
+    "text": "500 の 20% は 100 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1369,
+    "text": "86 − 23 は 63 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1370,
+    "text": "40 の 5% は 7 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "5% × 40 = 2"
+  },
+  {
+    "id": 1371,
+    "text": "11 × 8 は 88 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1372,
+    "text": "40 の 15% は 1 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15% × 40 = 6"
+  },
+  {
+    "id": 1373,
+    "text": "500 の 40% は 200 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1375,
+    "text": "500 の 60% は 300 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1377,
+    "text": "100 ÷ 10 は 10 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1378,
+    "text": "80 の 80% は 69 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "80% × 80 = 64"
+  },
+  {
+    "id": 1379,
+    "text": "12 × 6 は 72 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1381,
+    "text": "198 ÷ 11 は 18 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1383,
+    "text": "40 の 80% は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1384,
+    "text": "75 + 20 は 97 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "75 + 20 = 95"
+  },
+  {
+    "id": 1385,
+    "text": "17 × 8 は 136 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1388,
+    "text": "190 ÷ 10 は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "190 ÷ 10 = 19"
+  },
+  {
+    "id": 1389,
+    "text": "77 + 56 は 133 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1391,
+    "text": "108 − 65 は 43 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1392,
+    "text": "15 × 8 は 124 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1393,
+    "text": "90 − 50 は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1394,
+    "text": "100 − 38 は 52 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "100 − 38 = 62"
+  },
+  {
+    "id": 1395,
+    "text": "87 + 32 は 119 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1397,
+    "text": "91 + 29 は 120 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1398,
+    "text": "69 + 77 は 148 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "69 + 77 = 146"
+  },
+  {
+    "id": 1399,
+    "text": "60 ÷ 6 は 10 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 2
+  },
+  {
+    "id": 1400,
+    "text": "18 × 3 は 46 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 2,
+    "explanation": "18 × 3 = 54"
+  },
+  {
+    "id": 1401,
+    "text": "2進数の 11000 は10進数で 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1403,
+    "text": "20² は 400 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1406,
+    "text": "409 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "409 ÷ 12 = 34（余り 1）"
+  },
+  {
+    "id": 1408,
+    "text": "16 + 8 × 2 は 48 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 + (8 × 2) = 32"
+  },
+  {
+    "id": 1411,
+    "text": "6 + 9 × 8 は 78 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1412,
+    "text": "365 は 11 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "365 ÷ 11 = 33（余り 2）"
+  },
+  {
+    "id": 1413,
+    "text": "ローマ数字の LXXV は 75 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1415,
+    "text": "18 × 13 は 234 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1416,
+    "text": "16 + 9 × 5 は 125 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 + (9 × 5) = 61"
+  },
+  {
+    "id": 1417,
+    "text": "19² は 361 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1419,
+    "text": "16 + 7 × 6 は 58 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1420,
+    "text": "143 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "143 = 11 × 13"
+  },
+  {
+    "id": 1421,
+    "text": "288 は 12 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1422,
+    "text": "110 は 6 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "110 ÷ 6 = 18（余り 2）"
+  },
+  {
+    "id": 1424,
+    "text": "13 × 11 は 153 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13 × 11 = 143"
+  },
+  {
+    "id": 1425,
+    "text": "13 + 6 × 8 は 61 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1427,
+    "text": "7角形の内角の和は 900° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1428,
+    "text": "19 × 10 は 196 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "19 × 10 = 190"
+  },
+  {
+    "id": 1430,
+    "text": "268 は 7 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "268 ÷ 7 = 38（余り 2）"
+  },
+  {
+    "id": 1431,
+    "text": "341 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1433,
+    "text": "266 は 7 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1434,
+    "text": "ローマ数字の CM は 1100 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "CM = 900"
+  },
+  {
+    "id": 1435,
+    "text": "19 × 15 は 285 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1436,
+    "text": "9角形の内角の和は 1170° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(9 − 2) × 180° = 1260°"
+  },
+  {
+    "id": 1437,
+    "text": "4 + 8 × 5 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1438,
+    "text": "2進数の 1001 は10進数で 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1001₂ = 9"
+  },
+  {
+    "id": 1441,
+    "text": "ローマ数字の MCM は 1900 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1442,
+    "text": "24 × 8 は 198 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24 × 8 = 192"
+  },
+  {
+    "id": 1443,
+    "text": "156 は 12 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1444,
+    "text": "484 の平方根は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√484 = 22"
+  },
+  {
+    "id": 1445,
+    "text": "200 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1446,
+    "text": "4 + 3 × 4 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "4 + (3 × 4) = 16"
+  },
+  {
+    "id": 1447,
+    "text": "270 は 9 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1448,
+    "text": "19 × 12 は 238 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "19 × 12 = 228"
+  },
+  {
+    "id": 1450,
+    "text": "576 の平方根は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√576 = 24"
+  },
+  {
+    "id": 1452,
+    "text": "2進数の 100000 は10進数で 34 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "100000₂ = 32"
+  },
+  {
+    "id": 1453,
+    "text": "7 + 7 × 2 は 21 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1454,
+    "text": "10 + 7 × 8 は 136 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10 + (7 × 8) = 66"
+  },
+  {
+    "id": 1456,
+    "text": "169 の平方根は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√169 = 13"
+  },
+  {
+    "id": 1457,
+    "text": "193 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1458,
+    "text": "15 × 11 は 175 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 × 11 = 165"
+  },
+  {
+    "id": 1459,
+    "text": "2進数の 1101 は10進数で 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1460,
+    "text": "13 + 4 × 8 は 136 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13 + (4 × 8) = 45"
+  },
+  {
+    "id": 1461,
+    "text": "13 × 9 は 117 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1462,
+    "text": "213 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "213 = 3 × 71"
+  },
+  {
+    "id": 1463,
+    "text": "405 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1464,
+    "text": "22² は 494 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "22² = 484"
+  },
+  {
+    "id": 1465,
+    "text": "189 は 9 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1466,
+    "text": "12² は 156 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "12² = 144"
+  },
+  {
+    "id": 1467,
+    "text": "23 × 10 は 230 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1468,
+    "text": "ローマ数字の XXIX は 31 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XXIX = 29"
+  },
+  {
+    "id": 1469,
+    "text": "ローマ数字の XXIX は 29 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1472,
+    "text": "16 + 4 × 3 は 60 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 + (4 × 3) = 28"
+  },
+  {
+    "id": 1473,
+    "text": "22 × 13 は 286 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1475,
+    "text": "3³ は 27 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1476,
+    "text": "16 × 7 は 118 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 × 7 = 112"
+  },
+  {
+    "id": 1477,
+    "text": "12 + 8 × 5 は 52 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1478,
+    "text": "21 × 9 は 179 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "21 × 9 = 189"
+  },
+  {
+    "id": 1480,
+    "text": "2⁷ は 124 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "2⁷ = 128"
+  },
+  {
+    "id": 1481,
+    "text": "14 × 15 は 210 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1482,
+    "text": "15 × 10 は 144 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 × 10 = 150"
+  },
+  {
+    "id": 1483,
+    "text": "27 × 10 は 270 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1484,
+    "text": "21 × 13 は 263 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "21 × 13 = 273"
+  },
+  {
+    "id": 1485,
+    "text": "21 × 14 は 294 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1486,
+    "text": "141 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "141 = 3 × 47"
+  },
+  {
+    "id": 1487,
+    "text": "26 × 11 は 286 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1488,
+    "text": "12角形の内角の和は 1890° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(12 − 2) × 180° = 1800°"
+  },
+  {
+    "id": 1489,
+    "text": "22 × 12 は 264 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1490,
+    "text": "169 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "169 = 13 × 13"
+  },
+  {
+    "id": 1491,
+    "text": "4³ は 64 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1492,
+    "text": "17 × 11 は 177 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17 × 11 = 187"
+  },
+  {
+    "id": 1494,
+    "text": "26 × 9 は 228 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "26 × 9 = 234"
+  },
+  {
+    "id": 1496,
+    "text": "2進数の 11000 は10進数で 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "11000₂ = 24"
+  },
+  {
+    "id": 1497,
+    "text": "17 + 7 × 3 は 38 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1498,
+    "text": "ローマ数字の MCM は 2100 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "MCM = 1900"
+  },
+  {
+    "id": 1499,
+    "text": "17 × 14 は 238 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1500,
+    "text": "221 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "221 = 13 × 17"
+  },
+  {
+    "id": 1501,
+    "text": "2進数の 10100 は10進数で 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1502,
+    "text": "69 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "69 = 3 × 23"
+  },
+  {
+    "id": 1504,
+    "text": "17 + 7 × 7 は 168 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17 + (7 × 7) = 66"
+  },
+  {
+    "id": 1505,
+    "text": "14 + 4 × 2 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1506,
+    "text": "4角形の内角の和は 450° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(4 − 2) × 180° = 360°"
+  },
+  {
+    "id": 1507,
+    "text": "53 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1508,
+    "text": "23 × 15 は 335 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "23 × 15 = 345"
+  },
+  {
+    "id": 1510,
+    "text": "2⁶ は 36 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "2⁶ = 64"
+  },
+  {
+    "id": 1512,
+    "text": "ローマ数字の XL は 60 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XL = 40"
+  },
+  {
+    "id": 1513,
+    "text": "120 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1514,
+    "text": "2¹⁰ は 1000 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "2¹⁰ = 1024"
+  },
+  {
+    "id": 1515,
+    "text": "11 + 7 × 6 は 53 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1517,
+    "text": "240 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1518,
+    "text": "7角形の内角の和は 810° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(7 − 2) × 180° = 900°"
+  },
+  {
+    "id": 1519,
+    "text": "ローマ数字の LX は 60 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1520,
+    "text": "193 は 6 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "193 ÷ 6 = 32（余り 1）"
+  },
+  {
+    "id": 1521,
+    "text": "59 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1523,
+    "text": "7 + 4 × 6 は 31 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1526,
+    "text": "209 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "209 = 11 × 19"
+  },
+  {
+    "id": 1527,
+    "text": "197 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1528,
+    "text": "ローマ数字の XLII は 62 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XLII = 42"
+  },
+  {
+    "id": 1530,
+    "text": "20 × 12 は 230 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "20 × 12 = 240"
+  },
+  {
+    "id": 1534,
+    "text": "ローマ数字の LXXV は 85 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "LXXV = 75"
+  },
+  {
+    "id": 1535,
+    "text": "3⁵ は 243 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1537,
+    "text": "17 × 9 は 153 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1538,
+    "text": "20 × 11 は 210 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "20 × 11 = 220"
+  },
+  {
+    "id": 1539,
+    "text": "18² は 324 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1542,
+    "text": "177 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "177 ÷ 8 = 22（余り 1）"
+  },
+  {
+    "id": 1543,
+    "text": "131 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1545,
+    "text": "385 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1546,
+    "text": "4⁴ は 128 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "4⁴ = 256"
+  },
+  {
+    "id": 1548,
+    "text": "14 × 13 は 188 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 × 13 = 182"
+  },
+  {
+    "id": 1549,
+    "text": "27 × 13 は 351 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1550,
+    "text": "ローマ数字の MC は 900 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "MC = 1100"
+  },
+  {
+    "id": 1551,
+    "text": "6角形の内角の和は 720° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1552,
+    "text": "7³ は 349 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "7³ = 343"
+  },
+  {
+    "id": 1553,
+    "text": "ローマ数字の XIV は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1555,
+    "text": "10⁴ は 10000 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1556,
+    "text": "2進数の 1111 は10進数で 19 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1111₂ = 15"
+  },
+  {
+    "id": 1557,
+    "text": "2進数の 1001 は10進数で 9 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1558,
+    "text": "183 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "183 = 3 × 61"
+  },
+  {
+    "id": 1559,
+    "text": "43 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1561,
+    "text": "2進数の 1111 は10進数で 15 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1562,
+    "text": "3⁵ は 216 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "3⁵ = 243"
+  },
+  {
+    "id": 1563,
+    "text": "ローマ数字の XXIV は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1565,
+    "text": "336 は 12 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1566,
+    "text": "272 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "272 ÷ 9 = 30（余り 2）"
+  },
+  {
+    "id": 1567,
+    "text": "3⁴ は 81 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1568,
+    "text": "33 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "33 = 3 × 11"
+  },
+  {
+    "id": 1569,
+    "text": "173 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1570,
+    "text": "196 の平方根は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√196 = 14"
+  },
+  {
+    "id": 1571,
+    "text": "360 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1573,
+    "text": "25 × 10 は 250 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1574,
+    "text": "219 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "219 = 3 × 73"
+  },
+  {
+    "id": 1575,
+    "text": "223 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1576,
+    "text": "8 + 5 × 3 は 39 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "8 + (5 × 3) = 23"
+  },
+  {
+    "id": 1577,
+    "text": "495 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1579,
+    "text": "107 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1581,
+    "text": "6³ は 216 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1583,
+    "text": "11² は 121 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1586,
+    "text": "170 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "170 ÷ 8 = 21（余り 2）"
+  },
+  {
+    "id": 1588,
+    "text": "16² は 252 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16² = 256"
+  },
+  {
+    "id": 1589,
+    "text": "8 + 3 × 8 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1590,
+    "text": "13 + 6 × 3 は 57 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13 + (6 × 3) = 31"
+  },
+  {
+    "id": 1592,
+    "text": "171 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "171 = 3 × 57"
+  },
+  {
+    "id": 1594,
+    "text": "17 × 13 は 211 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17 × 13 = 221"
+  },
+  {
+    "id": 1595,
+    "text": "79 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1596,
+    "text": "7 + 4 × 4 は 44 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "7 + (4 × 4) = 23"
+  },
+  {
+    "id": 1597,
+    "text": "288 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1598,
+    "text": "625 の平方根は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√625 = 25"
+  },
+  {
+    "id": 1599,
+    "text": "167 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1600,
+    "text": "57 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "57 = 3 × 19"
+  },
+  {
+    "id": 1602,
+    "text": "119 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "119 = 7 × 17"
+  },
+  {
+    "id": 1603,
+    "text": "ローマ数字の XC は 90 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1604,
+    "text": "6³ は 196 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "6³ = 216"
+  },
+  {
+    "id": 1605,
+    "text": "2⁸ は 256 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1606,
+    "text": "13² は 181 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13² = 169"
+  },
+  {
+    "id": 1607,
+    "text": "11 + 9 × 6 は 65 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1609,
+    "text": "10 + 7 × 6 は 52 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1611,
+    "text": "12² は 144 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1613,
+    "text": "13² は 169 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1614,
+    "text": "152 は 6 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "152 ÷ 6 = 25（余り 2）"
+  },
+  {
+    "id": 1615,
+    "text": "198 は 6 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1616,
+    "text": "316 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "316 ÷ 9 = 35（余り 1）"
+  },
+  {
+    "id": 1617,
+    "text": "9 + 5 × 7 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1618,
+    "text": "22 × 14 は 302 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "22 × 14 = 308"
+  },
+  {
+    "id": 1619,
+    "text": "25 × 8 は 200 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1620,
+    "text": "14 + 4 × 8 は 144 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 + (4 × 8) = 46"
+  },
+  {
+    "id": 1622,
+    "text": "2進数の 1110 は10進数で 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1110₂ = 14"
+  },
+  {
+    "id": 1624,
+    "text": "14 + 9 × 5 は 115 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 + (9 × 5) = 59"
+  },
+  {
+    "id": 1625,
+    "text": "4 + 5 × 8 は 44 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1626,
+    "text": "338 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "338 ÷ 12 = 28（余り 2）"
+  },
+  {
+    "id": 1627,
+    "text": "ローマ数字の DC は 600 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1628,
+    "text": "19² は 357 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "19² = 361"
+  },
+  {
+    "id": 1630,
+    "text": "16 × 13 は 198 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 × 13 = 208"
+  },
+  {
+    "id": 1632,
+    "text": "4 + 6 × 2 は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "4 + (6 × 2) = 16"
+  },
+  {
+    "id": 1633,
+    "text": "529 の平方根は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1635,
+    "text": "19 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1636,
+    "text": "7 + 5 × 4 は 48 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "7 + (5 × 4) = 27"
+  },
+  {
+    "id": 1637,
+    "text": "9角形の内角の和は 1260° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1638,
+    "text": "2進数の 10100 は10進数で 24 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10100₂ = 20"
+  },
+  {
+    "id": 1639,
+    "text": "ローマ数字の XL は 40 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1640,
+    "text": "115 は 6 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "115 ÷ 6 = 19（余り 1）"
+  },
+  {
+    "id": 1642,
+    "text": "121 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "121 = 11 × 11"
+  },
+  {
+    "id": 1643,
+    "text": "176 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1644,
+    "text": "441 の平方根は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√441 = 21"
+  },
+  {
+    "id": 1645,
+    "text": "199 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1648,
+    "text": "153 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "153 = 3 × 51"
+  },
+  {
+    "id": 1649,
+    "text": "270 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1650,
+    "text": "11 + 5 × 2 は 32 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "11 + (5 × 2) = 21"
+  },
+  {
+    "id": 1652,
+    "text": "15 × 12 は 174 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 × 12 = 180"
+  },
+  {
+    "id": 1653,
+    "text": "210 は 7 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1654,
+    "text": "15 + 4 × 8 は 152 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 + (4 × 8) = 47"
+  },
+  {
+    "id": 1655,
+    "text": "2⁴ は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1656,
+    "text": "7 + 4 × 3 は 33 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "7 + (4 × 3) = 19"
+  },
+  {
+    "id": 1657,
+    "text": "23² は 529 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1658,
+    "text": "3⁴ は 64 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "3⁴ = 81"
+  },
+  {
+    "id": 1659,
+    "text": "10角形の内角の和は 1440° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1660,
+    "text": "ローマ数字の XLIX は 51 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XLIX = 49"
+  },
+  {
+    "id": 1664,
+    "text": "5⁴ は 500 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "5⁴ = 625"
+  },
+  {
+    "id": 1665,
+    "text": "ローマ数字の MC は 1100 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1669,
+    "text": "2進数の 10010 は10進数で 18 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1670,
+    "text": "22 × 10 は 226 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "22 × 10 = 220"
+  },
+  {
+    "id": 1671,
+    "text": "102 は 6 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1672,
+    "text": "ローマ数字の LX は 40 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "LX = 60"
+  },
+  {
+    "id": 1675,
+    "text": "25 × 15 は 375 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1676,
+    "text": "10 + 5 × 8 は 120 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10 + (5 × 8) = 50"
+  },
+  {
+    "id": 1677,
+    "text": "315 は 9 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1678,
+    "text": "248 は 6 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "248 ÷ 6 = 41（余り 2）"
+  },
+  {
+    "id": 1679,
+    "text": "264 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1680,
+    "text": "371 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "371 ÷ 9 = 41（余り 2）"
+  },
+  {
+    "id": 1681,
+    "text": "121 の平方根は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1682,
+    "text": "288 は 7 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "288 ÷ 7 = 41（余り 1）"
+  },
+  {
+    "id": 1683,
+    "text": "21 × 12 は 252 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1687,
+    "text": "47 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1690,
+    "text": "177 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "177 = 3 × 59"
+  },
+  {
+    "id": 1691,
+    "text": "285 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1693,
+    "text": "25 × 14 は 350 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1696,
+    "text": "22 × 9 は 204 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "22 × 9 = 198"
+  },
+  {
+    "id": 1697,
+    "text": "24 × 6 は 144 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1698,
+    "text": "ローマ数字の XIX は 21 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XIX = 19"
+  },
+  {
+    "id": 1700,
+    "text": "17 + 6 × 6 は 138 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17 + (6 × 6) = 53"
+  },
+  {
+    "id": 1701,
+    "text": "8 + 6 × 8 は 56 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1702,
+    "text": "320 は 11 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "320 ÷ 11 = 29（余り 1）"
+  },
+  {
+    "id": 1703,
+    "text": "4角形の内角の和は 360° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1704,
+    "text": "26 × 15 は 396 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "26 × 15 = 390"
+  },
+  {
+    "id": 1705,
+    "text": "14² は 196 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1706,
+    "text": "93 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "93 = 3 × 31"
+  },
+  {
+    "id": 1708,
+    "text": "105 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "105 = 3 × 35"
+  },
+  {
+    "id": 1709,
+    "text": "429 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1712,
+    "text": "199 は 11 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "199 ÷ 11 = 18（余り 1）"
+  },
+  {
+    "id": 1713,
+    "text": "256 の平方根は 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1714,
+    "text": "18 × 15 は 276 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "18 × 15 = 270"
+  },
+  {
+    "id": 1716,
+    "text": "374 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "374 ÷ 12 = 31（余り 2）"
+  },
+  {
+    "id": 1717,
+    "text": "144 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1719,
+    "text": "12 + 9 × 8 は 84 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1721,
+    "text": "5 + 3 × 2 は 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1723,
+    "text": "252 は 9 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1724,
+    "text": "253 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "253 ÷ 12 = 21（余り 1）"
+  },
+  {
+    "id": 1726,
+    "text": "2進数の 110 は10進数で 8 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "110₂ = 6"
+  },
+  {
+    "id": 1727,
+    "text": "21 × 8 は 168 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1728,
+    "text": "10⁴ は 1000 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10⁴ = 10000"
+  },
+  {
+    "id": 1730,
+    "text": "24 × 15 は 366 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24 × 15 = 360"
+  },
+  {
+    "id": 1732,
+    "text": "17 × 10 は 180 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17 × 10 = 170"
+  },
+  {
+    "id": 1733,
+    "text": "5 + 8 × 8 は 69 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1734,
+    "text": "9³ は 719 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "9³ = 729"
+  },
+  {
+    "id": 1736,
+    "text": "2⁹ は 256 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "2⁹ = 512"
+  },
+  {
+    "id": 1737,
+    "text": "10⁵ は 100000 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1739,
+    "text": "8³ は 512 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1740,
+    "text": "2進数の 1011 は10進数で 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1011₂ = 11"
+  },
+  {
+    "id": 1741,
+    "text": "3角形の内角の和は 180° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1742,
+    "text": "ローマ数字の XCIX は 101 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XCIX = 99"
+  },
+  {
+    "id": 1743,
+    "text": "225 の平方根は 15 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1744,
+    "text": "25² は 615 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "25² = 625"
+  },
+  {
+    "id": 1745,
+    "text": "5 + 7 × 8 は 61 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1746,
+    "text": "203 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "203 = 7 × 29"
+  },
+  {
+    "id": 1747,
+    "text": "13 + 3 × 3 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1748,
+    "text": "289 の平方根は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√289 = 17"
+  },
+  {
+    "id": 1749,
+    "text": "2進数の 1011 は10進数で 11 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1750,
+    "text": "24 × 13 は 302 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24 × 13 = 312"
+  },
+  {
+    "id": 1751,
+    "text": "2進数の 1010 は10進数で 10 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1752,
+    "text": "63 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "63 = 3 × 21"
+  },
+  {
+    "id": 1753,
+    "text": "ローマ数字の XIX は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1754,
+    "text": "161 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "161 = 7 × 23"
+  },
+  {
+    "id": 1756,
+    "text": "241 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "241 ÷ 8 = 30（余り 1）"
+  },
+  {
+    "id": 1757,
+    "text": "6 + 4 × 4 は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1759,
+    "text": "169 の平方根は 13 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1760,
+    "text": "14 + 8 × 8 は 176 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 + (8 × 8) = 78"
+  },
+  {
+    "id": 1763,
+    "text": "7³ は 343 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1764,
+    "text": "117 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "117 = 3 × 39"
+  },
+  {
+    "id": 1765,
+    "text": "22 × 8 は 176 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1767,
+    "text": "13 + 3 × 2 は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1768,
+    "text": "24 × 9 は 206 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24 × 9 = 216"
+  },
+  {
+    "id": 1769,
+    "text": "191 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1770,
+    "text": "15² は 235 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15² = 225"
+  },
+  {
+    "id": 1771,
+    "text": "179 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1773,
+    "text": "22 × 7 は 154 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1774,
+    "text": "10 + 7 × 3 は 51 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10 + (7 × 3) = 31"
+  },
+  {
+    "id": 1775,
+    "text": "168 は 12 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1776,
+    "text": "99 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "99 = 3 × 33"
+  },
+  {
+    "id": 1777,
+    "text": "2進数の 100000 は10進数で 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1779,
+    "text": "2進数の 11111 は10進数で 31 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1780,
+    "text": "4 + 4 × 8 は 64 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "4 + (4 × 8) = 36"
+  },
+  {
+    "id": 1785,
+    "text": "14 × 12 は 168 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1786,
+    "text": "8³ は 504 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "8³ = 512"
+  },
+  {
+    "id": 1787,
+    "text": "61 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1789,
+    "text": "83 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1790,
+    "text": "22 × 11 は 252 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "22 × 11 = 242"
+  },
+  {
+    "id": 1791,
+    "text": "26 × 8 は 208 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1793,
+    "text": "71 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1794,
+    "text": "225 の平方根は 13 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√225 = 15"
+  },
+  {
+    "id": 1795,
+    "text": "2¹⁰ は 1024 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1798,
+    "text": "159 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "159 = 3 × 53"
+  },
+  {
+    "id": 1799,
+    "text": "5⁴ は 625 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1800,
+    "text": "211 は 11 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "211 ÷ 11 = 19（余り 2）"
+  },
+  {
+    "id": 1802,
+    "text": "253 は 7 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "253 ÷ 7 = 36（余り 1）"
+  },
+  {
+    "id": 1803,
+    "text": "14 × 10 は 140 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1804,
+    "text": "8 + 4 × 5 は 60 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "8 + (4 × 5) = 28"
+  },
+  {
+    "id": 1805,
+    "text": "17 + 3 × 2 は 23 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1806,
+    "text": "ローマ数字の MMXX は 2010 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "MMXX = 2020"
+  },
+  {
+    "id": 1808,
+    "text": "8 + 3 × 4 は 44 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "8 + (3 × 4) = 20"
+  },
+  {
+    "id": 1809,
+    "text": "625 の平方根は 25 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1812,
+    "text": "235 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "235 ÷ 9 = 26（余り 1）"
+  },
+  {
+    "id": 1816,
+    "text": "21 × 7 は 137 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "21 × 7 = 147"
+  },
+  {
+    "id": 1817,
+    "text": "37 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1818,
+    "text": "ローマ数字の MM は 1000 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "MM = 2000"
+  },
+  {
+    "id": 1819,
+    "text": "ローマ数字の CX は 110 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1820,
+    "text": "324 の平方根は 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√324 = 18"
+  },
+  {
+    "id": 1823,
+    "text": "198 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1825,
+    "text": "127 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1826,
+    "text": "135 は 7 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "135 ÷ 7 = 19（余り 2）"
+  },
+  {
+    "id": 1828,
+    "text": "14² は 208 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14² = 196"
+  },
+  {
+    "id": 1829,
+    "text": "27 × 11 は 297 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1831,
+    "text": "25 × 7 は 175 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1832,
+    "text": "183 は 7 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "183 ÷ 7 = 26（余り 1）"
+  },
+  {
+    "id": 1835,
+    "text": "23 × 11 は 253 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1837,
+    "text": "163 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1838,
+    "text": "13 × 15 は 189 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13 × 15 = 195"
+  },
+  {
+    "id": 1839,
+    "text": "143 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1840,
+    "text": "2進数の 101 は10進数で 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "101₂ = 5"
+  },
+  {
+    "id": 1841,
+    "text": "26 × 7 は 182 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1842,
+    "text": "193 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "193 ÷ 8 = 24（余り 1）"
+  },
+  {
+    "id": 1843,
+    "text": "41 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1844,
+    "text": "2進数の 1100 は10進数で 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1100₂ = 12"
+  },
+  {
+    "id": 1845,
+    "text": "484 の平方根は 22 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1848,
+    "text": "4³ は 48 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "4³ = 64"
+  },
+  {
+    "id": 1849,
+    "text": "25 × 13 は 325 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1850,
+    "text": "5角形の内角の和は 450° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(5 − 2) × 180° = 540°"
+  },
+  {
+    "id": 1851,
+    "text": "ローマ数字の XCIX は 99 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1852,
+    "text": "201 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "201 = 3 × 67"
+  },
+  {
+    "id": 1855,
+    "text": "227 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "text": "362 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "362 ÷ 9 = 40（余り 2）"
+  },
+  {
+    "id": 1857,
+    "text": "2進数の 10000 は10進数で 16 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1858,
+    "text": "18² は 336 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "18² = 324"
+  },
+  {
+    "id": 1859,
+    "text": "2⁶ は 64 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1860,
+    "text": "182 は 15 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "182 ÷ 15 = 12（余り 2）"
+  },
+  {
+    "id": 1861,
+    "text": "16 × 9 は 144 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1864,
+    "text": "256 の平方根は 18 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√256 = 16"
+  },
+  {
+    "id": 1867,
+    "text": "137 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1868,
+    "text": "15 + 9 × 6 は 144 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 + (9 × 6) = 69"
+  },
+  {
+    "id": 1869,
+    "text": "233 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1870,
+    "text": "182 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "182 ÷ 12 = 15（余り 2）"
+  },
+  {
+    "id": 1871,
+    "text": "289 の平方根は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1872,
+    "text": "361 の平方根は 17 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√361 = 19"
+  },
+  {
+    "id": 1873,
+    "text": "24 × 14 は 336 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1874,
+    "text": "2進数の 10000 は10進数で 20 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10000₂ = 16"
+  },
+  {
+    "id": 1875,
+    "text": "15 + 5 × 6 は 45 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1876,
+    "text": "51 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "51 = 3 × 17"
+  },
+  {
+    "id": 1877,
+    "text": "109 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1878,
+    "text": "21 × 10 は 220 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "21 × 10 = 210"
+  },
+  {
+    "id": 1880,
+    "text": "14 + 3 × 5 は 85 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 + (3 × 5) = 29"
+  },
+  {
+    "id": 1881,
+    "text": "19 × 13 は 247 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1882,
+    "text": "9 + 4 × 3 は 39 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "9 + (4 × 3) = 21"
+  },
+  {
+    "id": 1883,
+    "text": "440 は 11 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1884,
+    "text": "25 × 6 は 156 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "25 × 6 = 150"
+  },
+  {
+    "id": 1885,
+    "text": "31 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1886,
+    "text": "123 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "123 = 3 × 41"
+  },
+  {
+    "id": 1888,
+    "text": "27 × 6 は 172 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "27 × 6 = 162"
+  },
+  {
+    "id": 1889,
+    "text": "101 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1890,
+    "text": "144 の平方根は 11 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√144 = 12"
+  },
+  {
+    "id": 1891,
+    "text": "204 は 12 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1892,
+    "text": "12 + 5 × 6 は 102 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "12 + (5 × 6) = 42"
+  },
+  {
+    "id": 1893,
+    "text": "113 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1895,
+    "text": "231 は 7 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1896,
+    "text": "21 × 6 は 136 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "21 × 6 = 126"
+  },
+  {
+    "id": 1897,
+    "text": "12 + 5 × 4 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1898,
+    "text": "ローマ数字の XIV は 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XIV = 14"
+  },
+  {
+    "id": 1899,
+    "text": "128 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1902,
+    "text": "195 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "195 = 3 × 65"
+  },
+  {
+    "id": 1904,
+    "text": "2進数の 11111 は10進数で 29 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "11111₂ = 31"
+  },
+  {
+    "id": 1905,
+    "text": "23 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1906,
+    "text": "19 × 11 は 215 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "19 × 11 = 209"
+  },
+  {
+    "id": 1907,
+    "text": "272 は 8 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1908,
+    "text": "13 + 8 × 4 は 84 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13 + (8 × 4) = 45"
+  },
+  {
+    "id": 1909,
+    "text": "15 × 13 は 195 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1912,
+    "text": "5³ は 75 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "5³ = 125"
+  },
+  {
+    "id": 1914,
+    "text": "20² は 396 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "20² = 400"
+  },
+  {
+    "id": 1916,
+    "text": "24² は 588 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24² = 576"
+  },
+  {
+    "id": 1917,
+    "text": "16² は 256 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1918,
+    "text": "13 + 8 × 6 は 126 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "13 + (8 × 6) = 61"
+  },
+  {
+    "id": 1919,
+    "text": "2進数の 110 は10進数で 6 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1920,
+    "text": "24 × 10 は 234 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24 × 10 = 240"
+  },
+  {
+    "id": 1922,
+    "text": "207 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "207 = 3 × 69"
+  },
+  {
+    "id": 1924,
+    "text": "10 + 9 × 7 は 133 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10 + (9 × 7) = 73"
+  },
+  {
+    "id": 1925,
+    "text": "17 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1926,
+    "text": "2進数の 111 は10進数で 9 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "111₂ = 7"
+  },
+  {
+    "id": 1928,
+    "text": "27 × 8 は 210 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "27 × 8 = 216"
+  },
+  {
+    "id": 1930,
+    "text": "14 + 8 × 2 は 44 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 + (8 × 2) = 30"
+  },
+  {
+    "id": 1931,
+    "text": "13 + 6 × 7 は 55 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1932,
+    "text": "8角形の内角の和は 990° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(8 − 2) × 180° = 1080°"
+  },
+  {
+    "id": 1933,
+    "text": "324 は 9 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1934,
+    "text": "3角形の内角の和は 270° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(3 − 2) × 180° = 180°"
+  },
+  {
+    "id": 1935,
+    "text": "22 × 6 は 132 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1936,
+    "text": "10角形の内角の和は 1530° ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "(10 − 2) × 180° = 1440°"
+  },
+  {
+    "id": 1937,
+    "text": "ローマ数字の XLII は 42 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1938,
+    "text": "451 は 15 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "451 ÷ 15 = 30（余り 1）"
+  },
+  {
+    "id": 1941,
+    "text": "73 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1942,
+    "text": "129 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "129 = 3 × 43"
+  },
+  {
+    "id": 1944,
+    "text": "6 + 8 × 2 は 28 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "6 + (8 × 2) = 22"
+  },
+  {
+    "id": 1946,
+    "text": "169 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "169 ÷ 12 = 14（余り 1）"
+  },
+  {
+    "id": 1949,
+    "text": "149 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1950,
+    "text": "11² は 125 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "11² = 121"
+  },
+  {
+    "id": 1951,
+    "text": "15² は 225 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1952,
+    "text": "21² は 445 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "21² = 441"
+  },
+  {
+    "id": 1953,
+    "text": "2⁹ は 512 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1955,
+    "text": "22² は 484 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1957,
+    "text": "4⁴ は 256 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1958,
+    "text": "17 × 12 は 214 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17 × 12 = 204"
+  },
+  {
+    "id": 1959,
+    "text": "181 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1961,
+    "text": "13 + 5 × 5 は 38 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1965,
+    "text": "2進数の 1110 は10進数で 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1966,
+    "text": "154 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "154 ÷ 8 = 19（余り 2）"
+  },
+  {
+    "id": 1967,
+    "text": "576 の平方根は 24 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1969,
+    "text": "5角形の内角の和は 540° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1971,
+    "text": "23 × 9 は 207 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1972,
+    "text": "ローマ数字の CX は 90 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "CX = 110"
+  },
+  {
+    "id": 1974,
+    "text": "17² は 279 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "17² = 289"
+  },
+  {
+    "id": 1975,
+    "text": "2⁷ は 128 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1976,
+    "text": "137 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "137 ÷ 8 = 17（余り 1）"
+  },
+  {
+    "id": 1977,
+    "text": "21 × 15 は 315 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1978,
+    "text": "350 は 12 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "350 ÷ 12 = 29（余り 2）"
+  },
+  {
+    "id": 1979,
+    "text": "25 × 9 は 225 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1981,
+    "text": "ローマ数字の CM は 900 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1982,
+    "text": "15 × 8 は 110 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1985,
+    "text": "20 × 14 は 280 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1986,
+    "text": "ローマ数字の XXIV は 26 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XXIV = 24"
+  },
+  {
+    "id": 1987,
+    "text": "6 + 4 × 7 は 34 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1988,
+    "text": "ローマ数字の DC は 400 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "DC = 600"
+  },
+  {
+    "id": 1990,
+    "text": "16 + 7 × 5 は 115 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 + (7 × 5) = 51"
+  },
+  {
+    "id": 1992,
+    "text": "14 × 11 は 148 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "14 × 11 = 154"
+  },
+  {
+    "id": 1993,
+    "text": "211 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1994,
+    "text": "254 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "254 ÷ 9 = 28（余り 2）"
+  },
+  {
+    "id": 1995,
+    "text": "11 + 8 × 4 は 43 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1996,
+    "text": "23² は 533 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "23² = 529"
+  },
+  {
+    "id": 1997,
+    "text": "8 + 4 × 6 は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 1998,
+    "text": "27 × 7 は 199 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "27 × 7 = 189"
+  },
+  {
+    "id": 1999,
+    "text": "361 の平方根は 19 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2003,
+    "text": "16 × 14 は 224 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2004,
+    "text": "255 は 11 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "255 ÷ 11 = 23（余り 2）"
+  },
+  {
+    "id": 2005,
+    "text": "7 + 5 × 2 は 17 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2006,
+    "text": "26 × 14 は 358 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "26 × 14 = 364"
+  },
+  {
+    "id": 2007,
+    "text": "25² は 625 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2008,
+    "text": "16 × 8 は 138 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 × 8 = 128"
+  },
+  {
+    "id": 2009,
+    "text": "157 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2010,
+    "text": "ローマ数字の XC は 110 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "XC = 90"
+  },
+  {
+    "id": 2011,
+    "text": "139 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2012,
+    "text": "111 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "111 = 3 × 37"
+  },
+  {
+    "id": 2014,
+    "text": "7 + 9 × 8 は 128 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "7 + (9 × 8) = 79"
+  },
+  {
+    "id": 2015,
+    "text": "24² は 576 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2016,
+    "text": "133 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "133 = 7 × 19"
+  },
+  {
+    "id": 2018,
+    "text": "15 × 14 は 220 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 × 14 = 210"
+  },
+  {
+    "id": 2019,
+    "text": "29 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2021,
+    "text": "196 は 7 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2022,
+    "text": "121 の平方根は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√121 = 11"
+  },
+  {
+    "id": 2025,
+    "text": "420 は 15 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2026,
+    "text": "18 × 11 は 208 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "18 × 11 = 198"
+  },
+  {
+    "id": 2027,
+    "text": "21² は 441 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2029,
+    "text": "6 + 7 × 8 は 62 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2030,
+    "text": "27 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "27 = 3 × 9"
+  },
+  {
+    "id": 2031,
+    "text": "182 は 7 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2034,
+    "text": "18 × 14 は 258 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "18 × 14 = 252"
+  },
+  {
+    "id": 2035,
+    "text": "400 の平方根は 20 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2036,
+    "text": "8 + 9 × 3 は 51 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "8 + (9 × 3) = 35"
+  },
+  {
+    "id": 2037,
+    "text": "97 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2038,
+    "text": "39 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "39 = 3 × 13"
+  },
+  {
+    "id": 2039,
+    "text": "20 × 15 は 300 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2040,
+    "text": "187 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "187 = 11 × 17"
+  },
+  {
+    "id": 2041,
+    "text": "2進数の 101 は10進数で 5 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2042,
+    "text": "231 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "231 = 3 × 77"
+  },
+  {
+    "id": 2044,
+    "text": "400 の平方根は 22 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√400 = 20"
+  },
+  {
+    "id": 2045,
+    "text": "103 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2046,
+    "text": "326 は 9 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "326 ÷ 9 = 36（余り 2）"
+  },
+  {
+    "id": 2047,
+    "text": "133 は 7 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2048,
+    "text": "2進数の 1010 は10進数で 8 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1010₂ = 10"
+  },
+  {
+    "id": 2049,
+    "text": "ローマ数字の MMXX は 2020 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2050,
+    "text": "237 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "237 = 3 × 79"
+  },
+  {
+    "id": 2051,
+    "text": "2進数の 111 は10進数で 7 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2052,
+    "text": "ローマ数字の MD は 1400 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "MD = 1500"
+  },
+  {
+    "id": 2053,
+    "text": "12 + 7 × 6 は 54 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2054,
+    "text": "ローマ数字の CD は 600 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "CD = 400"
+  },
+  {
+    "id": 2055,
+    "text": "22 × 15 は 330 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2056,
+    "text": "2進数の 10010 は10進数で 16 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10010₂ = 18"
+  },
+  {
+    "id": 2057,
+    "text": "196 の平方根は 14 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2059,
+    "text": "ローマ数字の XLIX は 49 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2060,
+    "text": "15 + 4 × 4 は 76 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "15 + (4 × 4) = 31"
+  },
+  {
+    "id": 2061,
+    "text": "12角形の内角の和は 1800° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2062,
+    "text": "2進数の 1101 は10進数で 17 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "1101₂ = 13"
+  },
+  {
+    "id": 2063,
+    "text": "23 × 14 は 322 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2065,
+    "text": "8角形の内角の和は 1080° ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2067,
+    "text": "16 × 10 は 160 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2069,
+    "text": "18 × 7 は 126 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2070,
+    "text": "6 + 7 × 5 は 65 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "6 + (7 × 5) = 41"
+  },
+  {
+    "id": 2071,
+    "text": "ローマ数字の CD は 400 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2072,
+    "text": "282 は 8 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "282 ÷ 8 = 35（余り 2）"
+  },
+  {
+    "id": 2073,
+    "text": "17² は 289 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2074,
+    "text": "7 + 4 × 8 は 88 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "7 + (4 × 8) = 39"
+  },
+  {
+    "id": 2075,
+    "text": "2進数の 1100 は10進数で 12 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2076,
+    "text": "10⁵ は 10000 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "10⁵ = 100000"
+  },
+  {
+    "id": 2077,
+    "text": "9³ は 729 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2078,
+    "text": "81 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "81 = 3 × 27"
+  },
+  {
+    "id": 2080,
+    "text": "217 は素数ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "217 = 7 × 31"
+  },
+  {
+    "id": 2081,
+    "text": "67 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2084,
+    "text": "19 × 9 は 165 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "19 × 9 = 171"
+  },
+  {
+    "id": 2085,
+    "text": "229 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2087,
+    "text": "2⁵ は 32 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2088,
+    "text": "225 は 7 で割り切れますか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "225 ÷ 7 = 32（余り 1）"
+  },
+  {
+    "id": 2089,
+    "text": "27 × 12 は 324 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2090,
+    "text": "2⁴ は 12 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "2⁴ = 16"
+  },
+  {
+    "id": 2091,
+    "text": "151 は素数ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2092,
+    "text": "27 × 9 は 249 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "27 × 9 = 243"
+  },
+  {
+    "id": 2093,
+    "text": "144 の平方根は 12 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2094,
+    "text": "2⁸ は 128 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "2⁸ = 256"
+  },
+  {
+    "id": 2095,
+    "text": "ローマ数字の MM は 2000 ですか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2096,
+    "text": "16 × 15 は 230 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "16 × 15 = 240"
+  },
+  {
+    "id": 2097,
+    "text": "300 は 12 で割り切れますか？",
+    "answer": true,
+    "category": "数学・論理",
+    "level": 3
+  },
+  {
+    "id": 2098,
+    "text": "24 × 7 は 178 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "24 × 7 = 168"
+  },
+  {
+    "id": 2100,
+    "text": "529 の平方根は 25 ですか？",
+    "answer": false,
+    "category": "数学・論理",
+    "level": 3,
+    "explanation": "√529 = 23"
+  }
+]

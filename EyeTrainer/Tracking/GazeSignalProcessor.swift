@@ -36,7 +36,9 @@ public struct GazeSignalProcessor: Sendable {
             centerGazeYaw: calibration.centerGazeYaw,
             centerHorizontalBlend: calibration.centerHorizontalBlend,
             centerHeadYawDegrees: yawDegrees,
-            centerHeadPitchDegrees: pitchDegrees
+            centerHeadPitchDegrees: pitchDegrees,
+            centerHeadRollDegrees: calibration.centerHeadRollDegrees,
+            centerFaceScreenX: calibration.centerFaceScreenX
         )
     }
 

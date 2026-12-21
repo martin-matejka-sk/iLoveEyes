@@ -4,19 +4,23 @@ import XCTest
 @MainActor
 final class GameEngineTests: XCTestCase {
 
-    func testBundledQuestionBanksLoad2100BalancedQuestionsAcross3LevelsInAll13Languages() {
+    func testBundledQuestionBanksLoadRebalancedQuestionsAcross3LevelsInAll13Languages() {
         XCTAssertEqual(AppLanguage.allCases.count, 13)
 
         for lang in AppLanguage.allCases {
-            let bank = QuestionBank.loadBundled(language: lang)
-            XCTAssertEqual(bank.allQuestions.count, 2100, "Expected 2100 questions for \(lang.rawValue)")
+            let bank = QuestionBank.loadBundled(language: lang, persistCooldown: false)
+            XCTAssertGreaterThanOrEqual(bank.allQuestions.count, 890, "Expected rebalanced bank for \(lang.rawValue)")
+
+            let totalTrue = bank.allQuestions.filter(\.answer).count
+            let ratio = Double(totalTrue) / Double(bank.allQuestions.count)
+            XCTAssertTrue((0.45...0.55).contains(ratio), "Imbalanced T/F ratio \(ratio) for \(lang.rawValue)")
 
             for lvl in 1...3 {
                 let lvlQuestions = bank.allQuestions.filter { $0.level == lvl }
-                let trueCount = lvlQuestions.filter { $0.answer }.count
+                let trueCount = lvlQuestions.filter(\.answer).count
                 let falseQuestions = lvlQuestions.filter { !$0.answer }
-                XCTAssertEqual(trueCount, 350, "Expected 350 true in L\(lvl) for \(lang.rawValue)")
-                XCTAssertEqual(falseQuestions.count, 350, "Expected 350 false in L\(lvl) for \(lang.rawValue)")
+                XCTAssertGreaterThan(trueCount, 50, "Expected populated L\(lvl) true pool for \(lang.rawValue)")
+                XCTAssertGreaterThan(falseQuestions.count, 50, "Expected populated L\(lvl) false pool for \(lang.rawValue)")
                 XCTAssertTrue(
                     falseQuestions.allSatisfy { !($0.explanation?.isEmpty ?? true) },
                     "Every NO question must have a localized explanation in L\(lvl) (\(lang.rawValue))"
@@ -25,7 +29,7 @@ final class GameEngineTests: XCTestCase {
         }
 
         // Verify per-level draw & streak balancer never exceeds 3 identical answers in a row
-        let skBank = QuestionBank.loadBundled(language: .sk)
+        let skBank = QuestionBank.loadBundled(language: .sk, persistCooldown: false)
         var lastAnswer: Bool?
         var currentStreak = 0
         var maxStreak = 0

@@ -1,1 +1,1 @@
-"NSCameraUsageDescription" = "iLoveEyes używa przedniej kamery TrueDepth do wykrywania kierunku wzroku (lewo/prawo) podczas przerwy dla oczu. 100% przetwarzania na urządzeniu — żadne wideo nie jest zapisywane ani wysyłane.";
+"NSCameraUsageDescription" = "iLoveEyes używa przedniej kamery TrueDepth do wykrywania kierunku wzroku, ruchu głowy i skłonu tułowia podczas 2-minutowych przerw. 100% przetwarzania na urządzeniu — żadne wideo nie jest zapisywane ani wysyłane.";

@@ -1,0 +1,9038 @@
+[
+  {
+    "id": 4,
+    "text": "Czy 18 + 13 równa się 34?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "18 + 13 = 31"
+  },
+  {
+    "id": 5,
+    "text": "Czy 11 + 19 równa się 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 6,
+    "text": "Czy 30 − 11 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "30 − 11 = 19"
+  },
+  {
+    "id": 8,
+    "text": "Czy 28 − 10 równa się 19?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 − 10 = 18"
+  },
+  {
+    "id": 21,
+    "text": "Czy 23 − 10 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 28,
+    "text": "Czy 27 + 22 równa się 51?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "27 + 22 = 49"
+  },
+  {
+    "id": 30,
+    "text": "Czy 52 − 14 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "52 − 14 = 38"
+  },
+  {
+    "id": 40,
+    "text": "Czy 21 + 16 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "21 + 16 = 37"
+  },
+  {
+    "id": 53,
+    "text": "Czy 13 + 17 równa się 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 59,
+    "text": "Czy 36 − 14 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 63,
+    "text": "Czy 26 + 21 równa się 47?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 71,
+    "text": "Czy 29 − 12 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 72,
+    "text": "Czy 48 − 10 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "48 − 10 = 38"
+  },
+  {
+    "id": 73,
+    "text": "Czy 25 + 15 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 75,
+    "text": "Czy 18 + 12 równa się 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 76,
+    "text": "Czy 20 + 11 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "20 + 11 = 31"
+  },
+  {
+    "id": 85,
+    "text": "Czy 23 + 14 równa się 37?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 86,
+    "text": "Czy 26 + 10 równa się 35?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "26 + 10 = 36"
+  },
+  {
+    "id": 90,
+    "text": "Czy 28 + 20 równa się 46?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 + 20 = 48"
+  },
+  {
+    "id": 91,
+    "text": "Czy 38 − 15 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 95,
+    "text": "Czy 52 − 16 równa się 36?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 98,
+    "text": "Czy 50 − 13 równa się 35?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "50 − 13 = 37"
+  },
+  {
+    "id": 106,
+    "text": "Czy 29 + 20 równa się 46?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "29 + 20 = 49"
+  },
+  {
+    "id": 115,
+    "text": "Czy 16 + 17 równa się 33?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 116,
+    "text": "Czy 53 − 17 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "53 − 17 = 36"
+  },
+  {
+    "id": 123,
+    "text": "Czy 29 + 19 równa się 48?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 124,
+    "text": "Czy 28 − 12 równa się 13?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 − 12 = 16"
+  },
+  {
+    "id": 125,
+    "text": "Czy 13 + 21 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 126,
+    "text": "Czy 28 − 15 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 − 15 = 13"
+  },
+  {
+    "id": 130,
+    "text": "Czy 16 + 10 równa się 25?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "16 + 10 = 26"
+  },
+  {
+    "id": 133,
+    "text": "Czy 19 + 13 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 138,
+    "text": "Czy 27 + 12 równa się 37?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "27 + 12 = 39"
+  },
+  {
+    "id": 141,
+    "text": "Czy 26 + 18 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 148,
+    "text": "Czy 28 + 10 równa się 41?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 + 10 = 38"
+  },
+  {
+    "id": 157,
+    "text": "Czy 39 − 10 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 158,
+    "text": "Czy 12 + 20 równa się 34?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "12 + 20 = 32"
+  },
+  {
+    "id": 160,
+    "text": "Czy 41 − 12 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "41 − 12 = 29"
+  },
+  {
+    "id": 161,
+    "text": "Czy 29 + 18 równa się 47?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 166,
+    "text": "Czy 31 − 11 równa się 22?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "31 − 11 = 20"
+  },
+  {
+    "id": 183,
+    "text": "Czy 20 − 15 równa się 5?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 185,
+    "text": "Czy 26 + 12 równa się 38?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 186,
+    "text": "Czy 33 − 16 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "33 − 16 = 17"
+  },
+  {
+    "id": 187,
+    "text": "Czy 18 + 24 równa się 42?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 189,
+    "text": "Czy 46 − 14 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 190,
+    "text": "Czy 33 − 13 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "33 − 13 = 20"
+  },
+  {
+    "id": 194,
+    "text": "Czy 32 − 19 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "32 − 19 = 13"
+  },
+  {
+    "id": 195,
+    "text": "Czy 54 − 17 równa się 37?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 196,
+    "text": "Czy 14 + 24 równa się 37?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "14 + 24 = 38"
+  },
+  {
+    "id": 197,
+    "text": "Czy 47 − 12 równa się 35?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 203,
+    "text": "Czy 21 − 9 równa się 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 205,
+    "text": "Czy 10 + 9 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 208,
+    "text": "Czy 39 − 13 równa się 24?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "39 − 13 = 26"
+  },
+  {
+    "id": 211,
+    "text": "Czy 6 + 12 równa się 18?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 212,
+    "text": "Czy 28 + 13 równa się 39?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 + 13 = 41"
+  },
+  {
+    "id": 217,
+    "text": "Czy 9 + 18 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 218,
+    "text": "Czy 25 + 10 równa się 34?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "25 + 10 = 35"
+  },
+  {
+    "id": 221,
+    "text": "Czy 47 − 11 równa się 36?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 223,
+    "text": "Czy 11 + 18 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 225,
+    "text": "Czy 31 − 8 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 227,
+    "text": "Czy 17 − 4 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 231,
+    "text": "Czy 15 − 10 równa się 5?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 233,
+    "text": "Czy 16 + 22 równa się 38?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 236,
+    "text": "Czy 54 − 12 równa się 45?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "54 − 12 = 42"
+  },
+  {
+    "id": 240,
+    "text": "Czy 31 − 14 równa się 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "31 − 14 = 17"
+  },
+  {
+    "id": 245,
+    "text": "Czy 27 − 12 równa się 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 247,
+    "text": "Czy 46 − 19 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 251,
+    "text": "Czy 19 − 6 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 253,
+    "text": "Czy 10 + 7 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 255,
+    "text": "Czy 19 + 18 równa się 37?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 256,
+    "text": "Czy 27 + 13 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "27 + 13 = 40"
+  },
+  {
+    "id": 262,
+    "text": "Czy 38 − 18 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "38 − 18 = 20"
+  },
+  {
+    "id": 263,
+    "text": "Czy 30 − 14 równa się 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 271,
+    "text": "Czy 29 + 24 równa się 53?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 276,
+    "text": "Czy 30 − 15 równa się 14?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "30 − 15 = 15"
+  },
+  {
+    "id": 278,
+    "text": "Czy 37 − 3 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "37 − 3 = 34"
+  },
+  {
+    "id": 279,
+    "text": "Czy 18 + 4 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 280,
+    "text": "Czy 46 − 3 równa się 42?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "46 − 3 = 43"
+  },
+  {
+    "id": 281,
+    "text": "Czy 17 − 11 równa się 6?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 285,
+    "text": "Czy 15 + 8 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 286,
+    "text": "Czy 32 − 7 równa się 27?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "32 − 7 = 25"
+  },
+  {
+    "id": 295,
+    "text": "Czy 53 − 8 równa się 45?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 297,
+    "text": "Czy 10 + 24 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 298,
+    "text": "Czy 49 − 13 równa się 37?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "49 − 13 = 36"
+  },
+  {
+    "id": 299,
+    "text": "Czy 30 − 5 równa się 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 300,
+    "text": "Czy 20 + 4 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "20 + 4 = 24"
+  },
+  {
+    "id": 305,
+    "text": "Czy 18 + 22 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 308,
+    "text": "Czy 49 − 16 równa się 35?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "49 − 16 = 33"
+  },
+  {
+    "id": 310,
+    "text": "Czy 11 + 7 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "11 + 7 = 18"
+  },
+  {
+    "id": 313,
+    "text": "Czy 23 − 7 równa się 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 315,
+    "text": "Czy 26 − 4 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 316,
+    "text": "Czy 15 − 3 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "15 − 3 = 12"
+  },
+  {
+    "id": 318,
+    "text": "Czy 29 + 23 równa się 49?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "29 + 23 = 52"
+  },
+  {
+    "id": 321,
+    "text": "Czy 9 + 14 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 322,
+    "text": "Czy 20 + 10 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "20 + 10 = 30"
+  },
+  {
+    "id": 328,
+    "text": "Czy 48 − 9 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "48 − 9 = 39"
+  },
+  {
+    "id": 331,
+    "text": "Czy 14 + 10 równa się 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 335,
+    "text": "Czy 30 − 17 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 336,
+    "text": "Czy 18 + 18 równa się 39?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "18 + 18 = 36"
+  },
+  {
+    "id": 337,
+    "text": "Czy 34 − 18 równa się 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 338,
+    "text": "Czy 38 − 7 równa się 34?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "38 − 7 = 31"
+  },
+  {
+    "id": 343,
+    "text": "Czy 21 + 14 równa się 35?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 344,
+    "text": "Czy 10 + 8 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "10 + 8 = 18"
+  },
+  {
+    "id": 345,
+    "text": "Czy 49 − 10 równa się 39?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 347,
+    "text": "Czy 15 + 19 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 348,
+    "text": "Czy 54 − 4 równa się 53?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "54 − 4 = 50"
+  },
+  {
+    "id": 350,
+    "text": "Czy 9 + 12 równa się 23?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "9 + 12 = 21"
+  },
+  {
+    "id": 360,
+    "text": "Czy 44 − 18 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "44 − 18 = 26"
+  },
+  {
+    "id": 362,
+    "text": "Czy 12 + 16 równa się 30?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "12 + 16 = 28"
+  },
+  {
+    "id": 365,
+    "text": "Czy 18 + 15 równa się 33?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 366,
+    "text": "Czy 8 + 21 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "8 + 21 = 29"
+  },
+  {
+    "id": 367,
+    "text": "Czy 15 + 5 równa się 20?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 368,
+    "text": "Czy 15 + 23 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "15 + 23 = 38"
+  },
+  {
+    "id": 371,
+    "text": "Czy 45 − 6 równa się 39?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 373,
+    "text": "Czy 34 − 12 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 377,
+    "text": "Czy 37 − 16 równa się 21?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 381,
+    "text": "Czy 7 + 18 równa się 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 383,
+    "text": "Czy 49 − 8 równa się 41?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 384,
+    "text": "Czy 23 − 11 równa się 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 − 11 = 12"
+  },
+  {
+    "id": 389,
+    "text": "Czy 16 + 5 równa się 21?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 392,
+    "text": "Czy 23 − 3 równa się 19?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 − 3 = 20"
+  },
+  {
+    "id": 395,
+    "text": "Czy 33 − 4 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 398,
+    "text": "Czy 12 + 8 równa się 22?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "12 + 8 = 20"
+  },
+  {
+    "id": 402,
+    "text": "Czy 23 + 20 równa się 41?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 + 20 = 43"
+  },
+  {
+    "id": 405,
+    "text": "Czy 5 + 12 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 406,
+    "text": "Czy 48 ÷ 6 równa się 10?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "48 ÷ 6 = 8"
+  },
+  {
+    "id": 408,
+    "text": "Czy 19 + 21 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "19 + 21 = 40"
+  },
+  {
+    "id": 409,
+    "text": "Czy 11 + 9 równa się 20?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 410,
+    "text": "Czy 21 + 4 równa się 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "21 + 4 = 25"
+  },
+  {
+    "id": 411,
+    "text": "Czy 32 − 18 równa się 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 412,
+    "text": "Czy 17 + 24 równa się 43?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "17 + 24 = 41"
+  },
+  {
+    "id": 413,
+    "text": "Czy 28 + 12 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 415,
+    "text": "Czy 21 + 19 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 417,
+    "text": "Czy 54 − 19 równa się 35?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 420,
+    "text": "Czy 6 + 24 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "6 + 24 = 30"
+  },
+  {
+    "id": 421,
+    "text": "Czy 32 − 14 równa się 18?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 422,
+    "text": "Czy 6 + 21 równa się 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "6 + 21 = 27"
+  },
+  {
+    "id": 423,
+    "text": "Czy 18 − 13 równa się 5?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 426,
+    "text": "Czy 25 − 3 równa się 19?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "25 − 3 = 22"
+  },
+  {
+    "id": 428,
+    "text": "Czy 50 − 4 równa się 47?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "50 − 4 = 46"
+  },
+  {
+    "id": 430,
+    "text": "Czy 22 + 8 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "22 + 8 = 30"
+  },
+  {
+    "id": 434,
+    "text": "Czy 24 + 5 równa się 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 + 5 = 29"
+  },
+  {
+    "id": 435,
+    "text": "Czy 27 + 7 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 438,
+    "text": "Czy 42 − 4 równa się 37?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "42 − 4 = 38"
+  },
+  {
+    "id": 440,
+    "text": "Czy 31 − 10 równa się 22?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "31 − 10 = 21"
+  },
+  {
+    "id": 444,
+    "text": "Czy 22 + 15 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "22 + 15 = 37"
+  },
+  {
+    "id": 448,
+    "text": "Czy 22 − 17 równa się 3?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "22 − 17 = 5"
+  },
+  {
+    "id": 455,
+    "text": "Czy 26 + 17 równa się 43?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 457,
+    "text": "Czy 29 − 7 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 460,
+    "text": "Czy 17 + 12 równa się 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "17 + 12 = 29"
+  },
+  {
+    "id": 464,
+    "text": "Czy 10 + 21 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "10 + 21 = 31"
+  },
+  {
+    "id": 467,
+    "text": "Czy 17 + 9 równa się 26?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 469,
+    "text": "Czy 14 + 12 równa się 26?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 470,
+    "text": "Czy 14 + 22 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "14 + 22 = 36"
+  },
+  {
+    "id": 473,
+    "text": "Czy 25 + 4 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 474,
+    "text": "Czy 36 ÷ 4 równa się 10?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "36 ÷ 4 = 9"
+  },
+  {
+    "id": 475,
+    "text": "Czy 9 + 17 równa się 26?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 478,
+    "text": "Czy 51 − 5 równa się 49?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "51 − 5 = 46"
+  },
+  {
+    "id": 479,
+    "text": "Czy 52 − 10 równa się 42?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 480,
+    "text": "Czy 24 + 21 równa się 47?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 + 21 = 45"
+  },
+  {
+    "id": 483,
+    "text": "Czy 11 + 16 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 484,
+    "text": "Czy 24 + 8 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 + 8 = 32"
+  },
+  {
+    "id": 485,
+    "text": "Czy 27 − 5 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 486,
+    "text": "Czy 17 − 10 równa się 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "17 − 10 = 7"
+  },
+  {
+    "id": 488,
+    "text": "Czy 7 + 10 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "7 + 10 = 17"
+  },
+  {
+    "id": 491,
+    "text": "Czy 54 − 8 równa się 46?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 492,
+    "text": "Czy 47 − 9 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "47 − 9 = 38"
+  },
+  {
+    "id": 494,
+    "text": "Czy 17 − 8 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "17 − 8 = 9"
+  },
+  {
+    "id": 495,
+    "text": "Czy 14 + 8 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 496,
+    "text": "Czy 24 + 9 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 + 9 = 33"
+  },
+  {
+    "id": 500,
+    "text": "Czy 46 − 10 równa się 35?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "46 − 10 = 36"
+  },
+  {
+    "id": 503,
+    "text": "Czy 10 + 19 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 504,
+    "text": "Czy 23 + 5 równa się 27?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 + 5 = 28"
+  },
+  {
+    "id": 508,
+    "text": "Czy 20 − 5 równa się 13?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "20 − 5 = 15"
+  },
+  {
+    "id": 509,
+    "text": "Czy 32 − 10 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 512,
+    "text": "Czy 26 − 10 równa się 18?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "26 − 10 = 16"
+  },
+  {
+    "id": 515,
+    "text": "Czy 27 + 6 równa się 33?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 516,
+    "text": "Czy 24 + 10 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 + 10 = 34"
+  },
+  {
+    "id": 517,
+    "text": "Czy 25 + 9 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 518,
+    "text": "Czy 44 − 15 równa się 32?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "44 − 15 = 29"
+  },
+  {
+    "id": 520,
+    "text": "Czy 6 + 14 równa się 19?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "6 + 14 = 20"
+  },
+  {
+    "id": 522,
+    "text": "Czy 22 − 11 równa się 10?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "22 − 11 = 11"
+  },
+  {
+    "id": 523,
+    "text": "Czy 44 − 13 równa się 31?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 524,
+    "text": "Czy 39 − 12 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "39 − 12 = 27"
+  },
+  {
+    "id": 528,
+    "text": "Czy 25 + 23 równa się 51?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "25 + 23 = 48"
+  },
+  {
+    "id": 530,
+    "text": "Czy 24 − 7 równa się 19?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 − 7 = 17"
+  },
+  {
+    "id": 532,
+    "text": "Czy 25 − 17 równa się 6?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "25 − 17 = 8"
+  },
+  {
+    "id": 536,
+    "text": "Czy 36 − 6 równa się 32?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "36 − 6 = 30"
+  },
+  {
+    "id": 537,
+    "text": "Czy 43 − 14 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 540,
+    "text": "Czy 20 − 18 równa się 4?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "20 − 18 = 2"
+  },
+  {
+    "id": 542,
+    "text": "Czy 25 + 11 równa się 39?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "25 + 11 = 36"
+  },
+  {
+    "id": 543,
+    "text": "Czy 10 + 11 równa się 21?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 544,
+    "text": "Czy 48 − 14 równa się 33?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "48 − 14 = 34"
+  },
+  {
+    "id": 547,
+    "text": "Czy 28 − 4 równa się 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 548,
+    "text": "Czy 37 − 14 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "37 − 14 = 23"
+  },
+  {
+    "id": 550,
+    "text": "Czy 18 + 20 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "18 + 20 = 38"
+  },
+  {
+    "id": 552,
+    "text": "Czy 28 + 7 równa się 32?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 + 7 = 35"
+  },
+  {
+    "id": 553,
+    "text": "Czy 18 + 7 równa się 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 555,
+    "text": "Czy 47 − 7 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 561,
+    "text": "Czy 14 + 9 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 563,
+    "text": "Czy 14 + 13 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 567,
+    "text": "Czy 54 − 13 równa się 41?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 568,
+    "text": "Czy 47 − 19 równa się 30?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "47 − 19 = 28"
+  },
+  {
+    "id": 569,
+    "text": "Czy 21 + 5 równa się 26?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 579,
+    "text": "Czy 44 − 10 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 582,
+    "text": "Czy 20 + 18 równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "20 + 18 = 38"
+  },
+  {
+    "id": 588,
+    "text": "Czy 27 + 15 równa się 43?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "27 + 15 = 42"
+  },
+  {
+    "id": 589,
+    "text": "Czy 22 − 15 równa się 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 590,
+    "text": "Czy 19 − 12 równa się 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "19 − 12 = 7"
+  },
+  {
+    "id": 591,
+    "text": "Czy 26 − 18 równa się 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 594,
+    "text": "Czy 13 + 5 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "13 + 5 = 18"
+  },
+  {
+    "id": 598,
+    "text": "Czy 38 − 8 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "38 − 8 = 30"
+  },
+  {
+    "id": 603,
+    "text": "Czy 5 + 23 równa się 28?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 605,
+    "text": "Czy 21 + 23 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 608,
+    "text": "Czy 12 + 21 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "12 + 21 = 33"
+  },
+  {
+    "id": 609,
+    "text": "Czy 12 + 10 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 610,
+    "text": "Czy 18 − 15 równa się 4?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "18 − 15 = 3"
+  },
+  {
+    "id": 611,
+    "text": "Czy 24 − 17 równa się 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 613,
+    "text": "Czy 10 + 23 równa się 33?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 614,
+    "text": "Czy 27 + 8 równa się 32?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "27 + 8 = 35"
+  },
+  {
+    "id": 617,
+    "text": "Czy 35 − 18 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 624,
+    "text": "Czy 15 + 20 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "15 + 20 = 35"
+  },
+  {
+    "id": 625,
+    "text": "Czy 21 + 9 równa się 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 627,
+    "text": "Czy 15 + 12 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 628,
+    "text": "Czy 21 − 5 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "21 − 5 = 16"
+  },
+  {
+    "id": 629,
+    "text": "Czy 29 + 4 równa się 33?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 632,
+    "text": "Czy 26 − 7 równa się 22?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "26 − 7 = 19"
+  },
+  {
+    "id": 633,
+    "text": "Czy 6 + 17 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 637,
+    "text": "Czy 20 − 9 równa się 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 639,
+    "text": "Czy 6 + 19 równa się 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 640,
+    "text": "Czy 34 − 7 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "34 − 7 = 27"
+  },
+  {
+    "id": 642,
+    "text": "Czy 28 + 6 równa się 33?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "28 + 6 = 34"
+  },
+  {
+    "id": 643,
+    "text": "Czy 19 − 5 równa się 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 644,
+    "text": "Czy 29 − 8 równa się 23?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "29 − 8 = 21"
+  },
+  {
+    "id": 652,
+    "text": "Czy 17 + 4 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "17 + 4 = 21"
+  },
+  {
+    "id": 653,
+    "text": "Czy 40 − 16 równa się 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 654,
+    "text": "Czy 45 − 3 równa się 45?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "45 − 3 = 42"
+  },
+  {
+    "id": 656,
+    "text": "Czy 23 + 22 równa się 47?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 + 22 = 45"
+  },
+  {
+    "id": 659,
+    "text": "Czy 5 + 22 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 660,
+    "text": "Czy 23 + 19 równa się 44?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 + 19 = 42"
+  },
+  {
+    "id": 661,
+    "text": "Czy 34 − 9 równa się 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 663,
+    "text": "Czy 40 − 14 równa się 26?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 666,
+    "text": "Czy 15 + 17 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "15 + 17 = 32"
+  },
+  {
+    "id": 670,
+    "text": "Czy 23 + 16 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "23 + 16 = 39"
+  },
+  {
+    "id": 671,
+    "text": "Czy 11 + 13 równa się 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 672,
+    "text": "Czy 47 − 15 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "47 − 15 = 32"
+  },
+  {
+    "id": 673,
+    "text": "Czy 40 − 19 równa się 21?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 674,
+    "text": "Czy 13 + 4 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "13 + 4 = 17"
+  },
+  {
+    "id": 675,
+    "text": "Czy 53 − 18 równa się 35?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 678,
+    "text": "Czy 38 − 13 równa się 24?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "38 − 13 = 25"
+  },
+  {
+    "id": 679,
+    "text": "Czy 45 − 15 równa się 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 683,
+    "text": "Czy 7 + 13 równa się 20?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 684,
+    "text": "Czy 46 − 5 równa się 42?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "46 − 5 = 41"
+  },
+  {
+    "id": 687,
+    "text": "Czy 28 + 11 równa się 39?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 690,
+    "text": "Czy 24 + 13 równa się 34?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "24 + 13 = 37"
+  },
+  {
+    "id": 695,
+    "text": "Czy 38 − 6 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 696,
+    "text": "Czy 27 + 19 równa się 44?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "27 + 19 = 46"
+  },
+  {
+    "id": 697,
+    "text": "Czy 40 − 8 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 1
+  },
+  {
+    "id": 700,
+    "text": "Czy 18 + 5 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 1,
+    "explanation": "18 + 5 = 23"
+  },
+  {
+    "id": 701,
+    "text": "Czy 96 ÷ 8 równa się 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 702,
+    "text": "Czy 39 + 17 równa się 46?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "39 + 17 = 56"
+  },
+  {
+    "id": 703,
+    "text": "Czy 114 − 41 równa się 73?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 704,
+    "text": "Czy 17 × 9 równa się 161?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "17 × 9 = 153"
+  },
+  {
+    "id": 706,
+    "text": "Czy 70 − 26 równa się 46?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "70 − 26 = 44"
+  },
+  {
+    "id": 707,
+    "text": "Czy 66 − 35 równa się 31?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 708,
+    "text": "Czy 143 ÷ 11 równa się 14?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "143 ÷ 11 = 13"
+  },
+  {
+    "id": 711,
+    "text": "Czy 112 ÷ 7 równa się 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 712,
+    "text": "Czy 12 × 3 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "12 × 3 = 36"
+  },
+  {
+    "id": 714,
+    "text": "Czy 114 − 32 równa się 92?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "114 − 32 = 82"
+  },
+  {
+    "id": 715,
+    "text": "Czy 104 ÷ 8 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 716,
+    "text": "Czy 39 + 47 równa się 88?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "39 + 47 = 86"
+  },
+  {
+    "id": 722,
+    "text": "Czy 13 × 3 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "13 × 3 = 39"
+  },
+  {
+    "id": 723,
+    "text": "Czy 87 − 43 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 724,
+    "text": "Czy 105 ÷ 5 równa się 23?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "105 ÷ 5 = 21"
+  },
+  {
+    "id": 726,
+    "text": "Czy 96 − 44 równa się 54?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "96 − 44 = 52"
+  },
+  {
+    "id": 728,
+    "text": "Czy 98 − 47 równa się 41?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "98 − 47 = 51"
+  },
+  {
+    "id": 730,
+    "text": "Czy 16 × 4 równa się 72?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "16 × 4 = 64"
+  },
+  {
+    "id": 731,
+    "text": "Czy 114 − 62 równa się 52?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 734,
+    "text": "Czy 51 + 17 równa się 78?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "51 + 17 = 68"
+  },
+  {
+    "id": 735,
+    "text": "Czy 30% z 120 to 36?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 740,
+    "text": "Czy 176 ÷ 11 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "176 ÷ 11 = 16"
+  },
+  {
+    "id": 741,
+    "text": "Czy 16 × 7 równa się 112?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 743,
+    "text": "Czy 53 + 59 równa się 112?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 744,
+    "text": "Czy 92 − 23 równa się 67?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "92 − 23 = 69"
+  },
+  {
+    "id": 745,
+    "text": "Czy 108 − 71 równa się 37?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 746,
+    "text": "Czy 118 − 29 równa się 99?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "118 − 29 = 89"
+  },
+  {
+    "id": 747,
+    "text": "Czy 100 − 23 równa się 77?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 750,
+    "text": "Czy 112 − 35 równa się 79?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "112 − 35 = 77"
+  },
+  {
+    "id": 751,
+    "text": "Czy 39 + 59 równa się 98?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 752,
+    "text": "Czy 30% z 300 to 85?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "30% × 300 = 90"
+  },
+  {
+    "id": 755,
+    "text": "Czy 76 − 20 równa się 56?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 757,
+    "text": "Czy 44 ÷ 4 równa się 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 758,
+    "text": "Czy 74 − 38 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "74 − 38 = 36"
+  },
+  {
+    "id": 760,
+    "text": "Czy 32 ÷ 4 równa się 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "32 ÷ 4 = 8"
+  },
+  {
+    "id": 762,
+    "text": "Czy 112 − 29 równa się 73?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "112 − 29 = 83"
+  },
+  {
+    "id": 763,
+    "text": "Czy 89 + 23 równa się 112?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 764,
+    "text": "Czy 55 + 23 równa się 88?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "55 + 23 = 78"
+  },
+  {
+    "id": 765,
+    "text": "Czy 48 ÷ 6 równa się 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 766,
+    "text": "Czy 53 + 53 równa się 116?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "53 + 53 = 106"
+  },
+  {
+    "id": 767,
+    "text": "Czy 85 + 71 równa się 156?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 768,
+    "text": "Czy 71 + 17 równa się 98?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "71 + 17 = 88"
+  },
+  {
+    "id": 769,
+    "text": "Czy 116 − 65 równa się 51?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 770,
+    "text": "Czy 87 − 55 równa się 22?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "87 − 55 = 32"
+  },
+  {
+    "id": 771,
+    "text": "Czy 60% z 60 to 36?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 772,
+    "text": "Czy 63 + 17 równa się 70?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "63 + 17 = 80"
+  },
+  {
+    "id": 773,
+    "text": "Czy 200 ÷ 10 równa się 20?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 774,
+    "text": "Czy 98 − 41 równa się 59?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "98 − 41 = 57"
+  },
+  {
+    "id": 775,
+    "text": "Czy 17 × 7 równa się 119?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 777,
+    "text": "Czy 93 + 68 równa się 161?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 778,
+    "text": "Czy 53 + 26 równa się 69?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "53 + 26 = 79"
+  },
+  {
+    "id": 780,
+    "text": "Czy 74 − 35 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "74 − 35 = 39"
+  },
+  {
+    "id": 782,
+    "text": "Czy 81 − 43 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "81 − 43 = 38"
+  },
+  {
+    "id": 783,
+    "text": "Czy 93 + 38 równa się 131?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 784,
+    "text": "Czy 65 + 29 równa się 96?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "65 + 29 = 94"
+  },
+  {
+    "id": 785,
+    "text": "Czy 49 + 17 równa się 66?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 789,
+    "text": "Czy 90 − 47 równa się 43?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 791,
+    "text": "Czy 88 − 53 równa się 35?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 794,
+    "text": "Czy 99 ÷ 11 równa się 10?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "99 ÷ 11 = 9"
+  },
+  {
+    "id": 795,
+    "text": "Czy 132 ÷ 12 równa się 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 796,
+    "text": "Czy 5% z 80 to 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "5% × 80 = 4"
+  },
+  {
+    "id": 798,
+    "text": "Czy 86 − 56 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "86 − 56 = 30"
+  },
+  {
+    "id": 799,
+    "text": "Czy 41 + 26 równa się 67?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 801,
+    "text": "Czy 100 − 71 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 802,
+    "text": "Czy 69 − 41 równa się 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "69 − 41 = 28"
+  },
+  {
+    "id": 803,
+    "text": "Czy 88 − 38 równa się 50?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 804,
+    "text": "Czy 59 + 23 równa się 92?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "59 + 23 = 82"
+  },
+  {
+    "id": 805,
+    "text": "Czy 43 + 68 równa się 111?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 807,
+    "text": "Czy 12 × 8 równa się 96?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 808,
+    "text": "Czy 104 − 53 równa się 41?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "104 − 53 = 51"
+  },
+  {
+    "id": 810,
+    "text": "Czy 126 ÷ 6 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "126 ÷ 6 = 21"
+  },
+  {
+    "id": 811,
+    "text": "Czy 90 − 20 równa się 70?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 812,
+    "text": "Czy 19 × 8 równa się 144?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "19 × 8 = 152"
+  },
+  {
+    "id": 813,
+    "text": "Czy 74 − 44 równa się 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 814,
+    "text": "Czy 65 + 68 równa się 131?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "65 + 68 = 133"
+  },
+  {
+    "id": 815,
+    "text": "Czy 41 + 41 równa się 82?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 816,
+    "text": "Czy 69 + 35 równa się 102?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "69 + 35 = 104"
+  },
+  {
+    "id": 817,
+    "text": "Czy 144 ÷ 12 równa się 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 818,
+    "text": "Czy 33 + 53 równa się 84?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "33 + 53 = 86"
+  },
+  {
+    "id": 819,
+    "text": "Czy 17 × 6 równa się 102?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 820,
+    "text": "Czy 102 − 37 równa się 55?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "102 − 37 = 65"
+  },
+  {
+    "id": 821,
+    "text": "Czy 87 + 77 równa się 164?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 822,
+    "text": "Czy 73 + 71 równa się 142?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "73 + 71 = 144"
+  },
+  {
+    "id": 823,
+    "text": "Czy 75 − 33 równa się 42?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 824,
+    "text": "Czy 100 ÷ 5 równa się 18?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "100 ÷ 5 = 20"
+  },
+  {
+    "id": 828,
+    "text": "Czy 12 × 7 równa się 92?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "12 × 7 = 84"
+  },
+  {
+    "id": 830,
+    "text": "Czy 72 − 38 równa się 24?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "72 − 38 = 34"
+  },
+  {
+    "id": 831,
+    "text": "Czy 73 + 35 równa się 108?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 832,
+    "text": "Czy 112 − 41 równa się 73?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "112 − 41 = 71"
+  },
+  {
+    "id": 833,
+    "text": "Czy 16 × 3 równa się 48?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 834,
+    "text": "Czy 49 + 50 równa się 89?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "49 + 50 = 99"
+  },
+  {
+    "id": 839,
+    "text": "Czy 96 − 45 równa się 51?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 841,
+    "text": "Czy 30% z 40 to 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 842,
+    "text": "Czy 60% z 150 to 85?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "60% × 150 = 90"
+  },
+  {
+    "id": 843,
+    "text": "Czy 40% z 80 to 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 846,
+    "text": "Czy 187 ÷ 11 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "187 ÷ 11 = 17"
+  },
+  {
+    "id": 848,
+    "text": "Czy 20 × 4 równa się 88?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "20 × 4 = 80"
+  },
+  {
+    "id": 849,
+    "text": "Czy 51 + 50 równa się 101?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 850,
+    "text": "Czy 71 + 65 równa się 126?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "71 + 65 = 136"
+  },
+  {
+    "id": 851,
+    "text": "Czy 84 − 45 równa się 39?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 852,
+    "text": "Czy 132 ÷ 11 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "132 ÷ 11 = 12"
+  },
+  {
+    "id": 853,
+    "text": "Czy 228 ÷ 12 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 856,
+    "text": "Czy 80% z 60 to 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80% × 60 = 48"
+  },
+  {
+    "id": 858,
+    "text": "Czy 95 + 53 równa się 138?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "95 + 53 = 148"
+  },
+  {
+    "id": 859,
+    "text": "Czy 18 × 8 równa się 144?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 861,
+    "text": "Czy 61 + 77 równa się 138?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 862,
+    "text": "Czy 96 − 65 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "96 − 65 = 31"
+  },
+  {
+    "id": 865,
+    "text": "Czy 11 × 5 równa się 55?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 867,
+    "text": "Czy 78 − 51 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 869,
+    "text": "Czy 60% z 300 to 180?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 873,
+    "text": "Czy 33 + 26 równa się 59?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 875,
+    "text": "Czy 43 + 50 równa się 93?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 876,
+    "text": "Czy 73 + 68 równa się 151?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "73 + 68 = 141"
+  },
+  {
+    "id": 877,
+    "text": "Czy 120 − 44 równa się 76?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 878,
+    "text": "Czy 13 × 7 równa się 99?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "13 × 7 = 91"
+  },
+  {
+    "id": 879,
+    "text": "Czy 93 − 47 równa się 46?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 880,
+    "text": "Czy 64 − 32 równa się 34?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "64 − 32 = 32"
+  },
+  {
+    "id": 882,
+    "text": "Czy 15% z 200 to 35?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15% × 200 = 30"
+  },
+  {
+    "id": 883,
+    "text": "Czy 49 + 32 równa się 81?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 889,
+    "text": "Czy 108 − 44 równa się 64?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 891,
+    "text": "Czy 118 − 44 równa się 74?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 892,
+    "text": "Czy 95 + 20 równa się 113?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "95 + 20 = 115"
+  },
+  {
+    "id": 893,
+    "text": "Czy 81 + 35 równa się 116?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 895,
+    "text": "Czy 80% z 120 to 96?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 896,
+    "text": "Czy 61 + 53 równa się 104?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "61 + 53 = 114"
+  },
+  {
+    "id": 897,
+    "text": "Czy 19 × 5 równa się 95?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 899,
+    "text": "Czy 87 + 17 równa się 104?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 902,
+    "text": "Czy 93 + 77 równa się 180?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "93 + 77 = 170"
+  },
+  {
+    "id": 903,
+    "text": "Czy 106 − 50 równa się 56?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 904,
+    "text": "Czy 66 ÷ 6 równa się 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "66 ÷ 6 = 11"
+  },
+  {
+    "id": 906,
+    "text": "Czy 140 ÷ 10 równa się 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "140 ÷ 10 = 14"
+  },
+  {
+    "id": 909,
+    "text": "Czy 110 − 50 równa się 60?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 910,
+    "text": "Czy 89 + 65 równa się 144?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "89 + 65 = 154"
+  },
+  {
+    "id": 912,
+    "text": "Czy 20% z 150 to 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "20% × 150 = 30"
+  },
+  {
+    "id": 914,
+    "text": "Czy 37 + 62 równa się 101?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "37 + 62 = 99"
+  },
+  {
+    "id": 915,
+    "text": "Czy 66 − 20 równa się 46?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 916,
+    "text": "Czy 51 + 38 równa się 99?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "51 + 38 = 89"
+  },
+  {
+    "id": 917,
+    "text": "Czy 15 × 5 równa się 75?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 918,
+    "text": "Czy 75% z 500 to 380?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "75% × 500 = 375"
+  },
+  {
+    "id": 919,
+    "text": "Czy 14 × 4 równa się 56?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 920,
+    "text": "Czy 71 + 47 równa się 120?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "71 + 47 = 118"
+  },
+  {
+    "id": 923,
+    "text": "Czy 45 + 17 równa się 62?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 925,
+    "text": "Czy 45 + 38 równa się 83?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 926,
+    "text": "Czy 120 − 17 równa się 101?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "120 − 17 = 103"
+  },
+  {
+    "id": 927,
+    "text": "Czy 45 + 29 równa się 74?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 928,
+    "text": "Czy 90 − 65 równa się 23?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "90 − 65 = 25"
+  },
+  {
+    "id": 929,
+    "text": "Czy 61 + 26 równa się 87?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 930,
+    "text": "Czy 5% z 120 to 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "5% × 120 = 6"
+  },
+  {
+    "id": 931,
+    "text": "Czy 14 × 5 równa się 70?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 932,
+    "text": "Czy 87 − 39 równa się 58?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "87 − 39 = 48"
+  },
+  {
+    "id": 933,
+    "text": "Czy 49 + 29 równa się 78?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 934,
+    "text": "Czy 78 − 44 równa się 24?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "78 − 44 = 34"
+  },
+  {
+    "id": 935,
+    "text": "Czy 43 + 71 równa się 114?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 936,
+    "text": "Czy 91 + 74 równa się 163?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "91 + 74 = 165"
+  },
+  {
+    "id": 939,
+    "text": "Czy 112 − 44 równa się 68?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 942,
+    "text": "Czy 11 × 3 równa się 41?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "11 × 3 = 33"
+  },
+  {
+    "id": 947,
+    "text": "Czy 73 + 53 równa się 126?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 948,
+    "text": "Czy 96 − 47 równa się 59?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "96 − 47 = 49"
+  },
+  {
+    "id": 949,
+    "text": "Czy 75% z 40 to 30?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 952,
+    "text": "Czy 88 − 50 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "88 − 50 = 38"
+  },
+  {
+    "id": 953,
+    "text": "Czy 92 − 50 równa się 42?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 954,
+    "text": "Czy 144 ÷ 9 równa się 18?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "144 ÷ 9 = 16"
+  },
+  {
+    "id": 955,
+    "text": "Czy 77 ÷ 7 równa się 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 957,
+    "text": "Czy 76 ÷ 4 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 958,
+    "text": "Czy 110 − 74 równa się 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "110 − 74 = 36"
+  },
+  {
+    "id": 960,
+    "text": "Czy 60% z 200 to 110?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "60% × 200 = 120"
+  },
+  {
+    "id": 963,
+    "text": "Czy 102 − 65 równa się 37?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 966,
+    "text": "Czy 12 × 9 równa się 100?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "12 × 9 = 108"
+  },
+  {
+    "id": 967,
+    "text": "Czy 11 × 4 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 969,
+    "text": "Czy 114 ÷ 6 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 970,
+    "text": "Czy 110 − 53 równa się 59?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "110 − 53 = 57"
+  },
+  {
+    "id": 976,
+    "text": "Czy 65 + 77 równa się 144?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "65 + 77 = 142"
+  },
+  {
+    "id": 978,
+    "text": "Czy 55 + 35 równa się 80?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "55 + 35 = 90"
+  },
+  {
+    "id": 979,
+    "text": "Czy 15 × 9 równa się 135?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 981,
+    "text": "Czy 40% z 300 to 120?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 982,
+    "text": "Czy 99 − 73 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "99 − 73 = 26"
+  },
+  {
+    "id": 983,
+    "text": "Czy 75% z 60 to 45?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 985,
+    "text": "Czy 154 ÷ 11 równa się 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 986,
+    "text": "Czy 72 ÷ 6 równa się 13?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "72 ÷ 6 = 12"
+  },
+  {
+    "id": 987,
+    "text": "Czy 33 + 23 równa się 56?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 988,
+    "text": "Czy 106 − 68 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "106 − 68 = 38"
+  },
+  {
+    "id": 989,
+    "text": "Czy 94 − 62 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 990,
+    "text": "Czy 84 − 38 równa się 48?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "84 − 38 = 46"
+  },
+  {
+    "id": 993,
+    "text": "Czy 76 − 44 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 994,
+    "text": "Czy 15% z 80 to 2?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15% × 80 = 12"
+  },
+  {
+    "id": 995,
+    "text": "Czy 96 − 32 równa się 64?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 997,
+    "text": "Czy 160 ÷ 10 równa się 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 998,
+    "text": "Czy 16 × 6 równa się 88?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "16 × 6 = 96"
+  },
+  {
+    "id": 999,
+    "text": "Czy 71 + 59 równa się 130?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1001,
+    "text": "Czy 37 + 44 równa się 81?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1003,
+    "text": "Czy 56 ÷ 4 równa się 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1005,
+    "text": "Czy 17 × 5 równa się 85?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1006,
+    "text": "Czy 64 − 26 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "64 − 26 = 38"
+  },
+  {
+    "id": 1008,
+    "text": "Czy 106 − 65 równa się 51?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "106 − 65 = 41"
+  },
+  {
+    "id": 1009,
+    "text": "Czy 189 ÷ 9 równa się 21?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1012,
+    "text": "Czy 80% z 150 to 115?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80% × 150 = 120"
+  },
+  {
+    "id": 1014,
+    "text": "Czy 63 + 20 równa się 81?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "63 + 20 = 83"
+  },
+  {
+    "id": 1016,
+    "text": "Czy 91 ÷ 7 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "91 ÷ 7 = 13"
+  },
+  {
+    "id": 1020,
+    "text": "Czy 118 − 74 równa się 54?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "118 − 74 = 44"
+  },
+  {
+    "id": 1024,
+    "text": "Czy 57 + 47 równa się 106?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "57 + 47 = 104"
+  },
+  {
+    "id": 1025,
+    "text": "Czy 106 − 38 równa się 68?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1027,
+    "text": "Czy 70 − 20 równa się 50?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1028,
+    "text": "Czy 108 ÷ 6 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "108 ÷ 6 = 18"
+  },
+  {
+    "id": 1030,
+    "text": "Czy 120 − 23 równa się 107?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "120 − 23 = 97"
+  },
+  {
+    "id": 1031,
+    "text": "Czy 104 − 56 równa się 48?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1032,
+    "text": "Czy 120 ÷ 6 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "120 ÷ 6 = 20"
+  },
+  {
+    "id": 1034,
+    "text": "Czy 51 + 71 równa się 132?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "51 + 71 = 122"
+  },
+  {
+    "id": 1036,
+    "text": "Czy 168 ÷ 8 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "168 ÷ 8 = 21"
+  },
+  {
+    "id": 1038,
+    "text": "Czy 81 − 51 równa się 32?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "81 − 51 = 30"
+  },
+  {
+    "id": 1039,
+    "text": "Czy 77 + 47 równa się 124?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1041,
+    "text": "Czy 57 + 41 równa się 98?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1044,
+    "text": "Czy 40 ÷ 4 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "40 ÷ 4 = 10"
+  },
+  {
+    "id": 1046,
+    "text": "Czy 55 + 50 równa się 95?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "55 + 50 = 105"
+  },
+  {
+    "id": 1048,
+    "text": "Czy 93 − 61 równa się 42?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "93 − 61 = 32"
+  },
+  {
+    "id": 1050,
+    "text": "Czy 57 + 74 równa się 141?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "57 + 74 = 131"
+  },
+  {
+    "id": 1052,
+    "text": "Czy 92 − 53 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "92 − 53 = 39"
+  },
+  {
+    "id": 1058,
+    "text": "Czy 63 + 77 równa się 130?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "63 + 77 = 140"
+  },
+  {
+    "id": 1059,
+    "text": "Czy 49 + 77 równa się 126?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1060,
+    "text": "Czy 85 + 26 równa się 101?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "85 + 26 = 111"
+  },
+  {
+    "id": 1061,
+    "text": "Czy 84 − 35 równa się 49?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1062,
+    "text": "Czy 13 × 8 równa się 108?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "13 × 8 = 104"
+  },
+  {
+    "id": 1063,
+    "text": "Czy 41 + 32 równa się 73?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1065,
+    "text": "Czy 79 + 62 równa się 141?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1066,
+    "text": "Czy 53 + 29 równa się 84?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "53 + 29 = 82"
+  },
+  {
+    "id": 1068,
+    "text": "Czy 41 + 23 równa się 74?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "41 + 23 = 64"
+  },
+  {
+    "id": 1072,
+    "text": "Czy 14 × 6 równa się 80?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "14 × 6 = 84"
+  },
+  {
+    "id": 1073,
+    "text": "Czy 11 × 6 równa się 66?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1077,
+    "text": "Czy 62 − 20 równa się 42?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1078,
+    "text": "Czy 93 − 67 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "93 − 67 = 26"
+  },
+  {
+    "id": 1079,
+    "text": "Czy 73 + 56 równa się 129?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1080,
+    "text": "Czy 91 + 62 równa się 151?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "91 + 62 = 153"
+  },
+  {
+    "id": 1081,
+    "text": "Czy 90 − 33 równa się 57?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1082,
+    "text": "Czy 114 − 50 równa się 54?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "114 − 50 = 64"
+  },
+  {
+    "id": 1084,
+    "text": "Czy 80 ÷ 8 równa się 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80 ÷ 8 = 10"
+  },
+  {
+    "id": 1085,
+    "text": "Czy 69 + 65 równa się 134?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1086,
+    "text": "Czy 49 + 41 równa się 92?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "49 + 41 = 90"
+  },
+  {
+    "id": 1087,
+    "text": "Czy 80% z 200 to 160?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1089,
+    "text": "Czy 43 + 53 równa się 96?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1094,
+    "text": "Czy 92 − 59 równa się 23?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "92 − 59 = 33"
+  },
+  {
+    "id": 1095,
+    "text": "Czy 110 ÷ 11 równa się 10?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1096,
+    "text": "Czy 59 + 56 równa się 113?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "59 + 56 = 115"
+  },
+  {
+    "id": 1097,
+    "text": "Czy 95 ÷ 5 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1098,
+    "text": "Czy 80 ÷ 5 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80 ÷ 5 = 16"
+  },
+  {
+    "id": 1099,
+    "text": "Czy 94 − 47 równa się 47?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1100,
+    "text": "Czy 75 + 68 równa się 133?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "75 + 68 = 143"
+  },
+  {
+    "id": 1103,
+    "text": "Czy 110 − 65 równa się 45?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1104,
+    "text": "Czy 121 ÷ 11 równa się 13?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "121 ÷ 11 = 11"
+  },
+  {
+    "id": 1106,
+    "text": "Czy 106 − 23 równa się 85?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "106 − 23 = 83"
+  },
+  {
+    "id": 1111,
+    "text": "Czy 108 − 23 równa się 85?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1112,
+    "text": "Czy 90 ÷ 10 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "90 ÷ 10 = 9"
+  },
+  {
+    "id": 1113,
+    "text": "Czy 19 × 7 równa się 133?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1115,
+    "text": "Czy 102 − 29 równa się 73?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1116,
+    "text": "Czy 60% z 120 to 77?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "60% × 120 = 72"
+  },
+  {
+    "id": 1117,
+    "text": "Czy 91 + 71 równa się 162?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1119,
+    "text": "Czy 20% z 300 to 60?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1120,
+    "text": "Czy 99 − 39 równa się 70?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "99 − 39 = 60"
+  },
+  {
+    "id": 1122,
+    "text": "Czy 59 + 68 równa się 117?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "59 + 68 = 127"
+  },
+  {
+    "id": 1127,
+    "text": "Czy 14 × 7 równa się 98?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1130,
+    "text": "Czy 78 ÷ 6 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "78 ÷ 6 = 13"
+  },
+  {
+    "id": 1131,
+    "text": "Czy 126 ÷ 9 równa się 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1132,
+    "text": "Czy 171 ÷ 9 równa się 17?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "171 ÷ 9 = 19"
+  },
+  {
+    "id": 1133,
+    "text": "Czy 84 − 20 równa się 64?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1134,
+    "text": "Czy 93 + 17 równa się 100?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "93 + 17 = 110"
+  },
+  {
+    "id": 1135,
+    "text": "Czy 91 + 38 równa się 129?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1136,
+    "text": "Czy 144 ÷ 8 równa się 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "144 ÷ 8 = 18"
+  },
+  {
+    "id": 1137,
+    "text": "Czy 65 + 47 równa się 112?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1139,
+    "text": "Czy 99 − 47 równa się 52?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1140,
+    "text": "Czy 86 − 29 równa się 47?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "86 − 29 = 57"
+  },
+  {
+    "id": 1141,
+    "text": "Czy 95 + 41 równa się 136?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1143,
+    "text": "Czy 43 + 59 równa się 102?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1145,
+    "text": "Czy 14 × 9 równa się 126?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1147,
+    "text": "Czy 100 − 32 równa się 68?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1148,
+    "text": "Czy 84 − 37 równa się 49?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "84 − 37 = 47"
+  },
+  {
+    "id": 1149,
+    "text": "Czy 47 + 23 równa się 70?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1150,
+    "text": "Czy 13 × 9 równa się 125?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "13 × 9 = 117"
+  },
+  {
+    "id": 1152,
+    "text": "Czy 64 ÷ 4 równa się 18?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "64 ÷ 4 = 16"
+  },
+  {
+    "id": 1155,
+    "text": "Czy 52 ÷ 4 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1157,
+    "text": "Czy 102 − 77 równa się 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1159,
+    "text": "Czy 77 + 62 równa się 139?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1160,
+    "text": "Czy 15 × 4 równa się 56?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15 × 4 = 60"
+  },
+  {
+    "id": 1161,
+    "text": "Czy 79 + 20 równa się 99?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1164,
+    "text": "Czy 45 + 68 równa się 103?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "45 + 68 = 113"
+  },
+  {
+    "id": 1165,
+    "text": "Czy 20 × 8 równa się 160?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1166,
+    "text": "Czy 14 × 3 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "14 × 3 = 42"
+  },
+  {
+    "id": 1167,
+    "text": "Czy 114 − 68 równa się 46?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1168,
+    "text": "Czy 80% z 500 to 410?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80% × 500 = 400"
+  },
+  {
+    "id": 1171,
+    "text": "Czy 43 + 20 równa się 63?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1172,
+    "text": "Czy 53 + 38 równa się 101?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "53 + 38 = 91"
+  },
+  {
+    "id": 1174,
+    "text": "Czy 31 + 68 równa się 109?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "31 + 68 = 99"
+  },
+  {
+    "id": 1176,
+    "text": "Czy 81 ÷ 9 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "81 ÷ 9 = 9"
+  },
+  {
+    "id": 1177,
+    "text": "Czy 85 + 62 równa się 147?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1178,
+    "text": "Czy 45 + 47 równa się 82?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "45 + 47 = 92"
+  },
+  {
+    "id": 1179,
+    "text": "Czy 75% z 120 to 90?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1181,
+    "text": "Czy 47 + 44 równa się 91?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1184,
+    "text": "Czy 78 − 41 równa się 27?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "78 − 41 = 37"
+  },
+  {
+    "id": 1187,
+    "text": "Czy 102 − 45 równa się 57?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1188,
+    "text": "Czy 65 + 32 równa się 99?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "65 + 32 = 97"
+  },
+  {
+    "id": 1190,
+    "text": "Czy 75 + 17 równa się 94?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "75 + 17 = 92"
+  },
+  {
+    "id": 1191,
+    "text": "Czy 41 + 47 równa się 88?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1195,
+    "text": "Czy 70 − 35 równa się 35?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1196,
+    "text": "Czy 59 + 17 równa się 86?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "59 + 17 = 76"
+  },
+  {
+    "id": 1197,
+    "text": "Czy 96 − 23 równa się 73?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1199,
+    "text": "Czy 47 + 26 równa się 73?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1204,
+    "text": "Czy 81 + 47 równa się 126?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "81 + 47 = 128"
+  },
+  {
+    "id": 1205,
+    "text": "Czy 76 − 26 równa się 50?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1206,
+    "text": "Czy 43 + 74 równa się 107?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "43 + 74 = 117"
+  },
+  {
+    "id": 1207,
+    "text": "Czy 57 + 23 równa się 80?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1208,
+    "text": "Czy 108 − 77 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "108 − 77 = 31"
+  },
+  {
+    "id": 1210,
+    "text": "Czy 14 × 8 równa się 108?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "14 × 8 = 112"
+  },
+  {
+    "id": 1211,
+    "text": "Czy 112 − 50 równa się 62?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1212,
+    "text": "Czy 114 − 29 równa się 87?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "114 − 29 = 85"
+  },
+  {
+    "id": 1213,
+    "text": "Czy 87 + 59 równa się 146?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1214,
+    "text": "Czy 79 + 68 równa się 157?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "79 + 68 = 147"
+  },
+  {
+    "id": 1215,
+    "text": "Czy 96 − 56 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1221,
+    "text": "Czy 90 − 59 równa się 31?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1222,
+    "text": "Czy 20 × 9 równa się 172?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "20 × 9 = 180"
+  },
+  {
+    "id": 1223,
+    "text": "Czy 5% z 60 to 3?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1224,
+    "text": "Czy 60% z 80 to 58?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "60% × 80 = 48"
+  },
+  {
+    "id": 1225,
+    "text": "Czy 153 ÷ 9 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1227,
+    "text": "Czy 133 ÷ 7 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1229,
+    "text": "Czy 84 − 57 równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1230,
+    "text": "Czy 47 + 56 równa się 113?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "47 + 56 = 103"
+  },
+  {
+    "id": 1234,
+    "text": "Czy 40% z 60 to 14?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "40% × 60 = 24"
+  },
+  {
+    "id": 1235,
+    "text": "Czy 71 + 50 równa się 121?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1236,
+    "text": "Czy 15 × 7 równa się 113?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15 × 7 = 105"
+  },
+  {
+    "id": 1242,
+    "text": "Czy 78 − 31 równa się 45?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "78 − 31 = 47"
+  },
+  {
+    "id": 1245,
+    "text": "Czy 80% z 300 to 240?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1246,
+    "text": "Czy 17 × 3 równa się 43?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "17 × 3 = 51"
+  },
+  {
+    "id": 1247,
+    "text": "Czy 150 ÷ 10 równa się 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1248,
+    "text": "Czy 15 × 3 równa się 53?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15 × 3 = 45"
+  },
+  {
+    "id": 1249,
+    "text": "Czy 85 + 68 równa się 153?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1252,
+    "text": "Czy 37 + 68 równa się 103?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "37 + 68 = 105"
+  },
+  {
+    "id": 1253,
+    "text": "Czy 64 − 35 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1254,
+    "text": "Czy 30% z 150 to 50?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "30% × 150 = 45"
+  },
+  {
+    "id": 1255,
+    "text": "Czy 15% z 500 to 75?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1256,
+    "text": "Czy 35 + 65 równa się 110?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "35 + 65 = 100"
+  },
+  {
+    "id": 1257,
+    "text": "Czy 72 − 35 równa się 37?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1258,
+    "text": "Czy 77 + 74 równa się 153?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "77 + 74 = 151"
+  },
+  {
+    "id": 1262,
+    "text": "Czy 66 − 37 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "66 − 37 = 29"
+  },
+  {
+    "id": 1265,
+    "text": "Czy 60% z 40 to 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1268,
+    "text": "Czy 71 + 26 równa się 95?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "71 + 26 = 97"
+  },
+  {
+    "id": 1271,
+    "text": "Czy 47 + 20 równa się 67?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1272,
+    "text": "Czy 60 − 33 równa się 29?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "60 − 33 = 27"
+  },
+  {
+    "id": 1274,
+    "text": "Czy 75% z 200 to 155?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "75% × 200 = 150"
+  },
+  {
+    "id": 1275,
+    "text": "Czy 100 − 74 równa się 26?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1277,
+    "text": "Czy 17 × 4 równa się 68?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1278,
+    "text": "Czy 20 × 5 równa się 104?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "20 × 5 = 100"
+  },
+  {
+    "id": 1279,
+    "text": "Czy 104 − 47 równa się 57?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1280,
+    "text": "Czy 156 ÷ 12 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "156 ÷ 12 = 13"
+  },
+  {
+    "id": 1282,
+    "text": "Czy 80 ÷ 4 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80 ÷ 4 = 20"
+  },
+  {
+    "id": 1284,
+    "text": "Czy 90 ÷ 9 równa się 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "90 ÷ 9 = 10"
+  },
+  {
+    "id": 1285,
+    "text": "Czy 117 ÷ 9 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1286,
+    "text": "Czy 104 − 38 równa się 64?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "104 − 38 = 66"
+  },
+  {
+    "id": 1287,
+    "text": "Czy 94 − 23 równa się 71?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1289,
+    "text": "Czy 90 − 61 równa się 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1290,
+    "text": "Czy 40% z 200 to 70?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "40% × 200 = 80"
+  },
+  {
+    "id": 1292,
+    "text": "Czy 61 + 74 równa się 133?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "61 + 74 = 135"
+  },
+  {
+    "id": 1293,
+    "text": "Czy 20 × 3 równa się 60?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1294,
+    "text": "Czy 110 − 41 równa się 79?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "110 − 41 = 69"
+  },
+  {
+    "id": 1295,
+    "text": "Czy 45 + 74 równa się 119?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1296,
+    "text": "Czy 69 + 17 równa się 96?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "69 + 17 = 86"
+  },
+  {
+    "id": 1297,
+    "text": "Czy 98 − 62 równa się 36?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1298,
+    "text": "Czy 92 − 32 równa się 58?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "92 − 32 = 60"
+  },
+  {
+    "id": 1299,
+    "text": "Czy 204 ÷ 12 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1300,
+    "text": "Czy 96 − 63 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "96 − 63 = 33"
+  },
+  {
+    "id": 1301,
+    "text": "Czy 19 × 6 równa się 114?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1302,
+    "text": "Czy 45 + 65 równa się 120?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "45 + 65 = 110"
+  },
+  {
+    "id": 1304,
+    "text": "Czy 93 − 55 równa się 48?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "93 − 55 = 38"
+  },
+  {
+    "id": 1308,
+    "text": "Czy 94 − 32 równa się 72?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "94 − 32 = 62"
+  },
+  {
+    "id": 1310,
+    "text": "Czy 13 × 6 równa się 74?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "13 × 6 = 78"
+  },
+  {
+    "id": 1311,
+    "text": "Czy 31 + 62 równa się 93?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1312,
+    "text": "Czy 69 + 74 równa się 153?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "69 + 74 = 143"
+  },
+  {
+    "id": 1313,
+    "text": "Czy 16 × 5 równa się 80?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1314,
+    "text": "Czy 18 × 7 równa się 130?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "18 × 7 = 126"
+  },
+  {
+    "id": 1315,
+    "text": "Czy 75 + 35 równa się 110?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1318,
+    "text": "Czy 63 − 31 równa się 42?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "63 − 31 = 32"
+  },
+  {
+    "id": 1319,
+    "text": "Czy 65 ÷ 5 równa się 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1320,
+    "text": "Czy 57 + 35 równa się 82?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "57 + 35 = 92"
+  },
+  {
+    "id": 1321,
+    "text": "Czy 12 × 4 równa się 48?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1322,
+    "text": "Czy 99 − 59 równa się 38?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "99 − 59 = 40"
+  },
+  {
+    "id": 1323,
+    "text": "Czy 87 + 74 równa się 161?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1325,
+    "text": "Czy 180 ÷ 10 równa się 18?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1328,
+    "text": "Czy 112 − 62 równa się 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "112 − 62 = 50"
+  },
+  {
+    "id": 1332,
+    "text": "Czy 168 ÷ 12 równa się 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "168 ÷ 12 = 14"
+  },
+  {
+    "id": 1333,
+    "text": "Czy 62 − 26 równa się 36?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1334,
+    "text": "Czy 53 + 65 równa się 116?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "53 + 65 = 118"
+  },
+  {
+    "id": 1338,
+    "text": "Czy 84 − 55 równa się 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "84 − 55 = 29"
+  },
+  {
+    "id": 1340,
+    "text": "Czy 31 + 77 równa się 106?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "31 + 77 = 108"
+  },
+  {
+    "id": 1342,
+    "text": "Czy 70 ÷ 5 równa się 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "70 ÷ 5 = 14"
+  },
+  {
+    "id": 1343,
+    "text": "Czy 33 + 68 równa się 101?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1344,
+    "text": "Czy 61 + 59 równa się 118?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "61 + 59 = 120"
+  },
+  {
+    "id": 1346,
+    "text": "Czy 19 × 3 równa się 65?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "19 × 3 = 57"
+  },
+  {
+    "id": 1347,
+    "text": "Czy 55 ÷ 5 równa się 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1348,
+    "text": "Czy 33 + 41 równa się 76?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "33 + 41 = 74"
+  },
+  {
+    "id": 1349,
+    "text": "Czy 162 ÷ 9 równa się 18?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1351,
+    "text": "Czy 18 × 5 równa się 90?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1352,
+    "text": "Czy 20 × 7 równa się 148?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "20 × 7 = 140"
+  },
+  {
+    "id": 1353,
+    "text": "Czy 47 + 47 równa się 94?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1354,
+    "text": "Czy 43 + 23 równa się 76?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "43 + 23 = 66"
+  },
+  {
+    "id": 1356,
+    "text": "Czy 135 ÷ 9 równa się 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "135 ÷ 9 = 15"
+  },
+  {
+    "id": 1357,
+    "text": "Czy 180 ÷ 9 równa się 20?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1358,
+    "text": "Czy 16 × 9 równa się 152?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "16 × 9 = 144"
+  },
+  {
+    "id": 1359,
+    "text": "Czy 75% z 300 to 225?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1361,
+    "text": "Czy 19 × 9 równa się 171?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1362,
+    "text": "Czy 13 × 5 równa się 57?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "13 × 5 = 65"
+  },
+  {
+    "id": 1365,
+    "text": "Czy 91 + 59 równa się 150?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1366,
+    "text": "Czy 43 + 77 równa się 118?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "43 + 77 = 120"
+  },
+  {
+    "id": 1367,
+    "text": "Czy 20% z 500 to 100?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1369,
+    "text": "Czy 86 − 23 równa się 63?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1370,
+    "text": "Czy 5% z 40 to 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "5% × 40 = 2"
+  },
+  {
+    "id": 1371,
+    "text": "Czy 11 × 8 równa się 88?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1372,
+    "text": "Czy 15% z 40 to 1?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15% × 40 = 6"
+  },
+  {
+    "id": 1373,
+    "text": "Czy 40% z 500 to 200?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1375,
+    "text": "Czy 60% z 500 to 300?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1377,
+    "text": "Czy 100 ÷ 10 równa się 10?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1378,
+    "text": "Czy 80% z 80 to 69?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "80% × 80 = 64"
+  },
+  {
+    "id": 1379,
+    "text": "Czy 12 × 6 równa się 72?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1381,
+    "text": "Czy 198 ÷ 11 równa się 18?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1383,
+    "text": "Czy 80% z 40 to 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1384,
+    "text": "Czy 75 + 20 równa się 97?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "75 + 20 = 95"
+  },
+  {
+    "id": 1385,
+    "text": "Czy 17 × 8 równa się 136?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1388,
+    "text": "Czy 190 ÷ 10 równa się 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "190 ÷ 10 = 19"
+  },
+  {
+    "id": 1389,
+    "text": "Czy 77 + 56 równa się 133?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1391,
+    "text": "Czy 108 − 65 równa się 43?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1392,
+    "text": "Czy 15 × 8 równa się 124?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1393,
+    "text": "Czy 90 − 50 równa się 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1394,
+    "text": "Czy 100 − 38 równa się 52?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "100 − 38 = 62"
+  },
+  {
+    "id": 1395,
+    "text": "Czy 87 + 32 równa się 119?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1397,
+    "text": "Czy 91 + 29 równa się 120?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1398,
+    "text": "Czy 69 + 77 równa się 148?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "69 + 77 = 146"
+  },
+  {
+    "id": 1399,
+    "text": "Czy 60 ÷ 6 równa się 10?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 2
+  },
+  {
+    "id": 1400,
+    "text": "Czy 18 × 3 równa się 46?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 2,
+    "explanation": "18 × 3 = 54"
+  },
+  {
+    "id": 1401,
+    "text": "Czy liczba binarna 11000 to 24 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1403,
+    "text": "Czy 20² równa się 400?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1406,
+    "text": "Czy 409 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "409 ÷ 12 = 34 (reszta 1)"
+  },
+  {
+    "id": 1408,
+    "text": "Czy 16 + 8 × 2 równa się 48?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 + (8 × 2) = 32"
+  },
+  {
+    "id": 1411,
+    "text": "Czy 6 + 9 × 8 równa się 78?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1412,
+    "text": "Czy 365 jest podzielne przez 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "365 ÷ 11 = 33 (reszta 2)"
+  },
+  {
+    "id": 1413,
+    "text": "Czy cyfra rzymska LXXV oznacza 75?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1415,
+    "text": "Czy 18 × 13 równa się 234?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1416,
+    "text": "Czy 16 + 9 × 5 równa się 125?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 + (9 × 5) = 61"
+  },
+  {
+    "id": 1417,
+    "text": "Czy 19² równa się 361?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1419,
+    "text": "Czy 16 + 7 × 6 równa się 58?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1420,
+    "text": "Czy 143 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "143 = 11 × 13"
+  },
+  {
+    "id": 1421,
+    "text": "Czy 288 jest podzielne przez 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1422,
+    "text": "Czy 110 jest podzielne przez 6?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "110 ÷ 6 = 18 (reszta 2)"
+  },
+  {
+    "id": 1424,
+    "text": "Czy 13 × 11 równa się 153?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13 × 11 = 143"
+  },
+  {
+    "id": 1425,
+    "text": "Czy 13 + 6 × 8 równa się 61?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1427,
+    "text": "Czy suma kątów wewnętrznych 7-kąta wynosi 900°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1428,
+    "text": "Czy 19 × 10 równa się 196?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "19 × 10 = 190"
+  },
+  {
+    "id": 1430,
+    "text": "Czy 268 jest podzielne przez 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "268 ÷ 7 = 38 (reszta 2)"
+  },
+  {
+    "id": 1431,
+    "text": "Czy 341 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1433,
+    "text": "Czy 266 jest podzielne przez 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1434,
+    "text": "Czy cyfra rzymska CM oznacza 1100?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "CM = 900"
+  },
+  {
+    "id": 1435,
+    "text": "Czy 19 × 15 równa się 285?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1436,
+    "text": "Czy suma kątów wewnętrznych 9-kąta wynosi 1170°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(9 − 2) × 180° = 1260°"
+  },
+  {
+    "id": 1437,
+    "text": "Czy 4 + 8 × 5 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1438,
+    "text": "Czy liczba binarna 1001 to 11 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1001₂ = 9"
+  },
+  {
+    "id": 1441,
+    "text": "Czy cyfra rzymska MCM oznacza 1900?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1442,
+    "text": "Czy 24 × 8 równa się 198?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24 × 8 = 192"
+  },
+  {
+    "id": 1443,
+    "text": "Czy 156 jest podzielne przez 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1444,
+    "text": "Czy pierwiastek z 484 to 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√484 = 22"
+  },
+  {
+    "id": 1445,
+    "text": "Czy 200 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1446,
+    "text": "Czy 4 + 3 × 4 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "4 + (3 × 4) = 16"
+  },
+  {
+    "id": 1447,
+    "text": "Czy 270 jest podzielne przez 9?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1448,
+    "text": "Czy 19 × 12 równa się 238?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "19 × 12 = 228"
+  },
+  {
+    "id": 1450,
+    "text": "Czy pierwiastek z 576 to 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√576 = 24"
+  },
+  {
+    "id": 1452,
+    "text": "Czy liczba binarna 100000 to 34 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "100000₂ = 32"
+  },
+  {
+    "id": 1453,
+    "text": "Czy 7 + 7 × 2 równa się 21?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1454,
+    "text": "Czy 10 + 7 × 8 równa się 136?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10 + (7 × 8) = 66"
+  },
+  {
+    "id": 1456,
+    "text": "Czy pierwiastek z 169 to 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√169 = 13"
+  },
+  {
+    "id": 1457,
+    "text": "Czy 193 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1458,
+    "text": "Czy 15 × 11 równa się 175?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 × 11 = 165"
+  },
+  {
+    "id": 1459,
+    "text": "Czy liczba binarna 1101 to 13 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1460,
+    "text": "Czy 13 + 4 × 8 równa się 136?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13 + (4 × 8) = 45"
+  },
+  {
+    "id": 1461,
+    "text": "Czy 13 × 9 równa się 117?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1462,
+    "text": "Czy 213 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "213 = 3 × 71"
+  },
+  {
+    "id": 1463,
+    "text": "Czy 405 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1464,
+    "text": "Czy 22² równa się 494?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "22² = 484"
+  },
+  {
+    "id": 1465,
+    "text": "Czy 189 jest podzielne przez 9?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1466,
+    "text": "Czy 12² równa się 156?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "12² = 144"
+  },
+  {
+    "id": 1467,
+    "text": "Czy 23 × 10 równa się 230?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1468,
+    "text": "Czy cyfra rzymska XXIX oznacza 31?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XXIX = 29"
+  },
+  {
+    "id": 1469,
+    "text": "Czy cyfra rzymska XXIX oznacza 29?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1472,
+    "text": "Czy 16 + 4 × 3 równa się 60?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 + (4 × 3) = 28"
+  },
+  {
+    "id": 1473,
+    "text": "Czy 22 × 13 równa się 286?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1475,
+    "text": "Czy 3³ równa się 27?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1476,
+    "text": "Czy 16 × 7 równa się 118?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 × 7 = 112"
+  },
+  {
+    "id": 1477,
+    "text": "Czy 12 + 8 × 5 równa się 52?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1478,
+    "text": "Czy 21 × 9 równa się 179?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "21 × 9 = 189"
+  },
+  {
+    "id": 1480,
+    "text": "Czy 2⁷ równa się 124?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "2⁷ = 128"
+  },
+  {
+    "id": 1481,
+    "text": "Czy 14 × 15 równa się 210?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1482,
+    "text": "Czy 15 × 10 równa się 144?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 × 10 = 150"
+  },
+  {
+    "id": 1483,
+    "text": "Czy 27 × 10 równa się 270?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1484,
+    "text": "Czy 21 × 13 równa się 263?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "21 × 13 = 273"
+  },
+  {
+    "id": 1485,
+    "text": "Czy 21 × 14 równa się 294?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1486,
+    "text": "Czy 141 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "141 = 3 × 47"
+  },
+  {
+    "id": 1487,
+    "text": "Czy 26 × 11 równa się 286?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1488,
+    "text": "Czy suma kątów wewnętrznych 12-kąta wynosi 1890°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(12 − 2) × 180° = 1800°"
+  },
+  {
+    "id": 1489,
+    "text": "Czy 22 × 12 równa się 264?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1490,
+    "text": "Czy 169 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "169 = 13 × 13"
+  },
+  {
+    "id": 1491,
+    "text": "Czy 4³ równa się 64?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1492,
+    "text": "Czy 17 × 11 równa się 177?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17 × 11 = 187"
+  },
+  {
+    "id": 1494,
+    "text": "Czy 26 × 9 równa się 228?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "26 × 9 = 234"
+  },
+  {
+    "id": 1496,
+    "text": "Czy liczba binarna 11000 to 26 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "11000₂ = 24"
+  },
+  {
+    "id": 1497,
+    "text": "Czy 17 + 7 × 3 równa się 38?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1498,
+    "text": "Czy cyfra rzymska MCM oznacza 2100?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "MCM = 1900"
+  },
+  {
+    "id": 1499,
+    "text": "Czy 17 × 14 równa się 238?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1500,
+    "text": "Czy 221 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "221 = 13 × 17"
+  },
+  {
+    "id": 1501,
+    "text": "Czy liczba binarna 10100 to 20 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1502,
+    "text": "Czy 69 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "69 = 3 × 23"
+  },
+  {
+    "id": 1504,
+    "text": "Czy 17 + 7 × 7 równa się 168?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17 + (7 × 7) = 66"
+  },
+  {
+    "id": 1505,
+    "text": "Czy 14 + 4 × 2 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1506,
+    "text": "Czy suma kątów wewnętrznych 4-kąta wynosi 450°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(4 − 2) × 180° = 360°"
+  },
+  {
+    "id": 1507,
+    "text": "Czy 53 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1508,
+    "text": "Czy 23 × 15 równa się 335?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "23 × 15 = 345"
+  },
+  {
+    "id": 1510,
+    "text": "Czy 2⁶ równa się 36?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "2⁶ = 64"
+  },
+  {
+    "id": 1512,
+    "text": "Czy cyfra rzymska XL oznacza 60?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XL = 40"
+  },
+  {
+    "id": 1513,
+    "text": "Czy 120 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1514,
+    "text": "Czy 2¹⁰ równa się 1000?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "2¹⁰ = 1024"
+  },
+  {
+    "id": 1515,
+    "text": "Czy 11 + 7 × 6 równa się 53?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1517,
+    "text": "Czy 240 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1518,
+    "text": "Czy suma kątów wewnętrznych 7-kąta wynosi 810°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(7 − 2) × 180° = 900°"
+  },
+  {
+    "id": 1519,
+    "text": "Czy cyfra rzymska LX oznacza 60?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1520,
+    "text": "Czy 193 jest podzielne przez 6?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "193 ÷ 6 = 32 (reszta 1)"
+  },
+  {
+    "id": 1521,
+    "text": "Czy 59 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1523,
+    "text": "Czy 7 + 4 × 6 równa się 31?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1526,
+    "text": "Czy 209 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "209 = 11 × 19"
+  },
+  {
+    "id": 1527,
+    "text": "Czy 197 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1528,
+    "text": "Czy cyfra rzymska XLII oznacza 62?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XLII = 42"
+  },
+  {
+    "id": 1530,
+    "text": "Czy 20 × 12 równa się 230?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "20 × 12 = 240"
+  },
+  {
+    "id": 1534,
+    "text": "Czy cyfra rzymska LXXV oznacza 85?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "LXXV = 75"
+  },
+  {
+    "id": 1535,
+    "text": "Czy 3⁵ równa się 243?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1537,
+    "text": "Czy 17 × 9 równa się 153?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1538,
+    "text": "Czy 20 × 11 równa się 210?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "20 × 11 = 220"
+  },
+  {
+    "id": 1539,
+    "text": "Czy 18² równa się 324?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1542,
+    "text": "Czy 177 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "177 ÷ 8 = 22 (reszta 1)"
+  },
+  {
+    "id": 1543,
+    "text": "Czy 131 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1545,
+    "text": "Czy 385 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1546,
+    "text": "Czy 4⁴ równa się 128?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "4⁴ = 256"
+  },
+  {
+    "id": 1548,
+    "text": "Czy 14 × 13 równa się 188?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 × 13 = 182"
+  },
+  {
+    "id": 1549,
+    "text": "Czy 27 × 13 równa się 351?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1550,
+    "text": "Czy cyfra rzymska MC oznacza 900?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "MC = 1100"
+  },
+  {
+    "id": 1551,
+    "text": "Czy suma kątów wewnętrznych 6-kąta wynosi 720°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1552,
+    "text": "Czy 7³ równa się 349?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "7³ = 343"
+  },
+  {
+    "id": 1553,
+    "text": "Czy cyfra rzymska XIV oznacza 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1555,
+    "text": "Czy 10⁴ równa się 10000?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1556,
+    "text": "Czy liczba binarna 1111 to 19 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1111₂ = 15"
+  },
+  {
+    "id": 1557,
+    "text": "Czy liczba binarna 1001 to 9 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1558,
+    "text": "Czy 183 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "183 = 3 × 61"
+  },
+  {
+    "id": 1559,
+    "text": "Czy 43 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1561,
+    "text": "Czy liczba binarna 1111 to 15 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1562,
+    "text": "Czy 3⁵ równa się 216?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "3⁵ = 243"
+  },
+  {
+    "id": 1563,
+    "text": "Czy cyfra rzymska XXIV oznacza 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1565,
+    "text": "Czy 336 jest podzielne przez 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1566,
+    "text": "Czy 272 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "272 ÷ 9 = 30 (reszta 2)"
+  },
+  {
+    "id": 1567,
+    "text": "Czy 3⁴ równa się 81?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1568,
+    "text": "Czy 33 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "33 = 3 × 11"
+  },
+  {
+    "id": 1569,
+    "text": "Czy 173 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1570,
+    "text": "Czy pierwiastek z 196 to 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√196 = 14"
+  },
+  {
+    "id": 1571,
+    "text": "Czy 360 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1573,
+    "text": "Czy 25 × 10 równa się 250?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1574,
+    "text": "Czy 219 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "219 = 3 × 73"
+  },
+  {
+    "id": 1575,
+    "text": "Czy 223 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1576,
+    "text": "Czy 8 + 5 × 3 równa się 39?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "8 + (5 × 3) = 23"
+  },
+  {
+    "id": 1577,
+    "text": "Czy 495 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1579,
+    "text": "Czy 107 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1581,
+    "text": "Czy 6³ równa się 216?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1583,
+    "text": "Czy 11² równa się 121?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1586,
+    "text": "Czy 170 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "170 ÷ 8 = 21 (reszta 2)"
+  },
+  {
+    "id": 1588,
+    "text": "Czy 16² równa się 252?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16² = 256"
+  },
+  {
+    "id": 1589,
+    "text": "Czy 8 + 3 × 8 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1590,
+    "text": "Czy 13 + 6 × 3 równa się 57?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13 + (6 × 3) = 31"
+  },
+  {
+    "id": 1592,
+    "text": "Czy 171 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "171 = 3 × 57"
+  },
+  {
+    "id": 1594,
+    "text": "Czy 17 × 13 równa się 211?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17 × 13 = 221"
+  },
+  {
+    "id": 1595,
+    "text": "Czy 79 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1596,
+    "text": "Czy 7 + 4 × 4 równa się 44?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "7 + (4 × 4) = 23"
+  },
+  {
+    "id": 1597,
+    "text": "Czy 288 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1598,
+    "text": "Czy pierwiastek z 625 to 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√625 = 25"
+  },
+  {
+    "id": 1599,
+    "text": "Czy 167 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1600,
+    "text": "Czy 57 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "57 = 3 × 19"
+  },
+  {
+    "id": 1602,
+    "text": "Czy 119 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "119 = 7 × 17"
+  },
+  {
+    "id": 1603,
+    "text": "Czy cyfra rzymska XC oznacza 90?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1604,
+    "text": "Czy 6³ równa się 196?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "6³ = 216"
+  },
+  {
+    "id": 1605,
+    "text": "Czy 2⁸ równa się 256?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1606,
+    "text": "Czy 13² równa się 181?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13² = 169"
+  },
+  {
+    "id": 1607,
+    "text": "Czy 11 + 9 × 6 równa się 65?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1609,
+    "text": "Czy 10 + 7 × 6 równa się 52?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1611,
+    "text": "Czy 12² równa się 144?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1613,
+    "text": "Czy 13² równa się 169?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1614,
+    "text": "Czy 152 jest podzielne przez 6?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "152 ÷ 6 = 25 (reszta 2)"
+  },
+  {
+    "id": 1615,
+    "text": "Czy 198 jest podzielne przez 6?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1616,
+    "text": "Czy 316 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "316 ÷ 9 = 35 (reszta 1)"
+  },
+  {
+    "id": 1617,
+    "text": "Czy 9 + 5 × 7 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1618,
+    "text": "Czy 22 × 14 równa się 302?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "22 × 14 = 308"
+  },
+  {
+    "id": 1619,
+    "text": "Czy 25 × 8 równa się 200?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1620,
+    "text": "Czy 14 + 4 × 8 równa się 144?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 + (4 × 8) = 46"
+  },
+  {
+    "id": 1622,
+    "text": "Czy liczba binarna 1110 to 12 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1110₂ = 14"
+  },
+  {
+    "id": 1624,
+    "text": "Czy 14 + 9 × 5 równa się 115?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 + (9 × 5) = 59"
+  },
+  {
+    "id": 1625,
+    "text": "Czy 4 + 5 × 8 równa się 44?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1626,
+    "text": "Czy 338 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "338 ÷ 12 = 28 (reszta 2)"
+  },
+  {
+    "id": 1627,
+    "text": "Czy cyfra rzymska DC oznacza 600?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1628,
+    "text": "Czy 19² równa się 357?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "19² = 361"
+  },
+  {
+    "id": 1630,
+    "text": "Czy 16 × 13 równa się 198?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 × 13 = 208"
+  },
+  {
+    "id": 1632,
+    "text": "Czy 4 + 6 × 2 równa się 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "4 + (6 × 2) = 16"
+  },
+  {
+    "id": 1633,
+    "text": "Czy pierwiastek z 529 to 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1635,
+    "text": "Czy 19 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1636,
+    "text": "Czy 7 + 5 × 4 równa się 48?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "7 + (5 × 4) = 27"
+  },
+  {
+    "id": 1637,
+    "text": "Czy suma kątów wewnętrznych 9-kąta wynosi 1260°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1638,
+    "text": "Czy liczba binarna 10100 to 24 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10100₂ = 20"
+  },
+  {
+    "id": 1639,
+    "text": "Czy cyfra rzymska XL oznacza 40?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1640,
+    "text": "Czy 115 jest podzielne przez 6?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "115 ÷ 6 = 19 (reszta 1)"
+  },
+  {
+    "id": 1642,
+    "text": "Czy 121 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "121 = 11 × 11"
+  },
+  {
+    "id": 1643,
+    "text": "Czy 176 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1644,
+    "text": "Czy pierwiastek z 441 to 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√441 = 21"
+  },
+  {
+    "id": 1645,
+    "text": "Czy 199 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1648,
+    "text": "Czy 153 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "153 = 3 × 51"
+  },
+  {
+    "id": 1649,
+    "text": "Czy 270 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1650,
+    "text": "Czy 11 + 5 × 2 równa się 32?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "11 + (5 × 2) = 21"
+  },
+  {
+    "id": 1652,
+    "text": "Czy 15 × 12 równa się 174?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 × 12 = 180"
+  },
+  {
+    "id": 1653,
+    "text": "Czy 210 jest podzielne przez 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1654,
+    "text": "Czy 15 + 4 × 8 równa się 152?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 + (4 × 8) = 47"
+  },
+  {
+    "id": 1655,
+    "text": "Czy 2⁴ równa się 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1656,
+    "text": "Czy 7 + 4 × 3 równa się 33?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "7 + (4 × 3) = 19"
+  },
+  {
+    "id": 1657,
+    "text": "Czy 23² równa się 529?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1658,
+    "text": "Czy 3⁴ równa się 64?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "3⁴ = 81"
+  },
+  {
+    "id": 1659,
+    "text": "Czy suma kątów wewnętrznych 10-kąta wynosi 1440°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1660,
+    "text": "Czy cyfra rzymska XLIX oznacza 51?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XLIX = 49"
+  },
+  {
+    "id": 1664,
+    "text": "Czy 5⁴ równa się 500?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "5⁴ = 625"
+  },
+  {
+    "id": 1665,
+    "text": "Czy cyfra rzymska MC oznacza 1100?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1669,
+    "text": "Czy liczba binarna 10010 to 18 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1670,
+    "text": "Czy 22 × 10 równa się 226?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "22 × 10 = 220"
+  },
+  {
+    "id": 1671,
+    "text": "Czy 102 jest podzielne przez 6?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1672,
+    "text": "Czy cyfra rzymska LX oznacza 40?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "LX = 60"
+  },
+  {
+    "id": 1675,
+    "text": "Czy 25 × 15 równa się 375?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1676,
+    "text": "Czy 10 + 5 × 8 równa się 120?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10 + (5 × 8) = 50"
+  },
+  {
+    "id": 1677,
+    "text": "Czy 315 jest podzielne przez 9?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1678,
+    "text": "Czy 248 jest podzielne przez 6?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "248 ÷ 6 = 41 (reszta 2)"
+  },
+  {
+    "id": 1679,
+    "text": "Czy 264 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1680,
+    "text": "Czy 371 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "371 ÷ 9 = 41 (reszta 2)"
+  },
+  {
+    "id": 1681,
+    "text": "Czy pierwiastek z 121 to 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1682,
+    "text": "Czy 288 jest podzielne przez 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "288 ÷ 7 = 41 (reszta 1)"
+  },
+  {
+    "id": 1683,
+    "text": "Czy 21 × 12 równa się 252?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1687,
+    "text": "Czy 47 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1690,
+    "text": "Czy 177 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "177 = 3 × 59"
+  },
+  {
+    "id": 1691,
+    "text": "Czy 285 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1693,
+    "text": "Czy 25 × 14 równa się 350?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1696,
+    "text": "Czy 22 × 9 równa się 204?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "22 × 9 = 198"
+  },
+  {
+    "id": 1697,
+    "text": "Czy 24 × 6 równa się 144?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1698,
+    "text": "Czy cyfra rzymska XIX oznacza 21?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XIX = 19"
+  },
+  {
+    "id": 1700,
+    "text": "Czy 17 + 6 × 6 równa się 138?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17 + (6 × 6) = 53"
+  },
+  {
+    "id": 1701,
+    "text": "Czy 8 + 6 × 8 równa się 56?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1702,
+    "text": "Czy 320 jest podzielne przez 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "320 ÷ 11 = 29 (reszta 1)"
+  },
+  {
+    "id": 1703,
+    "text": "Czy suma kątów wewnętrznych 4-kąta wynosi 360°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1704,
+    "text": "Czy 26 × 15 równa się 396?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "26 × 15 = 390"
+  },
+  {
+    "id": 1705,
+    "text": "Czy 14² równa się 196?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1706,
+    "text": "Czy 93 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "93 = 3 × 31"
+  },
+  {
+    "id": 1708,
+    "text": "Czy 105 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "105 = 3 × 35"
+  },
+  {
+    "id": 1709,
+    "text": "Czy 429 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1712,
+    "text": "Czy 199 jest podzielne przez 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "199 ÷ 11 = 18 (reszta 1)"
+  },
+  {
+    "id": 1713,
+    "text": "Czy pierwiastek z 256 to 16?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1714,
+    "text": "Czy 18 × 15 równa się 276?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "18 × 15 = 270"
+  },
+  {
+    "id": 1716,
+    "text": "Czy 374 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "374 ÷ 12 = 31 (reszta 2)"
+  },
+  {
+    "id": 1717,
+    "text": "Czy 144 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1719,
+    "text": "Czy 12 + 9 × 8 równa się 84?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1721,
+    "text": "Czy 5 + 3 × 2 równa się 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1723,
+    "text": "Czy 252 jest podzielne przez 9?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1724,
+    "text": "Czy 253 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "253 ÷ 12 = 21 (reszta 1)"
+  },
+  {
+    "id": 1726,
+    "text": "Czy liczba binarna 110 to 8 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "110₂ = 6"
+  },
+  {
+    "id": 1727,
+    "text": "Czy 21 × 8 równa się 168?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1728,
+    "text": "Czy 10⁴ równa się 1000?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10⁴ = 10000"
+  },
+  {
+    "id": 1730,
+    "text": "Czy 24 × 15 równa się 366?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24 × 15 = 360"
+  },
+  {
+    "id": 1732,
+    "text": "Czy 17 × 10 równa się 180?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17 × 10 = 170"
+  },
+  {
+    "id": 1733,
+    "text": "Czy 5 + 8 × 8 równa się 69?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1734,
+    "text": "Czy 9³ równa się 719?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "9³ = 729"
+  },
+  {
+    "id": 1736,
+    "text": "Czy 2⁹ równa się 256?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "2⁹ = 512"
+  },
+  {
+    "id": 1737,
+    "text": "Czy 10⁵ równa się 100000?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1739,
+    "text": "Czy 8³ równa się 512?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1740,
+    "text": "Czy liczba binarna 1011 to 9 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1011₂ = 11"
+  },
+  {
+    "id": 1741,
+    "text": "Czy suma kątów wewnętrznych 3-kąta wynosi 180°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1742,
+    "text": "Czy cyfra rzymska XCIX oznacza 101?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XCIX = 99"
+  },
+  {
+    "id": 1743,
+    "text": "Czy pierwiastek z 225 to 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1744,
+    "text": "Czy 25² równa się 615?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "25² = 625"
+  },
+  {
+    "id": 1745,
+    "text": "Czy 5 + 7 × 8 równa się 61?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1746,
+    "text": "Czy 203 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "203 = 7 × 29"
+  },
+  {
+    "id": 1747,
+    "text": "Czy 13 + 3 × 3 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1748,
+    "text": "Czy pierwiastek z 289 to 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√289 = 17"
+  },
+  {
+    "id": 1749,
+    "text": "Czy liczba binarna 1011 to 11 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1750,
+    "text": "Czy 24 × 13 równa się 302?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24 × 13 = 312"
+  },
+  {
+    "id": 1751,
+    "text": "Czy liczba binarna 1010 to 10 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1752,
+    "text": "Czy 63 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "63 = 3 × 21"
+  },
+  {
+    "id": 1753,
+    "text": "Czy cyfra rzymska XIX oznacza 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1754,
+    "text": "Czy 161 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "161 = 7 × 23"
+  },
+  {
+    "id": 1756,
+    "text": "Czy 241 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "241 ÷ 8 = 30 (reszta 1)"
+  },
+  {
+    "id": 1757,
+    "text": "Czy 6 + 4 × 4 równa się 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1759,
+    "text": "Czy pierwiastek z 169 to 13?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1760,
+    "text": "Czy 14 + 8 × 8 równa się 176?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 + (8 × 8) = 78"
+  },
+  {
+    "id": 1763,
+    "text": "Czy 7³ równa się 343?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1764,
+    "text": "Czy 117 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "117 = 3 × 39"
+  },
+  {
+    "id": 1765,
+    "text": "Czy 22 × 8 równa się 176?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1767,
+    "text": "Czy 13 + 3 × 2 równa się 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1768,
+    "text": "Czy 24 × 9 równa się 206?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24 × 9 = 216"
+  },
+  {
+    "id": 1769,
+    "text": "Czy 191 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1770,
+    "text": "Czy 15² równa się 235?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15² = 225"
+  },
+  {
+    "id": 1771,
+    "text": "Czy 179 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1773,
+    "text": "Czy 22 × 7 równa się 154?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1774,
+    "text": "Czy 10 + 7 × 3 równa się 51?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10 + (7 × 3) = 31"
+  },
+  {
+    "id": 1775,
+    "text": "Czy 168 jest podzielne przez 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1776,
+    "text": "Czy 99 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "99 = 3 × 33"
+  },
+  {
+    "id": 1777,
+    "text": "Czy liczba binarna 100000 to 32 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1779,
+    "text": "Czy liczba binarna 11111 to 31 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1780,
+    "text": "Czy 4 + 4 × 8 równa się 64?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "4 + (4 × 8) = 36"
+  },
+  {
+    "id": 1785,
+    "text": "Czy 14 × 12 równa się 168?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1786,
+    "text": "Czy 8³ równa się 504?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "8³ = 512"
+  },
+  {
+    "id": 1787,
+    "text": "Czy 61 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1789,
+    "text": "Czy 83 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1790,
+    "text": "Czy 22 × 11 równa się 252?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "22 × 11 = 242"
+  },
+  {
+    "id": 1791,
+    "text": "Czy 26 × 8 równa się 208?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1793,
+    "text": "Czy 71 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1794,
+    "text": "Czy pierwiastek z 225 to 13?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√225 = 15"
+  },
+  {
+    "id": 1795,
+    "text": "Czy 2¹⁰ równa się 1024?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1798,
+    "text": "Czy 159 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "159 = 3 × 53"
+  },
+  {
+    "id": 1799,
+    "text": "Czy 5⁴ równa się 625?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1800,
+    "text": "Czy 211 jest podzielne przez 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "211 ÷ 11 = 19 (reszta 2)"
+  },
+  {
+    "id": 1802,
+    "text": "Czy 253 jest podzielne przez 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "253 ÷ 7 = 36 (reszta 1)"
+  },
+  {
+    "id": 1803,
+    "text": "Czy 14 × 10 równa się 140?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1804,
+    "text": "Czy 8 + 4 × 5 równa się 60?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "8 + (4 × 5) = 28"
+  },
+  {
+    "id": 1805,
+    "text": "Czy 17 + 3 × 2 równa się 23?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1806,
+    "text": "Czy cyfra rzymska MMXX oznacza 2010?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "MMXX = 2020"
+  },
+  {
+    "id": 1808,
+    "text": "Czy 8 + 3 × 4 równa się 44?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "8 + (3 × 4) = 20"
+  },
+  {
+    "id": 1809,
+    "text": "Czy pierwiastek z 625 to 25?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1812,
+    "text": "Czy 235 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "235 ÷ 9 = 26 (reszta 1)"
+  },
+  {
+    "id": 1816,
+    "text": "Czy 21 × 7 równa się 137?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "21 × 7 = 147"
+  },
+  {
+    "id": 1817,
+    "text": "Czy 37 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1818,
+    "text": "Czy cyfra rzymska MM oznacza 1000?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "MM = 2000"
+  },
+  {
+    "id": 1819,
+    "text": "Czy cyfra rzymska CX oznacza 110?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1820,
+    "text": "Czy pierwiastek z 324 to 20?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√324 = 18"
+  },
+  {
+    "id": 1823,
+    "text": "Czy 198 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1825,
+    "text": "Czy 127 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1826,
+    "text": "Czy 135 jest podzielne przez 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "135 ÷ 7 = 19 (reszta 2)"
+  },
+  {
+    "id": 1828,
+    "text": "Czy 14² równa się 208?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14² = 196"
+  },
+  {
+    "id": 1829,
+    "text": "Czy 27 × 11 równa się 297?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1831,
+    "text": "Czy 25 × 7 równa się 175?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1832,
+    "text": "Czy 183 jest podzielne przez 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "183 ÷ 7 = 26 (reszta 1)"
+  },
+  {
+    "id": 1835,
+    "text": "Czy 23 × 11 równa się 253?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1837,
+    "text": "Czy 163 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1838,
+    "text": "Czy 13 × 15 równa się 189?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13 × 15 = 195"
+  },
+  {
+    "id": 1839,
+    "text": "Czy 143 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1840,
+    "text": "Czy liczba binarna 101 to 9 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "101₂ = 5"
+  },
+  {
+    "id": 1841,
+    "text": "Czy 26 × 7 równa się 182?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1842,
+    "text": "Czy 193 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "193 ÷ 8 = 24 (reszta 1)"
+  },
+  {
+    "id": 1843,
+    "text": "Czy 41 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1844,
+    "text": "Czy liczba binarna 1100 to 16 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1100₂ = 12"
+  },
+  {
+    "id": 1845,
+    "text": "Czy pierwiastek z 484 to 22?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1848,
+    "text": "Czy 4³ równa się 48?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "4³ = 64"
+  },
+  {
+    "id": 1849,
+    "text": "Czy 25 × 13 równa się 325?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1850,
+    "text": "Czy suma kątów wewnętrznych 5-kąta wynosi 450°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(5 − 2) × 180° = 540°"
+  },
+  {
+    "id": 1851,
+    "text": "Czy cyfra rzymska XCIX oznacza 99?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1852,
+    "text": "Czy 201 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "201 = 3 × 67"
+  },
+  {
+    "id": 1855,
+    "text": "Czy 227 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "text": "Czy 362 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "362 ÷ 9 = 40 (reszta 2)"
+  },
+  {
+    "id": 1857,
+    "text": "Czy liczba binarna 10000 to 16 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1858,
+    "text": "Czy 18² równa się 336?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "18² = 324"
+  },
+  {
+    "id": 1859,
+    "text": "Czy 2⁶ równa się 64?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1860,
+    "text": "Czy 182 jest podzielne przez 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "182 ÷ 15 = 12 (reszta 2)"
+  },
+  {
+    "id": 1861,
+    "text": "Czy 16 × 9 równa się 144?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1864,
+    "text": "Czy pierwiastek z 256 to 18?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√256 = 16"
+  },
+  {
+    "id": 1867,
+    "text": "Czy 137 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1868,
+    "text": "Czy 15 + 9 × 6 równa się 144?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 + (9 × 6) = 69"
+  },
+  {
+    "id": 1869,
+    "text": "Czy 233 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1870,
+    "text": "Czy 182 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "182 ÷ 12 = 15 (reszta 2)"
+  },
+  {
+    "id": 1871,
+    "text": "Czy pierwiastek z 289 to 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1872,
+    "text": "Czy pierwiastek z 361 to 17?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√361 = 19"
+  },
+  {
+    "id": 1873,
+    "text": "Czy 24 × 14 równa się 336?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1874,
+    "text": "Czy liczba binarna 10000 to 20 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10000₂ = 16"
+  },
+  {
+    "id": 1875,
+    "text": "Czy 15 + 5 × 6 równa się 45?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1876,
+    "text": "Czy 51 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "51 = 3 × 17"
+  },
+  {
+    "id": 1877,
+    "text": "Czy 109 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1878,
+    "text": "Czy 21 × 10 równa się 220?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "21 × 10 = 210"
+  },
+  {
+    "id": 1880,
+    "text": "Czy 14 + 3 × 5 równa się 85?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 + (3 × 5) = 29"
+  },
+  {
+    "id": 1881,
+    "text": "Czy 19 × 13 równa się 247?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1882,
+    "text": "Czy 9 + 4 × 3 równa się 39?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "9 + (4 × 3) = 21"
+  },
+  {
+    "id": 1883,
+    "text": "Czy 440 jest podzielne przez 11?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1884,
+    "text": "Czy 25 × 6 równa się 156?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "25 × 6 = 150"
+  },
+  {
+    "id": 1885,
+    "text": "Czy 31 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1886,
+    "text": "Czy 123 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "123 = 3 × 41"
+  },
+  {
+    "id": 1888,
+    "text": "Czy 27 × 6 równa się 172?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "27 × 6 = 162"
+  },
+  {
+    "id": 1889,
+    "text": "Czy 101 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1890,
+    "text": "Czy pierwiastek z 144 to 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√144 = 12"
+  },
+  {
+    "id": 1891,
+    "text": "Czy 204 jest podzielne przez 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1892,
+    "text": "Czy 12 + 5 × 6 równa się 102?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "12 + (5 × 6) = 42"
+  },
+  {
+    "id": 1893,
+    "text": "Czy 113 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1895,
+    "text": "Czy 231 jest podzielne przez 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1896,
+    "text": "Czy 21 × 6 równa się 136?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "21 × 6 = 126"
+  },
+  {
+    "id": 1897,
+    "text": "Czy 12 + 5 × 4 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1898,
+    "text": "Czy cyfra rzymska XIV oznacza 16?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XIV = 14"
+  },
+  {
+    "id": 1899,
+    "text": "Czy 128 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1902,
+    "text": "Czy 195 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "195 = 3 × 65"
+  },
+  {
+    "id": 1904,
+    "text": "Czy liczba binarna 11111 to 29 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "11111₂ = 31"
+  },
+  {
+    "id": 1905,
+    "text": "Czy 23 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1906,
+    "text": "Czy 19 × 11 równa się 215?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "19 × 11 = 209"
+  },
+  {
+    "id": 1907,
+    "text": "Czy 272 jest podzielne przez 8?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1908,
+    "text": "Czy 13 + 8 × 4 równa się 84?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13 + (8 × 4) = 45"
+  },
+  {
+    "id": 1909,
+    "text": "Czy 15 × 13 równa się 195?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1912,
+    "text": "Czy 5³ równa się 75?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "5³ = 125"
+  },
+  {
+    "id": 1914,
+    "text": "Czy 20² równa się 396?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "20² = 400"
+  },
+  {
+    "id": 1916,
+    "text": "Czy 24² równa się 588?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24² = 576"
+  },
+  {
+    "id": 1917,
+    "text": "Czy 16² równa się 256?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1918,
+    "text": "Czy 13 + 8 × 6 równa się 126?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "13 + (8 × 6) = 61"
+  },
+  {
+    "id": 1919,
+    "text": "Czy liczba binarna 110 to 6 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1920,
+    "text": "Czy 24 × 10 równa się 234?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24 × 10 = 240"
+  },
+  {
+    "id": 1922,
+    "text": "Czy 207 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "207 = 3 × 69"
+  },
+  {
+    "id": 1924,
+    "text": "Czy 10 + 9 × 7 równa się 133?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10 + (9 × 7) = 73"
+  },
+  {
+    "id": 1925,
+    "text": "Czy 17 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1926,
+    "text": "Czy liczba binarna 111 to 9 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "111₂ = 7"
+  },
+  {
+    "id": 1928,
+    "text": "Czy 27 × 8 równa się 210?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "27 × 8 = 216"
+  },
+  {
+    "id": 1930,
+    "text": "Czy 14 + 8 × 2 równa się 44?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 + (8 × 2) = 30"
+  },
+  {
+    "id": 1931,
+    "text": "Czy 13 + 6 × 7 równa się 55?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1932,
+    "text": "Czy suma kątów wewnętrznych 8-kąta wynosi 990°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(8 − 2) × 180° = 1080°"
+  },
+  {
+    "id": 1933,
+    "text": "Czy 324 jest podzielne przez 9?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1934,
+    "text": "Czy suma kątów wewnętrznych 3-kąta wynosi 270°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(3 − 2) × 180° = 180°"
+  },
+  {
+    "id": 1935,
+    "text": "Czy 22 × 6 równa się 132?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1936,
+    "text": "Czy suma kątów wewnętrznych 10-kąta wynosi 1530°?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "(10 − 2) × 180° = 1440°"
+  },
+  {
+    "id": 1937,
+    "text": "Czy cyfra rzymska XLII oznacza 42?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1938,
+    "text": "Czy 451 jest podzielne przez 15?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "451 ÷ 15 = 30 (reszta 1)"
+  },
+  {
+    "id": 1941,
+    "text": "Czy 73 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1942,
+    "text": "Czy 129 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "129 = 3 × 43"
+  },
+  {
+    "id": 1944,
+    "text": "Czy 6 + 8 × 2 równa się 28?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "6 + (8 × 2) = 22"
+  },
+  {
+    "id": 1946,
+    "text": "Czy 169 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "169 ÷ 12 = 14 (reszta 1)"
+  },
+  {
+    "id": 1949,
+    "text": "Czy 149 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1950,
+    "text": "Czy 11² równa się 125?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "11² = 121"
+  },
+  {
+    "id": 1951,
+    "text": "Czy 15² równa się 225?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1952,
+    "text": "Czy 21² równa się 445?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "21² = 441"
+  },
+  {
+    "id": 1953,
+    "text": "Czy 2⁹ równa się 512?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1955,
+    "text": "Czy 22² równa się 484?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1957,
+    "text": "Czy 4⁴ równa się 256?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1958,
+    "text": "Czy 17 × 12 równa się 214?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17 × 12 = 204"
+  },
+  {
+    "id": 1959,
+    "text": "Czy 181 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1961,
+    "text": "Czy 13 + 5 × 5 równa się 38?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1965,
+    "text": "Czy liczba binarna 1110 to 14 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1966,
+    "text": "Czy 154 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "154 ÷ 8 = 19 (reszta 2)"
+  },
+  {
+    "id": 1967,
+    "text": "Czy pierwiastek z 576 to 24?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1969,
+    "text": "Czy suma kątów wewnętrznych 5-kąta wynosi 540°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1971,
+    "text": "Czy 23 × 9 równa się 207?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1972,
+    "text": "Czy cyfra rzymska CX oznacza 90?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "CX = 110"
+  },
+  {
+    "id": 1974,
+    "text": "Czy 17² równa się 279?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "17² = 289"
+  },
+  {
+    "id": 1975,
+    "text": "Czy 2⁷ równa się 128?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1976,
+    "text": "Czy 137 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "137 ÷ 8 = 17 (reszta 1)"
+  },
+  {
+    "id": 1977,
+    "text": "Czy 21 × 15 równa się 315?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1978,
+    "text": "Czy 350 jest podzielne przez 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "350 ÷ 12 = 29 (reszta 2)"
+  },
+  {
+    "id": 1979,
+    "text": "Czy 25 × 9 równa się 225?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1981,
+    "text": "Czy cyfra rzymska CM oznacza 900?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1982,
+    "text": "Czy 15 × 8 równa się 110?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1985,
+    "text": "Czy 20 × 14 równa się 280?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1986,
+    "text": "Czy cyfra rzymska XXIV oznacza 26?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XXIV = 24"
+  },
+  {
+    "id": 1987,
+    "text": "Czy 6 + 4 × 7 równa się 34?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1988,
+    "text": "Czy cyfra rzymska DC oznacza 400?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "DC = 600"
+  },
+  {
+    "id": 1990,
+    "text": "Czy 16 + 7 × 5 równa się 115?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 + (7 × 5) = 51"
+  },
+  {
+    "id": 1992,
+    "text": "Czy 14 × 11 równa się 148?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "14 × 11 = 154"
+  },
+  {
+    "id": 1993,
+    "text": "Czy 211 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1994,
+    "text": "Czy 254 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "254 ÷ 9 = 28 (reszta 2)"
+  },
+  {
+    "id": 1995,
+    "text": "Czy 11 + 8 × 4 równa się 43?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1996,
+    "text": "Czy 23² równa się 533?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "23² = 529"
+  },
+  {
+    "id": 1997,
+    "text": "Czy 8 + 4 × 6 równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 1998,
+    "text": "Czy 27 × 7 równa się 199?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "27 × 7 = 189"
+  },
+  {
+    "id": 1999,
+    "text": "Czy pierwiastek z 361 to 19?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2003,
+    "text": "Czy 16 × 14 równa się 224?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2004,
+    "text": "Czy 255 jest podzielne przez 11?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "255 ÷ 11 = 23 (reszta 2)"
+  },
+  {
+    "id": 2005,
+    "text": "Czy 7 + 5 × 2 równa się 17?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2006,
+    "text": "Czy 26 × 14 równa się 358?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "26 × 14 = 364"
+  },
+  {
+    "id": 2007,
+    "text": "Czy 25² równa się 625?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2008,
+    "text": "Czy 16 × 8 równa się 138?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 × 8 = 128"
+  },
+  {
+    "id": 2009,
+    "text": "Czy 157 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2010,
+    "text": "Czy cyfra rzymska XC oznacza 110?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "XC = 90"
+  },
+  {
+    "id": 2011,
+    "text": "Czy 139 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2012,
+    "text": "Czy 111 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "111 = 3 × 37"
+  },
+  {
+    "id": 2014,
+    "text": "Czy 7 + 9 × 8 równa się 128?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "7 + (9 × 8) = 79"
+  },
+  {
+    "id": 2015,
+    "text": "Czy 24² równa się 576?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2016,
+    "text": "Czy 133 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "133 = 7 × 19"
+  },
+  {
+    "id": 2018,
+    "text": "Czy 15 × 14 równa się 220?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 × 14 = 210"
+  },
+  {
+    "id": 2019,
+    "text": "Czy 29 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2021,
+    "text": "Czy 196 jest podzielne przez 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2022,
+    "text": "Czy pierwiastek z 121 to 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√121 = 11"
+  },
+  {
+    "id": 2025,
+    "text": "Czy 420 jest podzielne przez 15?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2026,
+    "text": "Czy 18 × 11 równa się 208?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "18 × 11 = 198"
+  },
+  {
+    "id": 2027,
+    "text": "Czy 21² równa się 441?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2029,
+    "text": "Czy 6 + 7 × 8 równa się 62?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2030,
+    "text": "Czy 27 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "27 = 3 × 9"
+  },
+  {
+    "id": 2031,
+    "text": "Czy 182 jest podzielne przez 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2034,
+    "text": "Czy 18 × 14 równa się 258?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "18 × 14 = 252"
+  },
+  {
+    "id": 2035,
+    "text": "Czy pierwiastek z 400 to 20?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2036,
+    "text": "Czy 8 + 9 × 3 równa się 51?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "8 + (9 × 3) = 35"
+  },
+  {
+    "id": 2037,
+    "text": "Czy 97 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2038,
+    "text": "Czy 39 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "39 = 3 × 13"
+  },
+  {
+    "id": 2039,
+    "text": "Czy 20 × 15 równa się 300?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2040,
+    "text": "Czy 187 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "187 = 11 × 17"
+  },
+  {
+    "id": 2041,
+    "text": "Czy liczba binarna 101 to 5 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2042,
+    "text": "Czy 231 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "231 = 3 × 77"
+  },
+  {
+    "id": 2044,
+    "text": "Czy pierwiastek z 400 to 22?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√400 = 20"
+  },
+  {
+    "id": 2045,
+    "text": "Czy 103 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2046,
+    "text": "Czy 326 jest podzielne przez 9?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "326 ÷ 9 = 36 (reszta 2)"
+  },
+  {
+    "id": 2047,
+    "text": "Czy 133 jest podzielne przez 7?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2048,
+    "text": "Czy liczba binarna 1010 to 8 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1010₂ = 10"
+  },
+  {
+    "id": 2049,
+    "text": "Czy cyfra rzymska MMXX oznacza 2020?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2050,
+    "text": "Czy 237 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "237 = 3 × 79"
+  },
+  {
+    "id": 2051,
+    "text": "Czy liczba binarna 111 to 7 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2052,
+    "text": "Czy cyfra rzymska MD oznacza 1400?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "MD = 1500"
+  },
+  {
+    "id": 2053,
+    "text": "Czy 12 + 7 × 6 równa się 54?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2054,
+    "text": "Czy cyfra rzymska CD oznacza 600?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "CD = 400"
+  },
+  {
+    "id": 2055,
+    "text": "Czy 22 × 15 równa się 330?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2056,
+    "text": "Czy liczba binarna 10010 to 16 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10010₂ = 18"
+  },
+  {
+    "id": 2057,
+    "text": "Czy pierwiastek z 196 to 14?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2059,
+    "text": "Czy cyfra rzymska XLIX oznacza 49?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2060,
+    "text": "Czy 15 + 4 × 4 równa się 76?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "15 + (4 × 4) = 31"
+  },
+  {
+    "id": 2061,
+    "text": "Czy suma kątów wewnętrznych 12-kąta wynosi 1800°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2062,
+    "text": "Czy liczba binarna 1101 to 17 w systemie dziesiętnym?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "1101₂ = 13"
+  },
+  {
+    "id": 2063,
+    "text": "Czy 23 × 14 równa się 322?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2065,
+    "text": "Czy suma kątów wewnętrznych 8-kąta wynosi 1080°?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2067,
+    "text": "Czy 16 × 10 równa się 160?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2069,
+    "text": "Czy 18 × 7 równa się 126?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2070,
+    "text": "Czy 6 + 7 × 5 równa się 65?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "6 + (7 × 5) = 41"
+  },
+  {
+    "id": 2071,
+    "text": "Czy cyfra rzymska CD oznacza 400?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2072,
+    "text": "Czy 282 jest podzielne przez 8?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "282 ÷ 8 = 35 (reszta 2)"
+  },
+  {
+    "id": 2073,
+    "text": "Czy 17² równa się 289?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2074,
+    "text": "Czy 7 + 4 × 8 równa się 88?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "7 + (4 × 8) = 39"
+  },
+  {
+    "id": 2075,
+    "text": "Czy liczba binarna 1100 to 12 w systemie dziesiętnym?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2076,
+    "text": "Czy 10⁵ równa się 10000?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "10⁵ = 100000"
+  },
+  {
+    "id": 2077,
+    "text": "Czy 9³ równa się 729?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2078,
+    "text": "Czy 81 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "81 = 3 × 27"
+  },
+  {
+    "id": 2080,
+    "text": "Czy 217 jest liczbą pierwszą?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "217 = 7 × 31"
+  },
+  {
+    "id": 2081,
+    "text": "Czy 67 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2084,
+    "text": "Czy 19 × 9 równa się 165?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "19 × 9 = 171"
+  },
+  {
+    "id": 2085,
+    "text": "Czy 229 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2087,
+    "text": "Czy 2⁵ równa się 32?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2088,
+    "text": "Czy 225 jest podzielne przez 7?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "225 ÷ 7 = 32 (reszta 1)"
+  },
+  {
+    "id": 2089,
+    "text": "Czy 27 × 12 równa się 324?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2090,
+    "text": "Czy 2⁴ równa się 12?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "2⁴ = 16"
+  },
+  {
+    "id": 2091,
+    "text": "Czy 151 jest liczbą pierwszą?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2092,
+    "text": "Czy 27 × 9 równa się 249?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "27 × 9 = 243"
+  },
+  {
+    "id": 2093,
+    "text": "Czy pierwiastek z 144 to 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2094,
+    "text": "Czy 2⁸ równa się 128?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "2⁸ = 256"
+  },
+  {
+    "id": 2095,
+    "text": "Czy cyfra rzymska MM oznacza 2000?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2096,
+    "text": "Czy 16 × 15 równa się 230?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "16 × 15 = 240"
+  },
+  {
+    "id": 2097,
+    "text": "Czy 300 jest podzielne przez 12?",
+    "answer": true,
+    "category": "Matematyka",
+    "level": 3
+  },
+  {
+    "id": 2098,
+    "text": "Czy 24 × 7 równa się 178?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "24 × 7 = 168"
+  },
+  {
+    "id": 2100,
+    "text": "Czy pierwiastek z 529 to 25?",
+    "answer": false,
+    "category": "Matematyka",
+    "level": 3,
+    "explanation": "√529 = 23"
+  }
+]

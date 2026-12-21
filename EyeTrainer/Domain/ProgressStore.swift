@@ -29,6 +29,8 @@ public struct CompletedBreakRecord: Sendable, Equatable, Codable, Identifiable {
 @MainActor
 @Observable
 public final class ProgressStore {
+    // Stable legacy UserDefaults keys preserved from iLoveEyes so existing users keep
+    // all settings, calibration, break history, and Workday Streak after upgrading to iLoveReset.
     private enum Keys {
         static let settings = "iloveeyes.settings.v1"
         static let calibration = "iloveeyes.calibration.v1"

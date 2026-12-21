@@ -193,6 +193,49 @@ final class V1FeaturesTests: XCTestCase {
         }
         XCTAssertTrue(ranOnMain, "UNUserNotificationCenterDelegate completionHandler must execute on MainThread")
     }
+
+    func testILoveEyesBrandingSummaryLabelsAndLegacyUserDefaultsCompatibility() throws {
+        // 1. Display name in app host bundle must be iLoveEyes while Bundle ID stays unchanged
+        XCTAssertEqual(Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String, "iLoveEyes")
+        XCTAssertEqual(Bundle.main.bundleIdentifier, "sk.matejka.iloveeyes.app")
+
+        // 2. All 13 localizations use iLoveEyes and clean summary labels without (+1)/(0)
+        for lang in AppLanguage.allCases {
+            let disclaimer = L10n.t(.disclaimerText, lang: lang)
+            let hwBody = L10n.t(.trueDepthRequiredBody, lang: lang)
+            XCTAssertTrue(disclaimer.contains("iLoveEyes"), "Missing iLoveEyes in disclaimer for \(lang)")
+            XCTAssertFalse(disclaimer.contains("iLoveReset"), "Stale iLoveReset in disclaimer for \(lang)")
+            XCTAssertTrue(hwBody.contains("iLoveEyes"), "Missing iLoveEyes in trueDepthRequiredBody for \(lang)")
+            XCTAssertFalse(hwBody.contains("iLoveReset"), "Stale iLoveReset in trueDepthRequiredBody for \(lang)")
+
+            XCTAssertFalse(L10n.t(.hitsLabel, lang: lang).contains("(+1)"), "Unexpected (+1) in hitsLabel for \(lang)")
+            XCTAssertFalse(L10n.t(.missesLabel, lang: lang).contains("(0)"), "Unexpected (0) in missesLabel for \(lang)")
+            XCTAssertFalse(L10n.t(.timeoutsLabel, lang: lang).contains("(0)"), "Unexpected (0) in timeoutsLabel for \(lang)")
+        }
+
+        // 3. Dynamic break duration reflects round count & endless mode
+        var shortSettings = GameSettings()
+        shortSettings.totalRounds = 5
+        shortSettings.readingInterval = 4.0
+        shortSettings.answeringInterval = 3.0
+        XCTAssertEqual(shortSettings.estimatedDurationLabel, "~1 min")
+
+        shortSettings.totalRounds = nil
+        XCTAssertEqual(shortSettings.estimatedDurationLabel, "∞")
+
+        // 4. Legacy UserDefaults keys load seamlessly into ProgressStore
+        let suiteName = "iloveeyes.tests.legacy.\(UUID().uuidString)"
+        let defaults = UserDefaults(suiteName: suiteName)!
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        defaults.set(true, forKey: "iloveeyes.onboardingDone.v1")
+        let legacyRecord = [CompletedBreakRecord(roundsCompleted: 8, hits: 7, durationSeconds: 120)]
+        defaults.set(try JSONEncoder().encode(legacyRecord), forKey: "iloveeyes.breakHistory.v1")
+
+        let store = ProgressStore(defaults: defaults)
+        XCTAssertTrue(store.hasCompletedOnboarding)
+        XCTAssertEqual(store.totalCompletedSessions, 1)
+    }
 }
 
 private final class NoOpEyeTracker: EyeTrackingProviding, @unchecked Sendable {

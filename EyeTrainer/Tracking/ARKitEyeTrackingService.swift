@@ -182,21 +182,30 @@ private final class DelegateProxy: NSObject, ARSessionDelegate {
         let blinkL = shapes[.eyeBlinkLeft]?.doubleValue ?? 0
         let blinkR = shapes[.eyeBlinkRight]?.doubleValue ?? 0
 
-        // Camera-relative face transform (eliminates drift when moving hand/phone in world space).
-        let faceInCamera = simd_mul(simd_inverse(frame.camera.transform), anchor.transform)
+        // Portrait-oriented camera-relative face transform (+X = screen right/YES, +Y = up, +Z = into screen).
+        let viewMatrix = frame.camera.viewMatrix(for: .portrait)
+        let faceInPortraitCam = simd_mul(viewMatrix, anchor.transform)
         let faceFwdInCam = simd_float3(
-            faceInCamera.columns.2.x,
-            faceInCamera.columns.2.y,
-            faceInCamera.columns.2.z
+            faceInPortraitCam.columns.2.x,
+            faceInPortraitCam.columns.2.y,
+            faceInPortraitCam.columns.2.z
         )
+        let faceUpInCam = simd_float3(
+            faceInPortraitCam.columns.1.x,
+            faceInPortraitCam.columns.1.y,
+            faceInPortraitCam.columns.1.z
+        )
+        // Turning head right (YES) moves nose toward +X_view -> left < 0 (NO), right > 0 (YES).
         let headYawDeg = Double(atan2(faceFwdInCam.x, max(0.001, faceFwdInCam.z))) * 180.0 / .pi
         let headPitchDeg = Double(atan2(faceFwdInCam.y, max(0.001, faceFwdInCam.z))) * 180.0 / .pi
+        // Tilting right ear toward right shoulder (YES) moves crown (+Y_face) toward +X_view -> left < 0 (NO), right > 0 (YES).
+        let headRollDeg = Double(atan2(faceUpInCam.x, max(0.001, faceUpInCam.y))) * 180.0 / .pi
 
         // Distance from camera to face in cm.
-        let facePosInCam = faceInCamera.columns.3
+        let facePosInCam = faceInPortraitCam.columns.3
         let distanceCm = Double(abs(facePosInCam.z)) * 100.0
 
-        // Normalized portrait screen framing (0...1; mirrored for front-facing selfie perspective).
+        // Normalized portrait screen framing (0...1: 0 = left/NO, 1 = right/YES).
         let faceWorldPos = simd_float3(
             anchor.transform.columns.3.x,
             anchor.transform.columns.3.y,
@@ -207,7 +216,7 @@ private final class DelegateProxy: NSObject, ARSessionDelegate {
             orientation: .portrait,
             viewportSize: CGSize(width: 1.0, height: 1.0)
         )
-        let screenX = 1.0 - Double(projected.x)
+        let screenX = Double(projected.x)
         let screenY = Double(projected.y)
 
         return RawFaceObservation(
@@ -220,6 +229,7 @@ private final class DelegateProxy: NSObject, ARSessionDelegate {
             blinkRight: blinkR,
             headYawDegrees: headYawDeg,
             headPitchDegrees: headPitchDeg,
+            headRollDegrees: headRollDeg,
             faceScreenX: screenX,
             faceScreenY: screenY,
             faceDistanceCm: distanceCm

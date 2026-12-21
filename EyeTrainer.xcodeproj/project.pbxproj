@@ -20,6 +20,7 @@
 		2F91C1B80B9EEEA4613F4CC5 /* FeedbackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4173B311317647211FBFCE5 /* FeedbackController.swift */; };
 		3464125C4F676D7AFCB65522 /* FeedbackProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86EE284E0E403981D2CDFC8C /* FeedbackProviding.swift */; };
 		3DDCA7EC8034F697E6328C16 /* questions_ko.json in Resources */ = {isa = PBXBuildFile; fileRef = 1B567F02A5A407089980AA1B /* questions_ko.json */; };
+		3E9A4ED6BEBAD59487247564 /* StretchTutorialAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65DB3758696E6179E0D7C5A6 /* StretchTutorialAnimationView.swift */; };
 		3EC417489870EAB9297D6342 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECE39C096412869995185817 /* Theme.swift */; };
 		3F776990A6C3778CA5B7BABF /* GazeTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88EEB4B09FDE76EB3FF173E0 /* GazeTypes.swift */; };
 		3FF93E371A931DB6DA44119B /* EyeTrackingProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E22D28AE2DD5C3C13D29F84 /* EyeTrackingProviding.swift */; };
@@ -27,12 +28,16 @@
 		41B9F51CB44DB2F35768D265 /* UnsupportedDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E883CF88A617D70594C77B7D /* UnsupportedDeviceView.swift */; };
 		444497A83279AB9D5397DB70 /* CameraPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D3CFB5C2067B3249FA4E63D /* CameraPermissionManager.swift */; };
 		487CA989C071FACB8E716010 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = E06D5FF899D409307FDF463B /* InfoPlist.strings */; };
+		4903B898474EF2125ADF0CD7 /* ExerciseModeSelectorCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1BF8083F10D519D6E5CFDFA /* ExerciseModeSelectorCard.swift */; };
 		4D165D69D44BE51EF2EE9435 /* GameSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17D0CF96D6FB1C441BEAFD81 /* GameSettings.swift */; };
 		53D1B80E3B7426CAC944A37F /* questions_it.json in Resources */ = {isa = PBXBuildFile; fileRef = BB2D5A2BAF0F34BE0CE59037 /* questions_it.json */; };
 		54DBE89C31F5A0435A0A37EC /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E50D23A2AEAB512858E8E5 /* SessionSummaryView.swift */; };
+		59A910E8A8858462C0452264 /* QuestionBankQualityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BB956EBF5D95FCF3933AF1 /* QuestionBankQualityTests.swift */; };
 		5BC14DD83F3DD474DE70CB02 /* BreakReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CF01C56410EF6CDDA9655D /* BreakReminderService.swift */; };
+		69D48AFBAD5DE9972EFD48CB /* ExerciseMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001E0DBE3237622157ABECC6 /* ExerciseMode.swift */; };
 		77E7F4109DC32B22C2DE20BD /* EyeTrainerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BD62497CB97C3CBF195768 /* EyeTrainerApp.swift */; };
 		79E9AD9D4B05EDADAD8AC9B0 /* questions_fr.json in Resources */ = {isa = PBXBuildFile; fileRef = 396E73A5FCF805F470D5D541 /* questions_fr.json */; };
+		7C3377E2A005898441FC13AB /* StretchFeaturesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA732FD39B5638BFB220DF03 /* StretchFeaturesTests.swift */; };
 		7F66A79EBF3249AC4442517F /* questions_ar.json in Resources */ = {isa = PBXBuildFile; fileRef = 4C22FE60333D462086E6B6AD /* questions_ar.json */; };
 		8C4B1B9F9EA13FE3A6EBA72D /* questions_sk.json in Resources */ = {isa = PBXBuildFile; fileRef = 7B58288D1297C1734074202E /* questions_sk.json */; };
 		8E684F876B2AC5D593045485 /* MockEyeTrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7DF65A0F006A3EAA31205C /* MockEyeTrackingService.swift */; };
@@ -57,7 +62,9 @@
 		E83985221A517E6B5883921F /* questions_ja.json in Resources */ = {isa = PBXBuildFile; fileRef = 0F03CE129B68C3C0D28CB33B /* questions_ja.json */; };
 		E869F5CE5BE417E8D9777FB5 /* GazeSignalProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55EBD1543DFB1F16255E892B /* GazeSignalProcessor.swift */; };
 		F07E74C2C1DC9534906E4DFA /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54263E8148FD44BCA7AB0097 /* AppLanguage.swift */; };
+		F172616909D3466BDED8BE1C /* StretchHUDViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA1DFC31DF1332993A110B4 /* StretchHUDViews.swift */; };
 		F20D3C4B862C6EE93CD733C8 /* GazeTutorialAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93551828EF61AFB2669D1755 /* GazeTutorialAnimationView.swift */; };
+		F8840CA1FE3F5AF54C88DD4D /* StretchSignalEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B5D126E2A749D874DBFB46 /* StretchSignalEvaluator.swift */; };
 		F9D5C33FB6AECC5CDFC15A86 /* CalibrationProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFE5A1E6F596689BC21D78C /* CalibrationProfile.swift */; };
 		FC119296870ECB8C2E033263 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D06675BC0D587AAD1474BB /* GameEngine.swift */; };
 		FDAAF4F000BEFE1A5C5D0AFF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8351C96DED743436B0155120 /* HomeView.swift */; };
@@ -75,6 +82,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		001E0DBE3237622157ABECC6 /* ExerciseMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseMode.swift; sourceTree = "<group>"; };
 		01D70A672F870973767E2BA5 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		0F03CE129B68C3C0D28CB33B /* questions_ja.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_ja.json; sourceTree = "<group>"; };
 		0F7FE0111972680BDD237AED /* GamePlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamePlayView.swift; sourceTree = "<group>"; };
@@ -90,6 +98,7 @@
 		41187FD1D31C0CBD72E87A1F /* QuizQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizQuestion.swift; sourceTree = "<group>"; };
 		42D06675BC0D587AAD1474BB /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
 		48BD62497CB97C3CBF195768 /* EyeTrainerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeTrainerApp.swift; sourceTree = "<group>"; };
+		49BB956EBF5D95FCF3933AF1 /* QuestionBankQualityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBankQualityTests.swift; sourceTree = "<group>"; };
 		4C22FE60333D462086E6B6AD /* questions_ar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_ar.json; sourceTree = "<group>"; };
 		5069590F421E3E8F2B8DF5C4 /* V1FeaturesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = V1FeaturesTests.swift; sourceTree = "<group>"; };
 		516785788DF24D0BE00F0160 /* questions_zh-Hans.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "questions_zh-Hans.json"; sourceTree = "<group>"; };
@@ -97,8 +106,10 @@
 		55EBD1543DFB1F16255E892B /* GazeSignalProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GazeSignalProcessor.swift; sourceTree = "<group>"; };
 		5E22D28AE2DD5C3C13D29F84 /* EyeTrackingProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeTrackingProviding.swift; sourceTree = "<group>"; };
 		612741ECCD08A4CCD4C03AB1 /* questions_pt.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_pt.json; sourceTree = "<group>"; };
+		63B5D126E2A749D874DBFB46 /* StretchSignalEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StretchSignalEvaluator.swift; sourceTree = "<group>"; };
 		6466B6007D6FEA51157F9E4E /* questions_de.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_de.json; sourceTree = "<group>"; };
 		654D2B83F819B7E9C81AB878 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		65DB3758696E6179E0D7C5A6 /* StretchTutorialAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StretchTutorialAnimationView.swift; sourceTree = "<group>"; };
 		691A3F0F8CADFF58FE37C84F /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		6952B0F247AEFF964E18DEDF /* QuizCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizCategory.swift; sourceTree = "<group>"; };
 		6BD6A91465EE4B46037A031C /* GazeSide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GazeSide.swift; sourceTree = "<group>"; };
@@ -123,6 +134,7 @@
 		A5CFC089C7822742E7629119 /* StoreProductSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreProductSheet.swift; sourceTree = "<group>"; };
 		AAFE5A1E6F596689BC21D78C /* CalibrationProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationProfile.swift; sourceTree = "<group>"; };
 		AC8D1F1F9037528D86979C06 /* ZenAudioSynthesizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZenAudioSynthesizer.swift; sourceTree = "<group>"; };
+		B1BF8083F10D519D6E5CFDFA /* ExerciseModeSelectorCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseModeSelectorCard.swift; sourceTree = "<group>"; };
 		B203980899987592B66CD719 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		B2F6602849FC55FEB31A42A9 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
 		B4465447AA712F0530391A95 /* ILoveReadPromoCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ILoveReadPromoCard.swift; sourceTree = "<group>"; };
@@ -139,10 +151,12 @@
 		E75B696009C9B0059EA22542 /* questions_pl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_pl.json; sourceTree = "<group>"; };
 		E77B232A32F387C4A719419F /* CalibrationCollector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationCollector.swift; sourceTree = "<group>"; };
 		E883CF88A617D70594C77B7D /* UnsupportedDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnsupportedDeviceView.swift; sourceTree = "<group>"; };
+		EA732FD39B5638BFB220DF03 /* StretchFeaturesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StretchFeaturesTests.swift; sourceTree = "<group>"; };
 		ECE39C096412869995185817 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		EEDD5F8D647B7174020E8CB2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F0E50D23A2AEAB512858E8E5 /* SessionSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSummaryView.swift; sourceTree = "<group>"; };
 		F97C91C93383FA17795AFFF5 /* ARKitEyeTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARKitEyeTrackingService.swift; sourceTree = "<group>"; };
+		FCA1DFC31DF1332993A110B4 /* StretchHUDViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StretchHUDViews.swift; sourceTree = "<group>"; };
 		FE7DF65A0F006A3EAA31205C /* MockEyeTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockEyeTrackingService.swift; sourceTree = "<group>"; };
 		FEDF02D3C310B51557E2D2CC /* HapticFeedbackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticFeedbackService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -170,6 +184,7 @@
 		2B4639B48CB53DA648E5A7DE /* Domain */ = {
 			isa = PBXGroup;
 			children = (
+				001E0DBE3237622157ABECC6 /* ExerciseMode.swift */,
 				42D06675BC0D587AAD1474BB /* GameEngine.swift */,
 				17D0CF96D6FB1C441BEAFD81 /* GameSettings.swift */,
 				654D2B83F819B7E9C81AB878 /* GameState.swift */,
@@ -203,10 +218,13 @@
 		490D3E01A5638D52386F7573 /* Components */ = {
 			isa = PBXGroup;
 			children = (
+				B1BF8083F10D519D6E5CFDFA /* ExerciseModeSelectorCard.swift */,
 				93551828EF61AFB2669D1755 /* GazeTutorialAnimationView.swift */,
 				B4465447AA712F0530391A95 /* ILoveReadPromoCard.swift */,
 				32F80CBFEB44AFB1BB3BCDEB /* PrivacyPolicySheetView.swift */,
 				A5CFC089C7822742E7629119 /* StoreProductSheet.swift */,
+				FCA1DFC31DF1332993A110B4 /* StretchHUDViews.swift */,
+				65DB3758696E6179E0D7C5A6 /* StretchTutorialAnimationView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -241,6 +259,7 @@
 				55EBD1543DFB1F16255E892B /* GazeSignalProcessor.swift */,
 				88EEB4B09FDE76EB3FF173E0 /* GazeTypes.swift */,
 				FE7DF65A0F006A3EAA31205C /* MockEyeTrackingService.swift */,
+				63B5D126E2A749D874DBFB46 /* StretchSignalEvaluator.swift */,
 			);
 			path = Tracking;
 			sourceTree = "<group>";
@@ -290,6 +309,8 @@
 				6C26AC9D3D4C694EA2DFC759 /* CalibrationCollectorTests.swift */,
 				D25908D9D251EA4BA29C312B /* GameEngineTests.swift */,
 				9C1C3B8CE1246D5CADB4296F /* GazeSignalProcessorTests.swift */,
+				49BB956EBF5D95FCF3933AF1 /* QuestionBankQualityTests.swift */,
+				EA732FD39B5638BFB220DF03 /* StretchFeaturesTests.swift */,
 				5069590F421E3E8F2B8DF5C4 /* V1FeaturesTests.swift */,
 			);
 			path = EyeTrainerTests;
@@ -434,6 +455,8 @@
 				9A91668C03A75FB2358C2BC1 /* CalibrationCollector.swift in Sources */,
 				F9D5C33FB6AECC5CDFC15A86 /* CalibrationProfile.swift in Sources */,
 				444497A83279AB9D5397DB70 /* CameraPermissionManager.swift in Sources */,
+				69D48AFBAD5DE9972EFD48CB /* ExerciseMode.swift in Sources */,
+				4903B898474EF2125ADF0CD7 /* ExerciseModeSelectorCard.swift in Sources */,
 				3FF93E371A931DB6DA44119B /* EyeTrackingProviding.swift in Sources */,
 				77E7F4109DC32B22C2DE20BD /* EyeTrainerApp.swift in Sources */,
 				2F91C1B80B9EEEA4613F4CC5 /* FeedbackController.swift in Sources */,
@@ -460,6 +483,9 @@
 				54DBE89C31F5A0435A0A37EC /* SessionSummaryView.swift in Sources */,
 				10F0069CB2C3CF6D0DC128C9 /* SettingsView.swift in Sources */,
 				9B91D7D102641EEBA2DAC4A0 /* StoreProductSheet.swift in Sources */,
+				F172616909D3466BDED8BE1C /* StretchHUDViews.swift in Sources */,
+				F8840CA1FE3F5AF54C88DD4D /* StretchSignalEvaluator.swift in Sources */,
+				3E9A4ED6BEBAD59487247564 /* StretchTutorialAnimationView.swift in Sources */,
 				3EC417489870EAB9297D6342 /* Theme.swift in Sources */,
 				41B9F51CB44DB2F35768D265 /* UnsupportedDeviceView.swift in Sources */,
 				E531BBD7C8B4D76DE9F17516 /* ZenAudioSynthesizer.swift in Sources */,
@@ -473,6 +499,8 @@
 				067D0017C8D35BE457038DA2 /* CalibrationCollectorTests.swift in Sources */,
 				CD99A0A9753954DD45604A04 /* GameEngineTests.swift in Sources */,
 				DF6A404205F355CAA15778BC /* GazeSignalProcessorTests.swift in Sources */,
+				59A910E8A8858462C0452264 /* QuestionBankQualityTests.swift in Sources */,
+				7C3377E2A005898441FC13AB /* StretchFeaturesTests.swift in Sources */,
 				0A4325BB4113D7A103234930 /* V1FeaturesTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -545,7 +573,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -565,7 +593,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -647,7 +675,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -661,7 +689,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -683,7 +711,7 @@
 				DEVELOPMENT_TEAM = NS3ZDT6FLR;
 				INFOPLIST_FILE = EyeTrainer/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = iLoveEyes;
-				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze during your eye break. 100% processed on-device — no video or images are ever stored or sent.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -707,7 +735,7 @@
 				DEVELOPMENT_TEAM = NS3ZDT6FLR;
 				INFOPLIST_FILE = EyeTrainer/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = iLoveEyes;
-				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze during your eye break. 100% processed on-device — no video or images are ever stored or sent.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

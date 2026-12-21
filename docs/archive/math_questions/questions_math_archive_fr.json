@@ -1,0 +1,8678 @@
+[
+  {
+    "id": 28,
+    "text": "27 + 22 est-il égal à 51 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "27 + 22 = 49"
+  },
+  {
+    "id": 30,
+    "text": "52 − 14 est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "52 − 14 = 38"
+  },
+  {
+    "id": 40,
+    "text": "21 + 16 est-il égal à 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "21 + 16 = 37"
+  },
+  {
+    "id": 53,
+    "text": "13 + 17 est-il égal à 30 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 59,
+    "text": "36 − 14 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 63,
+    "text": "26 + 21 est-il égal à 47 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 71,
+    "text": "29 − 12 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 72,
+    "text": "48 − 10 est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "48 − 10 = 38"
+  },
+  {
+    "id": 73,
+    "text": "25 + 15 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 75,
+    "text": "18 + 12 est-il égal à 30 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 76,
+    "text": "20 + 11 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "20 + 11 = 31"
+  },
+  {
+    "id": 85,
+    "text": "23 + 14 est-il égal à 37 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 86,
+    "text": "26 + 10 est-il égal à 35 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "26 + 10 = 36"
+  },
+  {
+    "id": 90,
+    "text": "28 + 20 est-il égal à 46 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 + 20 = 48"
+  },
+  {
+    "id": 91,
+    "text": "38 − 15 est-il égal à 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 95,
+    "text": "52 − 16 est-il égal à 36 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 97,
+    "text": "50 % de 200 font-ils 100 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 98,
+    "text": "50 − 13 est-il égal à 35 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "50 − 13 = 37"
+  },
+  {
+    "id": 106,
+    "text": "29 + 20 est-il égal à 46 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "29 + 20 = 49"
+  },
+  {
+    "id": 115,
+    "text": "16 + 17 est-il égal à 33 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 116,
+    "text": "53 − 17 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "53 − 17 = 36"
+  },
+  {
+    "id": 123,
+    "text": "29 + 19 est-il égal à 48 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 124,
+    "text": "28 − 12 est-il égal à 13 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 − 12 = 16"
+  },
+  {
+    "id": 125,
+    "text": "13 + 21 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 126,
+    "text": "28 − 15 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 − 15 = 13"
+  },
+  {
+    "id": 130,
+    "text": "16 + 10 est-il égal à 25 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "16 + 10 = 26"
+  },
+  {
+    "id": 133,
+    "text": "19 + 13 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 138,
+    "text": "27 + 12 est-il égal à 37 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "27 + 12 = 39"
+  },
+  {
+    "id": 141,
+    "text": "26 + 18 est-il égal à 44 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 148,
+    "text": "28 + 10 est-il égal à 41 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 + 10 = 38"
+  },
+  {
+    "id": 152,
+    "text": "50 % de 400 font-ils 205 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "50% × 400 = 200"
+  },
+  {
+    "id": 157,
+    "text": "39 − 10 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 158,
+    "text": "12 + 20 est-il égal à 34 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "12 + 20 = 32"
+  },
+  {
+    "id": 160,
+    "text": "41 − 12 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "41 − 12 = 29"
+  },
+  {
+    "id": 161,
+    "text": "29 + 18 est-il égal à 47 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 166,
+    "text": "31 − 11 est-il égal à 22 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "31 − 11 = 20"
+  },
+  {
+    "id": 185,
+    "text": "26 + 12 est-il égal à 38 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 186,
+    "text": "33 − 16 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "33 − 16 = 17"
+  },
+  {
+    "id": 187,
+    "text": "18 + 24 est-il égal à 42 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 189,
+    "text": "46 − 14 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 190,
+    "text": "33 − 13 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "33 − 13 = 20"
+  },
+  {
+    "id": 194,
+    "text": "32 − 19 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "32 − 19 = 13"
+  },
+  {
+    "id": 195,
+    "text": "54 − 17 est-il égal à 37 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 196,
+    "text": "14 + 24 est-il égal à 37 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "14 + 24 = 38"
+  },
+  {
+    "id": 197,
+    "text": "47 − 12 est-il égal à 35 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 208,
+    "text": "39 − 13 est-il égal à 24 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "39 − 13 = 26"
+  },
+  {
+    "id": 212,
+    "text": "28 + 13 est-il égal à 39 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 + 13 = 41"
+  },
+  {
+    "id": 218,
+    "text": "25 + 10 est-il égal à 34 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "25 + 10 = 35"
+  },
+  {
+    "id": 221,
+    "text": "47 − 11 est-il égal à 36 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 223,
+    "text": "11 + 18 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 233,
+    "text": "16 + 22 est-il égal à 38 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 236,
+    "text": "54 − 12 est-il égal à 45 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "54 − 12 = 42"
+  },
+  {
+    "id": 240,
+    "text": "31 − 14 est-il égal à 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "31 − 14 = 17"
+  },
+  {
+    "id": 245,
+    "text": "27 − 12 est-il égal à 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 247,
+    "text": "46 − 19 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 251,
+    "text": "19 − 6 est-il égal à 13 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 253,
+    "text": "10 + 7 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 255,
+    "text": "19 + 18 est-il égal à 37 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 256,
+    "text": "27 + 13 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "27 + 13 = 40"
+  },
+  {
+    "id": 261,
+    "text": "25 % de 200 font-ils 50 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 262,
+    "text": "38 − 18 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "38 − 18 = 20"
+  },
+  {
+    "id": 263,
+    "text": "30 − 14 est-il égal à 16 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 271,
+    "text": "29 + 24 est-il égal à 53 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 276,
+    "text": "30 − 15 est-il égal à 14 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "30 − 15 = 15"
+  },
+  {
+    "id": 279,
+    "text": "18 + 4 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 281,
+    "text": "17 − 11 est-il égal à 6 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 285,
+    "text": "15 + 8 est-il égal à 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 295,
+    "text": "53 − 8 est-il égal à 45 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 297,
+    "text": "10 + 24 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 298,
+    "text": "49 − 13 est-il égal à 37 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "49 − 13 = 36"
+  },
+  {
+    "id": 299,
+    "text": "30 − 5 est-il égal à 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 305,
+    "text": "18 + 22 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 308,
+    "text": "49 − 16 est-il égal à 35 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "49 − 16 = 33"
+  },
+  {
+    "id": 313,
+    "text": "23 − 7 est-il égal à 16 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 315,
+    "text": "26 − 4 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 318,
+    "text": "29 + 23 est-il égal à 49 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "29 + 23 = 52"
+  },
+  {
+    "id": 321,
+    "text": "9 + 14 est-il égal à 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 322,
+    "text": "20 + 10 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "20 + 10 = 30"
+  },
+  {
+    "id": 331,
+    "text": "14 + 10 est-il égal à 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 335,
+    "text": "30 − 17 est-il égal à 13 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 336,
+    "text": "18 + 18 est-il égal à 39 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "18 + 18 = 36"
+  },
+  {
+    "id": 337,
+    "text": "34 − 18 est-il égal à 16 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 338,
+    "text": "38 − 7 est-il égal à 34 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "38 − 7 = 31"
+  },
+  {
+    "id": 343,
+    "text": "21 + 14 est-il égal à 35 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 344,
+    "text": "10 + 8 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "10 + 8 = 18"
+  },
+  {
+    "id": 345,
+    "text": "49 − 10 est-il égal à 39 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 347,
+    "text": "15 + 19 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 348,
+    "text": "54 − 4 est-il égal à 53 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "54 − 4 = 50"
+  },
+  {
+    "id": 350,
+    "text": "9 + 12 est-il égal à 23 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "9 + 12 = 21"
+  },
+  {
+    "id": 360,
+    "text": "44 − 18 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "44 − 18 = 26"
+  },
+  {
+    "id": 362,
+    "text": "12 + 16 est-il égal à 30 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "12 + 16 = 28"
+  },
+  {
+    "id": 365,
+    "text": "18 + 15 est-il égal à 33 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 366,
+    "text": "8 + 21 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "8 + 21 = 29"
+  },
+  {
+    "id": 367,
+    "text": "15 + 5 est-il égal à 20 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 368,
+    "text": "15 + 23 est-il égal à 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "15 + 23 = 38"
+  },
+  {
+    "id": 371,
+    "text": "45 − 6 est-il égal à 39 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 373,
+    "text": "34 − 12 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 377,
+    "text": "37 − 16 est-il égal à 21 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 380,
+    "text": "25 % de 400 font-ils 110 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "25% × 400 = 100"
+  },
+  {
+    "id": 381,
+    "text": "7 + 18 est-il égal à 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 383,
+    "text": "49 − 8 est-il égal à 41 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 384,
+    "text": "23 − 11 est-il égal à 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 − 11 = 12"
+  },
+  {
+    "id": 389,
+    "text": "16 + 5 est-il égal à 21 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 392,
+    "text": "23 − 3 est-il égal à 19 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 − 3 = 20"
+  },
+  {
+    "id": 395,
+    "text": "33 − 4 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 398,
+    "text": "12 + 8 est-il égal à 22 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "12 + 8 = 20"
+  },
+  {
+    "id": 402,
+    "text": "23 + 20 est-il égal à 41 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 + 20 = 43"
+  },
+  {
+    "id": 405,
+    "text": "5 + 12 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 406,
+    "text": "48 ÷ 6 est-il égal à 10 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "48 ÷ 6 = 8"
+  },
+  {
+    "id": 408,
+    "text": "19 + 21 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "19 + 21 = 40"
+  },
+  {
+    "id": 409,
+    "text": "11 + 9 est-il égal à 20 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 410,
+    "text": "21 + 4 est-il égal à 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "21 + 4 = 25"
+  },
+  {
+    "id": 411,
+    "text": "32 − 18 est-il égal à 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 412,
+    "text": "17 + 24 est-il égal à 43 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "17 + 24 = 41"
+  },
+  {
+    "id": 413,
+    "text": "28 + 12 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 415,
+    "text": "21 + 19 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 417,
+    "text": "54 − 19 est-il égal à 35 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 420,
+    "text": "6 + 24 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "6 + 24 = 30"
+  },
+  {
+    "id": 421,
+    "text": "32 − 14 est-il égal à 18 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 422,
+    "text": "6 + 21 est-il égal à 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "6 + 21 = 27"
+  },
+  {
+    "id": 423,
+    "text": "18 − 13 est-il égal à 5 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 426,
+    "text": "25 − 3 est-il égal à 19 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "25 − 3 = 22"
+  },
+  {
+    "id": 428,
+    "text": "50 − 4 est-il égal à 47 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "50 − 4 = 46"
+  },
+  {
+    "id": 430,
+    "text": "22 + 8 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "22 + 8 = 30"
+  },
+  {
+    "id": 434,
+    "text": "24 + 5 est-il égal à 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 + 5 = 29"
+  },
+  {
+    "id": 435,
+    "text": "27 + 7 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 438,
+    "text": "42 − 4 est-il égal à 37 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "42 − 4 = 38"
+  },
+  {
+    "id": 440,
+    "text": "31 − 10 est-il égal à 22 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "31 − 10 = 21"
+  },
+  {
+    "id": 444,
+    "text": "22 + 15 est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "22 + 15 = 37"
+  },
+  {
+    "id": 448,
+    "text": "22 − 17 est-il égal à 3 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "22 − 17 = 5"
+  },
+  {
+    "id": 455,
+    "text": "26 + 17 est-il égal à 43 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 457,
+    "text": "29 − 7 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 460,
+    "text": "17 + 12 est-il égal à 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "17 + 12 = 29"
+  },
+  {
+    "id": 464,
+    "text": "10 + 21 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "10 + 21 = 31"
+  },
+  {
+    "id": 467,
+    "text": "17 + 9 est-il égal à 26 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 469,
+    "text": "14 + 12 est-il égal à 26 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 470,
+    "text": "14 + 22 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "14 + 22 = 36"
+  },
+  {
+    "id": 473,
+    "text": "25 + 4 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 474,
+    "text": "36 ÷ 4 est-il égal à 10 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "36 ÷ 4 = 9"
+  },
+  {
+    "id": 475,
+    "text": "9 + 17 est-il égal à 26 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 478,
+    "text": "51 − 5 est-il égal à 49 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "51 − 5 = 46"
+  },
+  {
+    "id": 479,
+    "text": "52 − 10 est-il égal à 42 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 480,
+    "text": "24 + 21 est-il égal à 47 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 + 21 = 45"
+  },
+  {
+    "id": 483,
+    "text": "11 + 16 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 484,
+    "text": "24 + 8 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 + 8 = 32"
+  },
+  {
+    "id": 485,
+    "text": "27 − 5 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 486,
+    "text": "17 − 10 est-il égal à 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "17 − 10 = 7"
+  },
+  {
+    "id": 488,
+    "text": "7 + 10 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "7 + 10 = 17"
+  },
+  {
+    "id": 491,
+    "text": "54 − 8 est-il égal à 46 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 492,
+    "text": "47 − 9 est-il égal à 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "47 − 9 = 38"
+  },
+  {
+    "id": 494,
+    "text": "17 − 8 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "17 − 8 = 9"
+  },
+  {
+    "id": 495,
+    "text": "14 + 8 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 496,
+    "text": "24 + 9 est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 + 9 = 33"
+  },
+  {
+    "id": 500,
+    "text": "46 − 10 est-il égal à 35 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "46 − 10 = 36"
+  },
+  {
+    "id": 503,
+    "text": "10 + 19 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 504,
+    "text": "23 + 5 est-il égal à 27 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 + 5 = 28"
+  },
+  {
+    "id": 508,
+    "text": "20 − 5 est-il égal à 13 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "20 − 5 = 15"
+  },
+  {
+    "id": 509,
+    "text": "32 − 10 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 512,
+    "text": "26 − 10 est-il égal à 18 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "26 − 10 = 16"
+  },
+  {
+    "id": 515,
+    "text": "27 + 6 est-il égal à 33 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 516,
+    "text": "24 + 10 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 + 10 = 34"
+  },
+  {
+    "id": 517,
+    "text": "25 + 9 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 518,
+    "text": "44 − 15 est-il égal à 32 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "44 − 15 = 29"
+  },
+  {
+    "id": 520,
+    "text": "6 + 14 est-il égal à 19 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "6 + 14 = 20"
+  },
+  {
+    "id": 522,
+    "text": "22 − 11 est-il égal à 10 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "22 − 11 = 11"
+  },
+  {
+    "id": 523,
+    "text": "44 − 13 est-il égal à 31 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 524,
+    "text": "39 − 12 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "39 − 12 = 27"
+  },
+  {
+    "id": 528,
+    "text": "25 + 23 est-il égal à 51 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "25 + 23 = 48"
+  },
+  {
+    "id": 530,
+    "text": "24 − 7 est-il égal à 19 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 − 7 = 17"
+  },
+  {
+    "id": 532,
+    "text": "25 − 17 est-il égal à 6 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "25 − 17 = 8"
+  },
+  {
+    "id": 536,
+    "text": "36 − 6 est-il égal à 32 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "36 − 6 = 30"
+  },
+  {
+    "id": 537,
+    "text": "43 − 14 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 540,
+    "text": "20 − 18 est-il égal à 4 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "20 − 18 = 2"
+  },
+  {
+    "id": 542,
+    "text": "25 + 11 est-il égal à 39 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "25 + 11 = 36"
+  },
+  {
+    "id": 543,
+    "text": "10 + 11 est-il égal à 21 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 544,
+    "text": "48 − 14 est-il égal à 33 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "48 − 14 = 34"
+  },
+  {
+    "id": 547,
+    "text": "28 − 4 est-il égal à 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 548,
+    "text": "37 − 14 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "37 − 14 = 23"
+  },
+  {
+    "id": 550,
+    "text": "18 + 20 est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "18 + 20 = 38"
+  },
+  {
+    "id": 552,
+    "text": "28 + 7 est-il égal à 32 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 + 7 = 35"
+  },
+  {
+    "id": 553,
+    "text": "18 + 7 est-il égal à 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 555,
+    "text": "47 − 7 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 561,
+    "text": "14 + 9 est-il égal à 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 563,
+    "text": "14 + 13 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 567,
+    "text": "54 − 13 est-il égal à 41 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 568,
+    "text": "47 − 19 est-il égal à 30 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "47 − 19 = 28"
+  },
+  {
+    "id": 569,
+    "text": "21 + 5 est-il égal à 26 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 579,
+    "text": "44 − 10 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 582,
+    "text": "20 + 18 est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "20 + 18 = 38"
+  },
+  {
+    "id": 588,
+    "text": "27 + 15 est-il égal à 43 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "27 + 15 = 42"
+  },
+  {
+    "id": 589,
+    "text": "22 − 15 est-il égal à 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 590,
+    "text": "19 − 12 est-il égal à 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "19 − 12 = 7"
+  },
+  {
+    "id": 591,
+    "text": "26 − 18 est-il égal à 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 594,
+    "text": "13 + 5 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "13 + 5 = 18"
+  },
+  {
+    "id": 598,
+    "text": "38 − 8 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "38 − 8 = 30"
+  },
+  {
+    "id": 603,
+    "text": "5 + 23 est-il égal à 28 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 605,
+    "text": "21 + 23 est-il égal à 44 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 608,
+    "text": "12 + 21 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "12 + 21 = 33"
+  },
+  {
+    "id": 609,
+    "text": "12 + 10 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 610,
+    "text": "18 − 15 est-il égal à 4 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "18 − 15 = 3"
+  },
+  {
+    "id": 611,
+    "text": "24 − 17 est-il égal à 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 613,
+    "text": "10 + 23 est-il égal à 33 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 614,
+    "text": "27 + 8 est-il égal à 32 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "27 + 8 = 35"
+  },
+  {
+    "id": 617,
+    "text": "35 − 18 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 624,
+    "text": "15 + 20 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "15 + 20 = 35"
+  },
+  {
+    "id": 625,
+    "text": "21 + 9 est-il égal à 30 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 627,
+    "text": "15 + 12 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 628,
+    "text": "21 − 5 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "21 − 5 = 16"
+  },
+  {
+    "id": 629,
+    "text": "29 + 4 est-il égal à 33 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 632,
+    "text": "26 − 7 est-il égal à 22 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "26 − 7 = 19"
+  },
+  {
+    "id": 633,
+    "text": "6 + 17 est-il égal à 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 637,
+    "text": "20 − 9 est-il égal à 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 639,
+    "text": "6 + 19 est-il égal à 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 640,
+    "text": "34 − 7 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "34 − 7 = 27"
+  },
+  {
+    "id": 642,
+    "text": "28 + 6 est-il égal à 33 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "28 + 6 = 34"
+  },
+  {
+    "id": 643,
+    "text": "19 − 5 est-il égal à 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 644,
+    "text": "29 − 8 est-il égal à 23 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "29 − 8 = 21"
+  },
+  {
+    "id": 652,
+    "text": "17 + 4 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "17 + 4 = 21"
+  },
+  {
+    "id": 653,
+    "text": "40 − 16 est-il égal à 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 654,
+    "text": "45 − 3 est-il égal à 45 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "45 − 3 = 42"
+  },
+  {
+    "id": 656,
+    "text": "23 + 22 est-il égal à 47 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 + 22 = 45"
+  },
+  {
+    "id": 659,
+    "text": "5 + 22 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 660,
+    "text": "23 + 19 est-il égal à 44 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 + 19 = 42"
+  },
+  {
+    "id": 661,
+    "text": "34 − 9 est-il égal à 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 663,
+    "text": "40 − 14 est-il égal à 26 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 666,
+    "text": "15 + 17 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "15 + 17 = 32"
+  },
+  {
+    "id": 670,
+    "text": "23 + 16 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "23 + 16 = 39"
+  },
+  {
+    "id": 671,
+    "text": "11 + 13 est-il égal à 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 672,
+    "text": "47 − 15 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "47 − 15 = 32"
+  },
+  {
+    "id": 673,
+    "text": "40 − 19 est-il égal à 21 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 674,
+    "text": "13 + 4 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "13 + 4 = 17"
+  },
+  {
+    "id": 675,
+    "text": "53 − 18 est-il égal à 35 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 678,
+    "text": "38 − 13 est-il égal à 24 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "38 − 13 = 25"
+  },
+  {
+    "id": 679,
+    "text": "45 − 15 est-il égal à 30 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 683,
+    "text": "7 + 13 est-il égal à 20 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 684,
+    "text": "46 − 5 est-il égal à 42 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "46 − 5 = 41"
+  },
+  {
+    "id": 687,
+    "text": "28 + 11 est-il égal à 39 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 690,
+    "text": "24 + 13 est-il égal à 34 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "24 + 13 = 37"
+  },
+  {
+    "id": 695,
+    "text": "38 − 6 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 696,
+    "text": "27 + 19 est-il égal à 44 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "27 + 19 = 46"
+  },
+  {
+    "id": 697,
+    "text": "40 − 8 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 1
+  },
+  {
+    "id": 700,
+    "text": "18 + 5 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 1,
+    "explanation": "18 + 5 = 23"
+  },
+  {
+    "id": 724,
+    "text": "105 ÷ 5 est-il égal à 23 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "105 ÷ 5 = 21"
+  },
+  {
+    "id": 726,
+    "text": "96 − 44 est-il égal à 54 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "96 − 44 = 52"
+  },
+  {
+    "id": 728,
+    "text": "98 − 47 est-il égal à 41 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "98 − 47 = 51"
+  },
+  {
+    "id": 730,
+    "text": "16 × 4 est-il égal à 72 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "16 × 4 = 64"
+  },
+  {
+    "id": 734,
+    "text": "51 + 17 est-il égal à 78 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "51 + 17 = 68"
+  },
+  {
+    "id": 740,
+    "text": "176 ÷ 11 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "176 ÷ 11 = 16"
+  },
+  {
+    "id": 741,
+    "text": "16 × 7 est-il égal à 112 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 743,
+    "text": "53 + 59 est-il égal à 112 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 744,
+    "text": "92 − 23 est-il égal à 67 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "92 − 23 = 69"
+  },
+  {
+    "id": 745,
+    "text": "108 − 71 est-il égal à 37 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 746,
+    "text": "118 − 29 est-il égal à 99 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "118 − 29 = 89"
+  },
+  {
+    "id": 747,
+    "text": "100 − 23 est-il égal à 77 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 750,
+    "text": "112 − 35 est-il égal à 79 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "112 − 35 = 77"
+  },
+  {
+    "id": 751,
+    "text": "39 + 59 est-il égal à 98 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 752,
+    "text": "30 % de 300 font-ils 85 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "30% × 300 = 90"
+  },
+  {
+    "id": 755,
+    "text": "76 − 20 est-il égal à 56 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 757,
+    "text": "44 ÷ 4 est-il égal à 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 758,
+    "text": "74 − 38 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "74 − 38 = 36"
+  },
+  {
+    "id": 760,
+    "text": "32 ÷ 4 est-il égal à 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "32 ÷ 4 = 8"
+  },
+  {
+    "id": 762,
+    "text": "112 − 29 est-il égal à 73 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "112 − 29 = 83"
+  },
+  {
+    "id": 763,
+    "text": "89 + 23 est-il égal à 112 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 764,
+    "text": "55 + 23 est-il égal à 88 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "55 + 23 = 78"
+  },
+  {
+    "id": 765,
+    "text": "48 ÷ 6 est-il égal à 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 766,
+    "text": "53 + 53 est-il égal à 116 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "53 + 53 = 106"
+  },
+  {
+    "id": 767,
+    "text": "85 + 71 est-il égal à 156 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 768,
+    "text": "71 + 17 est-il égal à 98 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "71 + 17 = 88"
+  },
+  {
+    "id": 769,
+    "text": "116 − 65 est-il égal à 51 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 770,
+    "text": "87 − 55 est-il égal à 22 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "87 − 55 = 32"
+  },
+  {
+    "id": 771,
+    "text": "60 % de 60 font-ils 36 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 772,
+    "text": "63 + 17 est-il égal à 70 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "63 + 17 = 80"
+  },
+  {
+    "id": 773,
+    "text": "200 ÷ 10 est-il égal à 20 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 774,
+    "text": "98 − 41 est-il égal à 59 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "98 − 41 = 57"
+  },
+  {
+    "id": 775,
+    "text": "17 × 7 est-il égal à 119 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 777,
+    "text": "93 + 68 est-il égal à 161 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 778,
+    "text": "53 + 26 est-il égal à 69 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "53 + 26 = 79"
+  },
+  {
+    "id": 780,
+    "text": "74 − 35 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "74 − 35 = 39"
+  },
+  {
+    "id": 782,
+    "text": "81 − 43 est-il égal à 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "81 − 43 = 38"
+  },
+  {
+    "id": 783,
+    "text": "93 + 38 est-il égal à 131 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 784,
+    "text": "65 + 29 est-il égal à 96 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "65 + 29 = 94"
+  },
+  {
+    "id": 785,
+    "text": "49 + 17 est-il égal à 66 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 789,
+    "text": "90 − 47 est-il égal à 43 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 791,
+    "text": "88 − 53 est-il égal à 35 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 794,
+    "text": "99 ÷ 11 est-il égal à 10 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "99 ÷ 11 = 9"
+  },
+  {
+    "id": 795,
+    "text": "132 ÷ 12 est-il égal à 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 796,
+    "text": "5 % de 80 font-ils 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "5% × 80 = 4"
+  },
+  {
+    "id": 798,
+    "text": "86 − 56 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "86 − 56 = 30"
+  },
+  {
+    "id": 799,
+    "text": "41 + 26 est-il égal à 67 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 801,
+    "text": "100 − 71 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 802,
+    "text": "69 − 41 est-il égal à 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "69 − 41 = 28"
+  },
+  {
+    "id": 803,
+    "text": "88 − 38 est-il égal à 50 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 804,
+    "text": "59 + 23 est-il égal à 92 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "59 + 23 = 82"
+  },
+  {
+    "id": 805,
+    "text": "43 + 68 est-il égal à 111 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 807,
+    "text": "12 × 8 est-il égal à 96 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 808,
+    "text": "104 − 53 est-il égal à 41 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "104 − 53 = 51"
+  },
+  {
+    "id": 810,
+    "text": "126 ÷ 6 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "126 ÷ 6 = 21"
+  },
+  {
+    "id": 811,
+    "text": "90 − 20 est-il égal à 70 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 812,
+    "text": "19 × 8 est-il égal à 144 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "19 × 8 = 152"
+  },
+  {
+    "id": 813,
+    "text": "74 − 44 est-il égal à 30 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 814,
+    "text": "65 + 68 est-il égal à 131 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "65 + 68 = 133"
+  },
+  {
+    "id": 815,
+    "text": "41 + 41 est-il égal à 82 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 816,
+    "text": "69 + 35 est-il égal à 102 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "69 + 35 = 104"
+  },
+  {
+    "id": 817,
+    "text": "144 ÷ 12 est-il égal à 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 818,
+    "text": "33 + 53 est-il égal à 84 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "33 + 53 = 86"
+  },
+  {
+    "id": 819,
+    "text": "17 × 6 est-il égal à 102 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 820,
+    "text": "102 − 37 est-il égal à 55 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "102 − 37 = 65"
+  },
+  {
+    "id": 821,
+    "text": "87 + 77 est-il égal à 164 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 822,
+    "text": "73 + 71 est-il égal à 142 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "73 + 71 = 144"
+  },
+  {
+    "id": 823,
+    "text": "75 − 33 est-il égal à 42 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 824,
+    "text": "100 ÷ 5 est-il égal à 18 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "100 ÷ 5 = 20"
+  },
+  {
+    "id": 828,
+    "text": "12 × 7 est-il égal à 92 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "12 × 7 = 84"
+  },
+  {
+    "id": 830,
+    "text": "72 − 38 est-il égal à 24 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "72 − 38 = 34"
+  },
+  {
+    "id": 831,
+    "text": "73 + 35 est-il égal à 108 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 832,
+    "text": "112 − 41 est-il égal à 73 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "112 − 41 = 71"
+  },
+  {
+    "id": 833,
+    "text": "16 × 3 est-il égal à 48 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 834,
+    "text": "49 + 50 est-il égal à 89 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "49 + 50 = 99"
+  },
+  {
+    "id": 839,
+    "text": "96 − 45 est-il égal à 51 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 841,
+    "text": "30 % de 40 font-ils 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 842,
+    "text": "60 % de 150 font-ils 85 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "60% × 150 = 90"
+  },
+  {
+    "id": 843,
+    "text": "40 % de 80 font-ils 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 846,
+    "text": "187 ÷ 11 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "187 ÷ 11 = 17"
+  },
+  {
+    "id": 848,
+    "text": "20 × 4 est-il égal à 88 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "20 × 4 = 80"
+  },
+  {
+    "id": 849,
+    "text": "51 + 50 est-il égal à 101 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 850,
+    "text": "71 + 65 est-il égal à 126 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "71 + 65 = 136"
+  },
+  {
+    "id": 851,
+    "text": "84 − 45 est-il égal à 39 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 852,
+    "text": "132 ÷ 11 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "132 ÷ 11 = 12"
+  },
+  {
+    "id": 853,
+    "text": "228 ÷ 12 est-il égal à 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 856,
+    "text": "80 % de 60 font-ils 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80% × 60 = 48"
+  },
+  {
+    "id": 858,
+    "text": "95 + 53 est-il égal à 138 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "95 + 53 = 148"
+  },
+  {
+    "id": 859,
+    "text": "18 × 8 est-il égal à 144 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 861,
+    "text": "61 + 77 est-il égal à 138 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 862,
+    "text": "96 − 65 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "96 − 65 = 31"
+  },
+  {
+    "id": 865,
+    "text": "11 × 5 est-il égal à 55 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 867,
+    "text": "78 − 51 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 869,
+    "text": "60 % de 300 font-ils 180 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 873,
+    "text": "33 + 26 est-il égal à 59 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 875,
+    "text": "43 + 50 est-il égal à 93 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 876,
+    "text": "73 + 68 est-il égal à 151 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "73 + 68 = 141"
+  },
+  {
+    "id": 877,
+    "text": "120 − 44 est-il égal à 76 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 878,
+    "text": "13 × 7 est-il égal à 99 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "13 × 7 = 91"
+  },
+  {
+    "id": 879,
+    "text": "93 − 47 est-il égal à 46 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 880,
+    "text": "64 − 32 est-il égal à 34 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "64 − 32 = 32"
+  },
+  {
+    "id": 882,
+    "text": "15 % de 200 font-ils 35 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15% × 200 = 30"
+  },
+  {
+    "id": 883,
+    "text": "49 + 32 est-il égal à 81 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 889,
+    "text": "108 − 44 est-il égal à 64 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 891,
+    "text": "118 − 44 est-il égal à 74 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 892,
+    "text": "95 + 20 est-il égal à 113 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "95 + 20 = 115"
+  },
+  {
+    "id": 893,
+    "text": "81 + 35 est-il égal à 116 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 895,
+    "text": "80 % de 120 font-ils 96 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 896,
+    "text": "61 + 53 est-il égal à 104 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "61 + 53 = 114"
+  },
+  {
+    "id": 897,
+    "text": "19 × 5 est-il égal à 95 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 899,
+    "text": "87 + 17 est-il égal à 104 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 902,
+    "text": "93 + 77 est-il égal à 180 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "93 + 77 = 170"
+  },
+  {
+    "id": 903,
+    "text": "106 − 50 est-il égal à 56 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 904,
+    "text": "66 ÷ 6 est-il égal à 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "66 ÷ 6 = 11"
+  },
+  {
+    "id": 906,
+    "text": "140 ÷ 10 est-il égal à 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "140 ÷ 10 = 14"
+  },
+  {
+    "id": 909,
+    "text": "110 − 50 est-il égal à 60 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 910,
+    "text": "89 + 65 est-il égal à 144 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "89 + 65 = 154"
+  },
+  {
+    "id": 912,
+    "text": "20 % de 150 font-ils 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "20% × 150 = 30"
+  },
+  {
+    "id": 914,
+    "text": "37 + 62 est-il égal à 101 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "37 + 62 = 99"
+  },
+  {
+    "id": 915,
+    "text": "66 − 20 est-il égal à 46 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 916,
+    "text": "51 + 38 est-il égal à 99 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "51 + 38 = 89"
+  },
+  {
+    "id": 917,
+    "text": "15 × 5 est-il égal à 75 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 918,
+    "text": "75 % de 500 font-ils 380 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "75% × 500 = 375"
+  },
+  {
+    "id": 919,
+    "text": "14 × 4 est-il égal à 56 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 920,
+    "text": "71 + 47 est-il égal à 120 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "71 + 47 = 118"
+  },
+  {
+    "id": 923,
+    "text": "45 + 17 est-il égal à 62 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 925,
+    "text": "45 + 38 est-il égal à 83 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 926,
+    "text": "120 − 17 est-il égal à 101 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "120 − 17 = 103"
+  },
+  {
+    "id": 927,
+    "text": "45 + 29 est-il égal à 74 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 928,
+    "text": "90 − 65 est-il égal à 23 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "90 − 65 = 25"
+  },
+  {
+    "id": 929,
+    "text": "61 + 26 est-il égal à 87 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 930,
+    "text": "5 % de 120 font-ils 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "5% × 120 = 6"
+  },
+  {
+    "id": 931,
+    "text": "14 × 5 est-il égal à 70 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 932,
+    "text": "87 − 39 est-il égal à 58 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "87 − 39 = 48"
+  },
+  {
+    "id": 933,
+    "text": "49 + 29 est-il égal à 78 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 934,
+    "text": "78 − 44 est-il égal à 24 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "78 − 44 = 34"
+  },
+  {
+    "id": 935,
+    "text": "43 + 71 est-il égal à 114 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 936,
+    "text": "91 + 74 est-il égal à 163 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "91 + 74 = 165"
+  },
+  {
+    "id": 939,
+    "text": "112 − 44 est-il égal à 68 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 942,
+    "text": "11 × 3 est-il égal à 41 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "11 × 3 = 33"
+  },
+  {
+    "id": 947,
+    "text": "73 + 53 est-il égal à 126 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 948,
+    "text": "96 − 47 est-il égal à 59 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "96 − 47 = 49"
+  },
+  {
+    "id": 949,
+    "text": "75 % de 40 font-ils 30 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 952,
+    "text": "88 − 50 est-il égal à 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "88 − 50 = 38"
+  },
+  {
+    "id": 953,
+    "text": "92 − 50 est-il égal à 42 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 954,
+    "text": "144 ÷ 9 est-il égal à 18 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "144 ÷ 9 = 16"
+  },
+  {
+    "id": 955,
+    "text": "77 ÷ 7 est-il égal à 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 957,
+    "text": "76 ÷ 4 est-il égal à 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 958,
+    "text": "110 − 74 est-il égal à 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "110 − 74 = 36"
+  },
+  {
+    "id": 960,
+    "text": "60 % de 200 font-ils 110 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "60% × 200 = 120"
+  },
+  {
+    "id": 963,
+    "text": "102 − 65 est-il égal à 37 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 966,
+    "text": "12 × 9 est-il égal à 100 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "12 × 9 = 108"
+  },
+  {
+    "id": 967,
+    "text": "11 × 4 est-il égal à 44 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 969,
+    "text": "114 ÷ 6 est-il égal à 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 970,
+    "text": "110 − 53 est-il égal à 59 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "110 − 53 = 57"
+  },
+  {
+    "id": 976,
+    "text": "65 + 77 est-il égal à 144 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "65 + 77 = 142"
+  },
+  {
+    "id": 978,
+    "text": "55 + 35 est-il égal à 80 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "55 + 35 = 90"
+  },
+  {
+    "id": 979,
+    "text": "15 × 9 est-il égal à 135 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 981,
+    "text": "40 % de 300 font-ils 120 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 982,
+    "text": "99 − 73 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "99 − 73 = 26"
+  },
+  {
+    "id": 983,
+    "text": "75 % de 60 font-ils 45 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 985,
+    "text": "154 ÷ 11 est-il égal à 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 986,
+    "text": "72 ÷ 6 est-il égal à 13 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "72 ÷ 6 = 12"
+  },
+  {
+    "id": 987,
+    "text": "33 + 23 est-il égal à 56 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 988,
+    "text": "106 − 68 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "106 − 68 = 38"
+  },
+  {
+    "id": 989,
+    "text": "94 − 62 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 990,
+    "text": "84 − 38 est-il égal à 48 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "84 − 38 = 46"
+  },
+  {
+    "id": 993,
+    "text": "76 − 44 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 994,
+    "text": "15 % de 80 font-ils 2 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15% × 80 = 12"
+  },
+  {
+    "id": 995,
+    "text": "96 − 32 est-il égal à 64 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 997,
+    "text": "160 ÷ 10 est-il égal à 16 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 998,
+    "text": "16 × 6 est-il égal à 88 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "16 × 6 = 96"
+  },
+  {
+    "id": 999,
+    "text": "71 + 59 est-il égal à 130 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1001,
+    "text": "37 + 44 est-il égal à 81 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1003,
+    "text": "56 ÷ 4 est-il égal à 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1005,
+    "text": "17 × 5 est-il égal à 85 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1006,
+    "text": "64 − 26 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "64 − 26 = 38"
+  },
+  {
+    "id": 1008,
+    "text": "106 − 65 est-il égal à 51 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "106 − 65 = 41"
+  },
+  {
+    "id": 1009,
+    "text": "189 ÷ 9 est-il égal à 21 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1012,
+    "text": "80 % de 150 font-ils 115 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80% × 150 = 120"
+  },
+  {
+    "id": 1014,
+    "text": "63 + 20 est-il égal à 81 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "63 + 20 = 83"
+  },
+  {
+    "id": 1016,
+    "text": "91 ÷ 7 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "91 ÷ 7 = 13"
+  },
+  {
+    "id": 1020,
+    "text": "118 − 74 est-il égal à 54 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "118 − 74 = 44"
+  },
+  {
+    "id": 1024,
+    "text": "57 + 47 est-il égal à 106 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "57 + 47 = 104"
+  },
+  {
+    "id": 1025,
+    "text": "106 − 38 est-il égal à 68 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1027,
+    "text": "70 − 20 est-il égal à 50 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1028,
+    "text": "108 ÷ 6 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "108 ÷ 6 = 18"
+  },
+  {
+    "id": 1030,
+    "text": "120 − 23 est-il égal à 107 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "120 − 23 = 97"
+  },
+  {
+    "id": 1031,
+    "text": "104 − 56 est-il égal à 48 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1032,
+    "text": "120 ÷ 6 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "120 ÷ 6 = 20"
+  },
+  {
+    "id": 1034,
+    "text": "51 + 71 est-il égal à 132 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "51 + 71 = 122"
+  },
+  {
+    "id": 1036,
+    "text": "168 ÷ 8 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "168 ÷ 8 = 21"
+  },
+  {
+    "id": 1038,
+    "text": "81 − 51 est-il égal à 32 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "81 − 51 = 30"
+  },
+  {
+    "id": 1039,
+    "text": "77 + 47 est-il égal à 124 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1041,
+    "text": "57 + 41 est-il égal à 98 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1044,
+    "text": "40 ÷ 4 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "40 ÷ 4 = 10"
+  },
+  {
+    "id": 1046,
+    "text": "55 + 50 est-il égal à 95 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "55 + 50 = 105"
+  },
+  {
+    "id": 1048,
+    "text": "93 − 61 est-il égal à 42 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "93 − 61 = 32"
+  },
+  {
+    "id": 1050,
+    "text": "57 + 74 est-il égal à 141 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "57 + 74 = 131"
+  },
+  {
+    "id": 1052,
+    "text": "92 − 53 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "92 − 53 = 39"
+  },
+  {
+    "id": 1058,
+    "text": "63 + 77 est-il égal à 130 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "63 + 77 = 140"
+  },
+  {
+    "id": 1059,
+    "text": "49 + 77 est-il égal à 126 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1060,
+    "text": "85 + 26 est-il égal à 101 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "85 + 26 = 111"
+  },
+  {
+    "id": 1061,
+    "text": "84 − 35 est-il égal à 49 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1062,
+    "text": "13 × 8 est-il égal à 108 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "13 × 8 = 104"
+  },
+  {
+    "id": 1063,
+    "text": "41 + 32 est-il égal à 73 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1065,
+    "text": "79 + 62 est-il égal à 141 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1066,
+    "text": "53 + 29 est-il égal à 84 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "53 + 29 = 82"
+  },
+  {
+    "id": 1068,
+    "text": "41 + 23 est-il égal à 74 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "41 + 23 = 64"
+  },
+  {
+    "id": 1072,
+    "text": "14 × 6 est-il égal à 80 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "14 × 6 = 84"
+  },
+  {
+    "id": 1073,
+    "text": "11 × 6 est-il égal à 66 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1077,
+    "text": "62 − 20 est-il égal à 42 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1078,
+    "text": "93 − 67 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "93 − 67 = 26"
+  },
+  {
+    "id": 1079,
+    "text": "73 + 56 est-il égal à 129 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1080,
+    "text": "91 + 62 est-il égal à 151 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "91 + 62 = 153"
+  },
+  {
+    "id": 1081,
+    "text": "90 − 33 est-il égal à 57 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1082,
+    "text": "114 − 50 est-il égal à 54 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "114 − 50 = 64"
+  },
+  {
+    "id": 1084,
+    "text": "80 ÷ 8 est-il égal à 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80 ÷ 8 = 10"
+  },
+  {
+    "id": 1085,
+    "text": "69 + 65 est-il égal à 134 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1086,
+    "text": "49 + 41 est-il égal à 92 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "49 + 41 = 90"
+  },
+  {
+    "id": 1087,
+    "text": "80 % de 200 font-ils 160 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1089,
+    "text": "43 + 53 est-il égal à 96 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1094,
+    "text": "92 − 59 est-il égal à 23 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "92 − 59 = 33"
+  },
+  {
+    "id": 1095,
+    "text": "110 ÷ 11 est-il égal à 10 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1096,
+    "text": "59 + 56 est-il égal à 113 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "59 + 56 = 115"
+  },
+  {
+    "id": 1097,
+    "text": "95 ÷ 5 est-il égal à 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1098,
+    "text": "80 ÷ 5 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80 ÷ 5 = 16"
+  },
+  {
+    "id": 1099,
+    "text": "94 − 47 est-il égal à 47 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1100,
+    "text": "75 + 68 est-il égal à 133 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "75 + 68 = 143"
+  },
+  {
+    "id": 1103,
+    "text": "110 − 65 est-il égal à 45 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1104,
+    "text": "121 ÷ 11 est-il égal à 13 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "121 ÷ 11 = 11"
+  },
+  {
+    "id": 1106,
+    "text": "106 − 23 est-il égal à 85 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "106 − 23 = 83"
+  },
+  {
+    "id": 1111,
+    "text": "108 − 23 est-il égal à 85 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1112,
+    "text": "90 ÷ 10 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "90 ÷ 10 = 9"
+  },
+  {
+    "id": 1113,
+    "text": "19 × 7 est-il égal à 133 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1115,
+    "text": "102 − 29 est-il égal à 73 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1116,
+    "text": "60 % de 120 font-ils 77 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "60% × 120 = 72"
+  },
+  {
+    "id": 1117,
+    "text": "91 + 71 est-il égal à 162 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1119,
+    "text": "20 % de 300 font-ils 60 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1120,
+    "text": "99 − 39 est-il égal à 70 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "99 − 39 = 60"
+  },
+  {
+    "id": 1122,
+    "text": "59 + 68 est-il égal à 117 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "59 + 68 = 127"
+  },
+  {
+    "id": 1127,
+    "text": "14 × 7 est-il égal à 98 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1130,
+    "text": "78 ÷ 6 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "78 ÷ 6 = 13"
+  },
+  {
+    "id": 1131,
+    "text": "126 ÷ 9 est-il égal à 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1132,
+    "text": "171 ÷ 9 est-il égal à 17 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "171 ÷ 9 = 19"
+  },
+  {
+    "id": 1133,
+    "text": "84 − 20 est-il égal à 64 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1134,
+    "text": "93 + 17 est-il égal à 100 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "93 + 17 = 110"
+  },
+  {
+    "id": 1135,
+    "text": "91 + 38 est-il égal à 129 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1136,
+    "text": "144 ÷ 8 est-il égal à 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "144 ÷ 8 = 18"
+  },
+  {
+    "id": 1137,
+    "text": "65 + 47 est-il égal à 112 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1139,
+    "text": "99 − 47 est-il égal à 52 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1140,
+    "text": "86 − 29 est-il égal à 47 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "86 − 29 = 57"
+  },
+  {
+    "id": 1141,
+    "text": "95 + 41 est-il égal à 136 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1143,
+    "text": "43 + 59 est-il égal à 102 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1145,
+    "text": "14 × 9 est-il égal à 126 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1147,
+    "text": "100 − 32 est-il égal à 68 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1148,
+    "text": "84 − 37 est-il égal à 49 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "84 − 37 = 47"
+  },
+  {
+    "id": 1149,
+    "text": "47 + 23 est-il égal à 70 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1150,
+    "text": "13 × 9 est-il égal à 125 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "13 × 9 = 117"
+  },
+  {
+    "id": 1152,
+    "text": "64 ÷ 4 est-il égal à 18 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "64 ÷ 4 = 16"
+  },
+  {
+    "id": 1155,
+    "text": "52 ÷ 4 est-il égal à 13 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1157,
+    "text": "102 − 77 est-il égal à 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1159,
+    "text": "77 + 62 est-il égal à 139 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1160,
+    "text": "15 × 4 est-il égal à 56 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15 × 4 = 60"
+  },
+  {
+    "id": 1161,
+    "text": "79 + 20 est-il égal à 99 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1164,
+    "text": "45 + 68 est-il égal à 103 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "45 + 68 = 113"
+  },
+  {
+    "id": 1165,
+    "text": "20 × 8 est-il égal à 160 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1166,
+    "text": "14 × 3 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "14 × 3 = 42"
+  },
+  {
+    "id": 1167,
+    "text": "114 − 68 est-il égal à 46 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1168,
+    "text": "80 % de 500 font-ils 410 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80% × 500 = 400"
+  },
+  {
+    "id": 1171,
+    "text": "43 + 20 est-il égal à 63 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1172,
+    "text": "53 + 38 est-il égal à 101 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "53 + 38 = 91"
+  },
+  {
+    "id": 1174,
+    "text": "31 + 68 est-il égal à 109 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "31 + 68 = 99"
+  },
+  {
+    "id": 1176,
+    "text": "81 ÷ 9 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "81 ÷ 9 = 9"
+  },
+  {
+    "id": 1177,
+    "text": "85 + 62 est-il égal à 147 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1178,
+    "text": "45 + 47 est-il égal à 82 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "45 + 47 = 92"
+  },
+  {
+    "id": 1179,
+    "text": "75 % de 120 font-ils 90 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1181,
+    "text": "47 + 44 est-il égal à 91 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1184,
+    "text": "78 − 41 est-il égal à 27 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "78 − 41 = 37"
+  },
+  {
+    "id": 1187,
+    "text": "102 − 45 est-il égal à 57 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1188,
+    "text": "65 + 32 est-il égal à 99 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "65 + 32 = 97"
+  },
+  {
+    "id": 1190,
+    "text": "75 + 17 est-il égal à 94 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "75 + 17 = 92"
+  },
+  {
+    "id": 1191,
+    "text": "41 + 47 est-il égal à 88 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1195,
+    "text": "70 − 35 est-il égal à 35 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1196,
+    "text": "59 + 17 est-il égal à 86 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "59 + 17 = 76"
+  },
+  {
+    "id": 1197,
+    "text": "96 − 23 est-il égal à 73 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1199,
+    "text": "47 + 26 est-il égal à 73 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1204,
+    "text": "81 + 47 est-il égal à 126 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "81 + 47 = 128"
+  },
+  {
+    "id": 1205,
+    "text": "76 − 26 est-il égal à 50 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1206,
+    "text": "43 + 74 est-il égal à 107 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "43 + 74 = 117"
+  },
+  {
+    "id": 1207,
+    "text": "57 + 23 est-il égal à 80 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1208,
+    "text": "108 − 77 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "108 − 77 = 31"
+  },
+  {
+    "id": 1210,
+    "text": "14 × 8 est-il égal à 108 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "14 × 8 = 112"
+  },
+  {
+    "id": 1211,
+    "text": "112 − 50 est-il égal à 62 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1212,
+    "text": "114 − 29 est-il égal à 87 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "114 − 29 = 85"
+  },
+  {
+    "id": 1213,
+    "text": "87 + 59 est-il égal à 146 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1214,
+    "text": "79 + 68 est-il égal à 157 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "79 + 68 = 147"
+  },
+  {
+    "id": 1215,
+    "text": "96 − 56 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1221,
+    "text": "90 − 59 est-il égal à 31 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1222,
+    "text": "20 × 9 est-il égal à 172 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "20 × 9 = 180"
+  },
+  {
+    "id": 1223,
+    "text": "5 % de 60 font-ils 3 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1224,
+    "text": "60 % de 80 font-ils 58 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "60% × 80 = 48"
+  },
+  {
+    "id": 1225,
+    "text": "153 ÷ 9 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1227,
+    "text": "133 ÷ 7 est-il égal à 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1229,
+    "text": "84 − 57 est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1230,
+    "text": "47 + 56 est-il égal à 113 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "47 + 56 = 103"
+  },
+  {
+    "id": 1234,
+    "text": "40 % de 60 font-ils 14 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "40% × 60 = 24"
+  },
+  {
+    "id": 1235,
+    "text": "71 + 50 est-il égal à 121 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1236,
+    "text": "15 × 7 est-il égal à 113 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15 × 7 = 105"
+  },
+  {
+    "id": 1242,
+    "text": "78 − 31 est-il égal à 45 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "78 − 31 = 47"
+  },
+  {
+    "id": 1245,
+    "text": "80 % de 300 font-ils 240 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1246,
+    "text": "17 × 3 est-il égal à 43 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "17 × 3 = 51"
+  },
+  {
+    "id": 1247,
+    "text": "150 ÷ 10 est-il égal à 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1248,
+    "text": "15 × 3 est-il égal à 53 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15 × 3 = 45"
+  },
+  {
+    "id": 1249,
+    "text": "85 + 68 est-il égal à 153 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1252,
+    "text": "37 + 68 est-il égal à 103 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "37 + 68 = 105"
+  },
+  {
+    "id": 1253,
+    "text": "64 − 35 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1254,
+    "text": "30 % de 150 font-ils 50 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "30% × 150 = 45"
+  },
+  {
+    "id": 1255,
+    "text": "15 % de 500 font-ils 75 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1256,
+    "text": "35 + 65 est-il égal à 110 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "35 + 65 = 100"
+  },
+  {
+    "id": 1257,
+    "text": "72 − 35 est-il égal à 37 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1258,
+    "text": "77 + 74 est-il égal à 153 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "77 + 74 = 151"
+  },
+  {
+    "id": 1262,
+    "text": "66 − 37 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "66 − 37 = 29"
+  },
+  {
+    "id": 1265,
+    "text": "60 % de 40 font-ils 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1268,
+    "text": "71 + 26 est-il égal à 95 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "71 + 26 = 97"
+  },
+  {
+    "id": 1271,
+    "text": "47 + 20 est-il égal à 67 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1272,
+    "text": "60 − 33 est-il égal à 29 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "60 − 33 = 27"
+  },
+  {
+    "id": 1274,
+    "text": "75 % de 200 font-ils 155 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "75% × 200 = 150"
+  },
+  {
+    "id": 1275,
+    "text": "100 − 74 est-il égal à 26 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1277,
+    "text": "17 × 4 est-il égal à 68 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1278,
+    "text": "20 × 5 est-il égal à 104 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "20 × 5 = 100"
+  },
+  {
+    "id": 1279,
+    "text": "104 − 47 est-il égal à 57 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1280,
+    "text": "156 ÷ 12 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "156 ÷ 12 = 13"
+  },
+  {
+    "id": 1282,
+    "text": "80 ÷ 4 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80 ÷ 4 = 20"
+  },
+  {
+    "id": 1284,
+    "text": "90 ÷ 9 est-il égal à 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "90 ÷ 9 = 10"
+  },
+  {
+    "id": 1285,
+    "text": "117 ÷ 9 est-il égal à 13 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1286,
+    "text": "104 − 38 est-il égal à 64 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "104 − 38 = 66"
+  },
+  {
+    "id": 1287,
+    "text": "94 − 23 est-il égal à 71 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1289,
+    "text": "90 − 61 est-il égal à 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1290,
+    "text": "40 % de 200 font-ils 70 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "40% × 200 = 80"
+  },
+  {
+    "id": 1292,
+    "text": "61 + 74 est-il égal à 133 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "61 + 74 = 135"
+  },
+  {
+    "id": 1293,
+    "text": "20 × 3 est-il égal à 60 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1294,
+    "text": "110 − 41 est-il égal à 79 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "110 − 41 = 69"
+  },
+  {
+    "id": 1295,
+    "text": "45 + 74 est-il égal à 119 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1296,
+    "text": "69 + 17 est-il égal à 96 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "69 + 17 = 86"
+  },
+  {
+    "id": 1297,
+    "text": "98 − 62 est-il égal à 36 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1298,
+    "text": "92 − 32 est-il égal à 58 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "92 − 32 = 60"
+  },
+  {
+    "id": 1299,
+    "text": "204 ÷ 12 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1300,
+    "text": "96 − 63 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "96 − 63 = 33"
+  },
+  {
+    "id": 1301,
+    "text": "19 × 6 est-il égal à 114 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1302,
+    "text": "45 + 65 est-il égal à 120 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "45 + 65 = 110"
+  },
+  {
+    "id": 1304,
+    "text": "93 − 55 est-il égal à 48 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "93 − 55 = 38"
+  },
+  {
+    "id": 1308,
+    "text": "94 − 32 est-il égal à 72 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "94 − 32 = 62"
+  },
+  {
+    "id": 1310,
+    "text": "13 × 6 est-il égal à 74 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "13 × 6 = 78"
+  },
+  {
+    "id": 1311,
+    "text": "31 + 62 est-il égal à 93 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1312,
+    "text": "69 + 74 est-il égal à 153 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "69 + 74 = 143"
+  },
+  {
+    "id": 1313,
+    "text": "16 × 5 est-il égal à 80 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1314,
+    "text": "18 × 7 est-il égal à 130 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "18 × 7 = 126"
+  },
+  {
+    "id": 1315,
+    "text": "75 + 35 est-il égal à 110 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1318,
+    "text": "63 − 31 est-il égal à 42 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "63 − 31 = 32"
+  },
+  {
+    "id": 1319,
+    "text": "65 ÷ 5 est-il égal à 13 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1320,
+    "text": "57 + 35 est-il égal à 82 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "57 + 35 = 92"
+  },
+  {
+    "id": 1321,
+    "text": "12 × 4 est-il égal à 48 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1322,
+    "text": "99 − 59 est-il égal à 38 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "99 − 59 = 40"
+  },
+  {
+    "id": 1323,
+    "text": "87 + 74 est-il égal à 161 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1325,
+    "text": "180 ÷ 10 est-il égal à 18 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1328,
+    "text": "112 − 62 est-il égal à 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "112 − 62 = 50"
+  },
+  {
+    "id": 1332,
+    "text": "168 ÷ 12 est-il égal à 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "168 ÷ 12 = 14"
+  },
+  {
+    "id": 1333,
+    "text": "62 − 26 est-il égal à 36 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1334,
+    "text": "53 + 65 est-il égal à 116 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "53 + 65 = 118"
+  },
+  {
+    "id": 1338,
+    "text": "84 − 55 est-il égal à 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "84 − 55 = 29"
+  },
+  {
+    "id": 1340,
+    "text": "31 + 77 est-il égal à 106 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "31 + 77 = 108"
+  },
+  {
+    "id": 1342,
+    "text": "70 ÷ 5 est-il égal à 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "70 ÷ 5 = 14"
+  },
+  {
+    "id": 1343,
+    "text": "33 + 68 est-il égal à 101 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1344,
+    "text": "61 + 59 est-il égal à 118 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "61 + 59 = 120"
+  },
+  {
+    "id": 1346,
+    "text": "19 × 3 est-il égal à 65 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "19 × 3 = 57"
+  },
+  {
+    "id": 1347,
+    "text": "55 ÷ 5 est-il égal à 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1348,
+    "text": "33 + 41 est-il égal à 76 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "33 + 41 = 74"
+  },
+  {
+    "id": 1349,
+    "text": "162 ÷ 9 est-il égal à 18 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1351,
+    "text": "18 × 5 est-il égal à 90 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1352,
+    "text": "20 × 7 est-il égal à 148 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "20 × 7 = 140"
+  },
+  {
+    "id": 1353,
+    "text": "47 + 47 est-il égal à 94 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1354,
+    "text": "43 + 23 est-il égal à 76 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "43 + 23 = 66"
+  },
+  {
+    "id": 1356,
+    "text": "135 ÷ 9 est-il égal à 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "135 ÷ 9 = 15"
+  },
+  {
+    "id": 1357,
+    "text": "180 ÷ 9 est-il égal à 20 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1358,
+    "text": "16 × 9 est-il égal à 152 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "16 × 9 = 144"
+  },
+  {
+    "id": 1359,
+    "text": "75 % de 300 font-ils 225 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1361,
+    "text": "19 × 9 est-il égal à 171 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1362,
+    "text": "13 × 5 est-il égal à 57 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "13 × 5 = 65"
+  },
+  {
+    "id": 1365,
+    "text": "91 + 59 est-il égal à 150 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1366,
+    "text": "43 + 77 est-il égal à 118 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "43 + 77 = 120"
+  },
+  {
+    "id": 1367,
+    "text": "20 % de 500 font-ils 100 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1369,
+    "text": "86 − 23 est-il égal à 63 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1370,
+    "text": "5 % de 40 font-ils 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "5% × 40 = 2"
+  },
+  {
+    "id": 1371,
+    "text": "11 × 8 est-il égal à 88 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1372,
+    "text": "15 % de 40 font-ils 1 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15% × 40 = 6"
+  },
+  {
+    "id": 1373,
+    "text": "40 % de 500 font-ils 200 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1375,
+    "text": "60 % de 500 font-ils 300 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1377,
+    "text": "100 ÷ 10 est-il égal à 10 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1378,
+    "text": "80 % de 80 font-ils 69 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "80% × 80 = 64"
+  },
+  {
+    "id": 1379,
+    "text": "12 × 6 est-il égal à 72 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1381,
+    "text": "198 ÷ 11 est-il égal à 18 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1383,
+    "text": "80 % de 40 font-ils 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1384,
+    "text": "75 + 20 est-il égal à 97 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "75 + 20 = 95"
+  },
+  {
+    "id": 1385,
+    "text": "17 × 8 est-il égal à 136 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1388,
+    "text": "190 ÷ 10 est-il égal à 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "190 ÷ 10 = 19"
+  },
+  {
+    "id": 1389,
+    "text": "77 + 56 est-il égal à 133 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1391,
+    "text": "108 − 65 est-il égal à 43 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1392,
+    "text": "15 × 8 est-il égal à 124 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1393,
+    "text": "90 − 50 est-il égal à 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1394,
+    "text": "100 − 38 est-il égal à 52 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "100 − 38 = 62"
+  },
+  {
+    "id": 1395,
+    "text": "87 + 32 est-il égal à 119 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1397,
+    "text": "91 + 29 est-il égal à 120 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1398,
+    "text": "69 + 77 est-il égal à 148 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "69 + 77 = 146"
+  },
+  {
+    "id": 1399,
+    "text": "60 ÷ 6 est-il égal à 10 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 2
+  },
+  {
+    "id": 1400,
+    "text": "18 × 3 est-il égal à 46 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 2,
+    "explanation": "18 × 3 = 54"
+  },
+  {
+    "id": 1425,
+    "text": "13 + 6 × 8 est-il égal à 61 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1427,
+    "text": "Les angles internes d'un polygone à 7 côtés font-ils 900° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1430,
+    "text": "268 est-il divisible par 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "268 ÷ 7 = 38 (reste 2)"
+  },
+  {
+    "id": 1431,
+    "text": "341 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1433,
+    "text": "266 est-il divisible par 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1434,
+    "text": "Le chiffre romain CM vaut-il 1100 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "CM = 900"
+  },
+  {
+    "id": 1435,
+    "text": "19 × 15 est-il égal à 285 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1436,
+    "text": "Les angles internes d'un polygone à 9 côtés font-ils 1170° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(9 − 2) × 180° = 1260°"
+  },
+  {
+    "id": 1437,
+    "text": "4 + 8 × 5 est-il égal à 44 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1438,
+    "text": "Le binaire 1001 vaut-il 11 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1001₂ = 9"
+  },
+  {
+    "id": 1441,
+    "text": "Le chiffre romain MCM vaut-il 1900 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1442,
+    "text": "24 × 8 est-il égal à 198 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24 × 8 = 192"
+  },
+  {
+    "id": 1443,
+    "text": "156 est-il divisible par 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1444,
+    "text": "La racine carrée de 484 est-elle 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√484 = 22"
+  },
+  {
+    "id": 1445,
+    "text": "200 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1446,
+    "text": "4 + 3 × 4 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "4 + (3 × 4) = 16"
+  },
+  {
+    "id": 1447,
+    "text": "270 est-il divisible par 9 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1448,
+    "text": "19 × 12 est-il égal à 238 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "19 × 12 = 228"
+  },
+  {
+    "id": 1450,
+    "text": "La racine carrée de 576 est-elle 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√576 = 24"
+  },
+  {
+    "id": 1452,
+    "text": "Le binaire 100000 vaut-il 34 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "100000₂ = 32"
+  },
+  {
+    "id": 1453,
+    "text": "7 + 7 × 2 est-il égal à 21 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1454,
+    "text": "10 + 7 × 8 est-il égal à 136 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10 + (7 × 8) = 66"
+  },
+  {
+    "id": 1456,
+    "text": "La racine carrée de 169 est-elle 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√169 = 13"
+  },
+  {
+    "id": 1457,
+    "text": "193 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1458,
+    "text": "15 × 11 est-il égal à 175 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 × 11 = 165"
+  },
+  {
+    "id": 1459,
+    "text": "Le binaire 1101 vaut-il 13 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1460,
+    "text": "13 + 4 × 8 est-il égal à 136 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "13 + (4 × 8) = 45"
+  },
+  {
+    "id": 1461,
+    "text": "13 × 9 est-il égal à 117 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1462,
+    "text": "213 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "213 = 3 × 71"
+  },
+  {
+    "id": 1463,
+    "text": "405 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1464,
+    "text": "22² est-il égal à 494 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "22² = 484"
+  },
+  {
+    "id": 1465,
+    "text": "189 est-il divisible par 9 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1466,
+    "text": "12² est-il égal à 156 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "12² = 144"
+  },
+  {
+    "id": 1467,
+    "text": "23 × 10 est-il égal à 230 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1468,
+    "text": "Le chiffre romain XXIX vaut-il 31 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XXIX = 29"
+  },
+  {
+    "id": 1469,
+    "text": "Le chiffre romain XXIX vaut-il 29 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1472,
+    "text": "16 + 4 × 3 est-il égal à 60 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16 + (4 × 3) = 28"
+  },
+  {
+    "id": 1473,
+    "text": "22 × 13 est-il égal à 286 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1475,
+    "text": "3³ est-il égal à 27 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1476,
+    "text": "16 × 7 est-il égal à 118 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16 × 7 = 112"
+  },
+  {
+    "id": 1477,
+    "text": "12 + 8 × 5 est-il égal à 52 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1478,
+    "text": "21 × 9 est-il égal à 179 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "21 × 9 = 189"
+  },
+  {
+    "id": 1480,
+    "text": "2⁷ est-il égal à 124 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "2⁷ = 128"
+  },
+  {
+    "id": 1481,
+    "text": "14 × 15 est-il égal à 210 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1482,
+    "text": "15 × 10 est-il égal à 144 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 × 10 = 150"
+  },
+  {
+    "id": 1483,
+    "text": "27 × 10 est-il égal à 270 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1484,
+    "text": "21 × 13 est-il égal à 263 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "21 × 13 = 273"
+  },
+  {
+    "id": 1485,
+    "text": "21 × 14 est-il égal à 294 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1486,
+    "text": "141 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "141 = 3 × 47"
+  },
+  {
+    "id": 1487,
+    "text": "26 × 11 est-il égal à 286 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1488,
+    "text": "Les angles internes d'un polygone à 12 côtés font-ils 1890° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(12 − 2) × 180° = 1800°"
+  },
+  {
+    "id": 1489,
+    "text": "22 × 12 est-il égal à 264 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1490,
+    "text": "169 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "169 = 13 × 13"
+  },
+  {
+    "id": 1491,
+    "text": "4³ est-il égal à 64 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1492,
+    "text": "17 × 11 est-il égal à 177 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17 × 11 = 187"
+  },
+  {
+    "id": 1494,
+    "text": "26 × 9 est-il égal à 228 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "26 × 9 = 234"
+  },
+  {
+    "id": 1496,
+    "text": "Le binaire 11000 vaut-il 26 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "11000₂ = 24"
+  },
+  {
+    "id": 1497,
+    "text": "17 + 7 × 3 est-il égal à 38 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1498,
+    "text": "Le chiffre romain MCM vaut-il 2100 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "MCM = 1900"
+  },
+  {
+    "id": 1499,
+    "text": "17 × 14 est-il égal à 238 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1500,
+    "text": "221 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "221 = 13 × 17"
+  },
+  {
+    "id": 1501,
+    "text": "Le binaire 10100 vaut-il 20 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1502,
+    "text": "69 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "69 = 3 × 23"
+  },
+  {
+    "id": 1504,
+    "text": "17 + 7 × 7 est-il égal à 168 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17 + (7 × 7) = 66"
+  },
+  {
+    "id": 1505,
+    "text": "14 + 4 × 2 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1506,
+    "text": "Les angles internes d'un polygone à 4 côtés font-ils 450° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(4 − 2) × 180° = 360°"
+  },
+  {
+    "id": 1507,
+    "text": "53 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1508,
+    "text": "23 × 15 est-il égal à 335 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "23 × 15 = 345"
+  },
+  {
+    "id": 1510,
+    "text": "2⁶ est-il égal à 36 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "2⁶ = 64"
+  },
+  {
+    "id": 1512,
+    "text": "Le chiffre romain XL vaut-il 60 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XL = 40"
+  },
+  {
+    "id": 1513,
+    "text": "120 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1514,
+    "text": "2¹⁰ est-il égal à 1000 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "2¹⁰ = 1024"
+  },
+  {
+    "id": 1515,
+    "text": "11 + 7 × 6 est-il égal à 53 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1517,
+    "text": "240 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1518,
+    "text": "Les angles internes d'un polygone à 7 côtés font-ils 810° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(7 − 2) × 180° = 900°"
+  },
+  {
+    "id": 1519,
+    "text": "Le chiffre romain LX vaut-il 60 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1520,
+    "text": "193 est-il divisible par 6 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "193 ÷ 6 = 32 (reste 1)"
+  },
+  {
+    "id": 1521,
+    "text": "59 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1523,
+    "text": "7 + 4 × 6 est-il égal à 31 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1526,
+    "text": "209 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "209 = 11 × 19"
+  },
+  {
+    "id": 1527,
+    "text": "197 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1528,
+    "text": "Le chiffre romain XLII vaut-il 62 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XLII = 42"
+  },
+  {
+    "id": 1530,
+    "text": "20 × 12 est-il égal à 230 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "20 × 12 = 240"
+  },
+  {
+    "id": 1534,
+    "text": "Le chiffre romain LXXV vaut-il 85 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "LXXV = 75"
+  },
+  {
+    "id": 1535,
+    "text": "3⁵ est-il égal à 243 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1537,
+    "text": "17 × 9 est-il égal à 153 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1538,
+    "text": "20 × 11 est-il égal à 210 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "20 × 11 = 220"
+  },
+  {
+    "id": 1539,
+    "text": "18² est-il égal à 324 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1542,
+    "text": "177 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "177 ÷ 8 = 22 (reste 1)"
+  },
+  {
+    "id": 1543,
+    "text": "131 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1545,
+    "text": "385 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1546,
+    "text": "4⁴ est-il égal à 128 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "4⁴ = 256"
+  },
+  {
+    "id": 1548,
+    "text": "14 × 13 est-il égal à 188 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 × 13 = 182"
+  },
+  {
+    "id": 1549,
+    "text": "27 × 13 est-il égal à 351 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1550,
+    "text": "Le chiffre romain MC vaut-il 900 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "MC = 1100"
+  },
+  {
+    "id": 1551,
+    "text": "Les angles internes d'un polygone à 6 côtés font-ils 720° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1552,
+    "text": "7³ est-il égal à 349 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "7³ = 343"
+  },
+  {
+    "id": 1553,
+    "text": "Le chiffre romain XIV vaut-il 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1555,
+    "text": "10⁴ est-il égal à 10000 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1556,
+    "text": "Le binaire 1111 vaut-il 19 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1111₂ = 15"
+  },
+  {
+    "id": 1557,
+    "text": "Le binaire 1001 vaut-il 9 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1558,
+    "text": "183 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "183 = 3 × 61"
+  },
+  {
+    "id": 1559,
+    "text": "43 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1561,
+    "text": "Le binaire 1111 vaut-il 15 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1562,
+    "text": "3⁵ est-il égal à 216 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "3⁵ = 243"
+  },
+  {
+    "id": 1563,
+    "text": "Le chiffre romain XXIV vaut-il 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1565,
+    "text": "336 est-il divisible par 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1566,
+    "text": "272 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "272 ÷ 9 = 30 (reste 2)"
+  },
+  {
+    "id": 1567,
+    "text": "3⁴ est-il égal à 81 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1568,
+    "text": "33 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "33 = 3 × 11"
+  },
+  {
+    "id": 1569,
+    "text": "173 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1570,
+    "text": "La racine carrée de 196 est-elle 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√196 = 14"
+  },
+  {
+    "id": 1571,
+    "text": "360 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1573,
+    "text": "25 × 10 est-il égal à 250 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1574,
+    "text": "219 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "219 = 3 × 73"
+  },
+  {
+    "id": 1575,
+    "text": "223 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1576,
+    "text": "8 + 5 × 3 est-il égal à 39 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "8 + (5 × 3) = 23"
+  },
+  {
+    "id": 1577,
+    "text": "495 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1579,
+    "text": "107 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1581,
+    "text": "6³ est-il égal à 216 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1583,
+    "text": "11² est-il égal à 121 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1586,
+    "text": "170 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "170 ÷ 8 = 21 (reste 2)"
+  },
+  {
+    "id": 1588,
+    "text": "16² est-il égal à 252 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16² = 256"
+  },
+  {
+    "id": 1589,
+    "text": "8 + 3 × 8 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1590,
+    "text": "13 + 6 × 3 est-il égal à 57 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "13 + (6 × 3) = 31"
+  },
+  {
+    "id": 1592,
+    "text": "171 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "171 = 3 × 57"
+  },
+  {
+    "id": 1594,
+    "text": "17 × 13 est-il égal à 211 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17 × 13 = 221"
+  },
+  {
+    "id": 1595,
+    "text": "79 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1596,
+    "text": "7 + 4 × 4 est-il égal à 44 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "7 + (4 × 4) = 23"
+  },
+  {
+    "id": 1597,
+    "text": "288 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1598,
+    "text": "La racine carrée de 625 est-elle 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√625 = 25"
+  },
+  {
+    "id": 1599,
+    "text": "167 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1600,
+    "text": "57 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "57 = 3 × 19"
+  },
+  {
+    "id": 1602,
+    "text": "119 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "119 = 7 × 17"
+  },
+  {
+    "id": 1603,
+    "text": "Le chiffre romain XC vaut-il 90 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1604,
+    "text": "6³ est-il égal à 196 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "6³ = 216"
+  },
+  {
+    "id": 1605,
+    "text": "2⁸ est-il égal à 256 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1606,
+    "text": "13² est-il égal à 181 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "13² = 169"
+  },
+  {
+    "id": 1607,
+    "text": "11 + 9 × 6 est-il égal à 65 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1609,
+    "text": "10 + 7 × 6 est-il égal à 52 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1611,
+    "text": "12² est-il égal à 144 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1613,
+    "text": "13² est-il égal à 169 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1614,
+    "text": "152 est-il divisible par 6 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "152 ÷ 6 = 25 (reste 2)"
+  },
+  {
+    "id": 1615,
+    "text": "198 est-il divisible par 6 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1616,
+    "text": "316 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "316 ÷ 9 = 35 (reste 1)"
+  },
+  {
+    "id": 1617,
+    "text": "9 + 5 × 7 est-il égal à 44 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1618,
+    "text": "22 × 14 est-il égal à 302 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "22 × 14 = 308"
+  },
+  {
+    "id": 1619,
+    "text": "25 × 8 est-il égal à 200 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1620,
+    "text": "14 + 4 × 8 est-il égal à 144 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 + (4 × 8) = 46"
+  },
+  {
+    "id": 1622,
+    "text": "Le binaire 1110 vaut-il 12 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1110₂ = 14"
+  },
+  {
+    "id": 1624,
+    "text": "14 + 9 × 5 est-il égal à 115 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 + (9 × 5) = 59"
+  },
+  {
+    "id": 1625,
+    "text": "4 + 5 × 8 est-il égal à 44 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1626,
+    "text": "338 est-il divisible par 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "338 ÷ 12 = 28 (reste 2)"
+  },
+  {
+    "id": 1627,
+    "text": "Le chiffre romain DC vaut-il 600 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1628,
+    "text": "19² est-il égal à 357 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "19² = 361"
+  },
+  {
+    "id": 1630,
+    "text": "16 × 13 est-il égal à 198 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16 × 13 = 208"
+  },
+  {
+    "id": 1632,
+    "text": "4 + 6 × 2 est-il égal à 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "4 + (6 × 2) = 16"
+  },
+  {
+    "id": 1633,
+    "text": "La racine carrée de 529 est-elle 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1635,
+    "text": "19 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1636,
+    "text": "7 + 5 × 4 est-il égal à 48 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "7 + (5 × 4) = 27"
+  },
+  {
+    "id": 1637,
+    "text": "Les angles internes d'un polygone à 9 côtés font-ils 1260° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1638,
+    "text": "Le binaire 10100 vaut-il 24 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10100₂ = 20"
+  },
+  {
+    "id": 1639,
+    "text": "Le chiffre romain XL vaut-il 40 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1640,
+    "text": "115 est-il divisible par 6 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "115 ÷ 6 = 19 (reste 1)"
+  },
+  {
+    "id": 1642,
+    "text": "121 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "121 = 11 × 11"
+  },
+  {
+    "id": 1643,
+    "text": "176 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1644,
+    "text": "La racine carrée de 441 est-elle 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√441 = 21"
+  },
+  {
+    "id": 1645,
+    "text": "199 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1648,
+    "text": "153 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "153 = 3 × 51"
+  },
+  {
+    "id": 1649,
+    "text": "270 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1650,
+    "text": "11 + 5 × 2 est-il égal à 32 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "11 + (5 × 2) = 21"
+  },
+  {
+    "id": 1652,
+    "text": "15 × 12 est-il égal à 174 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 × 12 = 180"
+  },
+  {
+    "id": 1653,
+    "text": "210 est-il divisible par 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1654,
+    "text": "15 + 4 × 8 est-il égal à 152 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 + (4 × 8) = 47"
+  },
+  {
+    "id": 1655,
+    "text": "2⁴ est-il égal à 16 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1656,
+    "text": "7 + 4 × 3 est-il égal à 33 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "7 + (4 × 3) = 19"
+  },
+  {
+    "id": 1657,
+    "text": "23² est-il égal à 529 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1658,
+    "text": "3⁴ est-il égal à 64 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "3⁴ = 81"
+  },
+  {
+    "id": 1659,
+    "text": "Les angles internes d'un polygone à 10 côtés font-ils 1440° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1660,
+    "text": "Le chiffre romain XLIX vaut-il 51 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XLIX = 49"
+  },
+  {
+    "id": 1664,
+    "text": "5⁴ est-il égal à 500 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "5⁴ = 625"
+  },
+  {
+    "id": 1665,
+    "text": "Le chiffre romain MC vaut-il 1100 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1669,
+    "text": "Le binaire 10010 vaut-il 18 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1670,
+    "text": "22 × 10 est-il égal à 226 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "22 × 10 = 220"
+  },
+  {
+    "id": 1671,
+    "text": "102 est-il divisible par 6 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1672,
+    "text": "Le chiffre romain LX vaut-il 40 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "LX = 60"
+  },
+  {
+    "id": 1675,
+    "text": "25 × 15 est-il égal à 375 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1676,
+    "text": "10 + 5 × 8 est-il égal à 120 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10 + (5 × 8) = 50"
+  },
+  {
+    "id": 1677,
+    "text": "315 est-il divisible par 9 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1678,
+    "text": "248 est-il divisible par 6 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "248 ÷ 6 = 41 (reste 2)"
+  },
+  {
+    "id": 1679,
+    "text": "264 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1680,
+    "text": "371 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "371 ÷ 9 = 41 (reste 2)"
+  },
+  {
+    "id": 1681,
+    "text": "La racine carrée de 121 est-elle 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1682,
+    "text": "288 est-il divisible par 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "288 ÷ 7 = 41 (reste 1)"
+  },
+  {
+    "id": 1683,
+    "text": "21 × 12 est-il égal à 252 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1687,
+    "text": "47 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1690,
+    "text": "177 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "177 = 3 × 59"
+  },
+  {
+    "id": 1691,
+    "text": "285 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1693,
+    "text": "25 × 14 est-il égal à 350 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1696,
+    "text": "22 × 9 est-il égal à 204 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "22 × 9 = 198"
+  },
+  {
+    "id": 1697,
+    "text": "24 × 6 est-il égal à 144 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1698,
+    "text": "Le chiffre romain XIX vaut-il 21 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XIX = 19"
+  },
+  {
+    "id": 1700,
+    "text": "17 + 6 × 6 est-il égal à 138 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17 + (6 × 6) = 53"
+  },
+  {
+    "id": 1701,
+    "text": "8 + 6 × 8 est-il égal à 56 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1702,
+    "text": "320 est-il divisible par 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "320 ÷ 11 = 29 (reste 1)"
+  },
+  {
+    "id": 1703,
+    "text": "Les angles internes d'un polygone à 4 côtés font-ils 360° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1704,
+    "text": "26 × 15 est-il égal à 396 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "26 × 15 = 390"
+  },
+  {
+    "id": 1705,
+    "text": "14² est-il égal à 196 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1706,
+    "text": "93 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "93 = 3 × 31"
+  },
+  {
+    "id": 1708,
+    "text": "105 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "105 = 3 × 35"
+  },
+  {
+    "id": 1709,
+    "text": "429 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1712,
+    "text": "199 est-il divisible par 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "199 ÷ 11 = 18 (reste 1)"
+  },
+  {
+    "id": 1713,
+    "text": "La racine carrée de 256 est-elle 16 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1714,
+    "text": "18 × 15 est-il égal à 276 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "18 × 15 = 270"
+  },
+  {
+    "id": 1716,
+    "text": "374 est-il divisible par 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "374 ÷ 12 = 31 (reste 2)"
+  },
+  {
+    "id": 1717,
+    "text": "144 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1719,
+    "text": "12 + 9 × 8 est-il égal à 84 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1721,
+    "text": "5 + 3 × 2 est-il égal à 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1723,
+    "text": "252 est-il divisible par 9 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1724,
+    "text": "253 est-il divisible par 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "253 ÷ 12 = 21 (reste 1)"
+  },
+  {
+    "id": 1726,
+    "text": "Le binaire 110 vaut-il 8 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "110₂ = 6"
+  },
+  {
+    "id": 1727,
+    "text": "21 × 8 est-il égal à 168 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1728,
+    "text": "10⁴ est-il égal à 1000 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10⁴ = 10000"
+  },
+  {
+    "id": 1730,
+    "text": "24 × 15 est-il égal à 366 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24 × 15 = 360"
+  },
+  {
+    "id": 1732,
+    "text": "17 × 10 est-il égal à 180 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17 × 10 = 170"
+  },
+  {
+    "id": 1733,
+    "text": "5 + 8 × 8 est-il égal à 69 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1734,
+    "text": "9³ est-il égal à 719 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "9³ = 729"
+  },
+  {
+    "id": 1736,
+    "text": "2⁹ est-il égal à 256 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "2⁹ = 512"
+  },
+  {
+    "id": 1737,
+    "text": "10⁵ est-il égal à 100000 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1739,
+    "text": "8³ est-il égal à 512 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1740,
+    "text": "Le binaire 1011 vaut-il 9 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1011₂ = 11"
+  },
+  {
+    "id": 1741,
+    "text": "Les angles internes d'un polygone à 3 côtés font-ils 180° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1742,
+    "text": "Le chiffre romain XCIX vaut-il 101 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XCIX = 99"
+  },
+  {
+    "id": 1743,
+    "text": "La racine carrée de 225 est-elle 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1744,
+    "text": "25² est-il égal à 615 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "25² = 625"
+  },
+  {
+    "id": 1745,
+    "text": "5 + 7 × 8 est-il égal à 61 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1746,
+    "text": "203 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "203 = 7 × 29"
+  },
+  {
+    "id": 1747,
+    "text": "13 + 3 × 3 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1748,
+    "text": "La racine carrée de 289 est-elle 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√289 = 17"
+  },
+  {
+    "id": 1749,
+    "text": "Le binaire 1011 vaut-il 11 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1750,
+    "text": "24 × 13 est-il égal à 302 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24 × 13 = 312"
+  },
+  {
+    "id": 1751,
+    "text": "Le binaire 1010 vaut-il 10 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1752,
+    "text": "63 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "63 = 3 × 21"
+  },
+  {
+    "id": 1753,
+    "text": "Le chiffre romain XIX vaut-il 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1754,
+    "text": "161 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "161 = 7 × 23"
+  },
+  {
+    "id": 1756,
+    "text": "241 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "241 ÷ 8 = 30 (reste 1)"
+  },
+  {
+    "id": 1757,
+    "text": "6 + 4 × 4 est-il égal à 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1759,
+    "text": "La racine carrée de 169 est-elle 13 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1760,
+    "text": "14 + 8 × 8 est-il égal à 176 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 + (8 × 8) = 78"
+  },
+  {
+    "id": 1763,
+    "text": "7³ est-il égal à 343 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1764,
+    "text": "117 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "117 = 3 × 39"
+  },
+  {
+    "id": 1765,
+    "text": "22 × 8 est-il égal à 176 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1767,
+    "text": "13 + 3 × 2 est-il égal à 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1768,
+    "text": "24 × 9 est-il égal à 206 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24 × 9 = 216"
+  },
+  {
+    "id": 1769,
+    "text": "191 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1770,
+    "text": "15² est-il égal à 235 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15² = 225"
+  },
+  {
+    "id": 1771,
+    "text": "179 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1773,
+    "text": "22 × 7 est-il égal à 154 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1774,
+    "text": "10 + 7 × 3 est-il égal à 51 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10 + (7 × 3) = 31"
+  },
+  {
+    "id": 1775,
+    "text": "168 est-il divisible par 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1776,
+    "text": "99 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "99 = 3 × 33"
+  },
+  {
+    "id": 1777,
+    "text": "Le binaire 100000 vaut-il 32 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1779,
+    "text": "Le binaire 11111 vaut-il 31 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1780,
+    "text": "4 + 4 × 8 est-il égal à 64 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "4 + (4 × 8) = 36"
+  },
+  {
+    "id": 1785,
+    "text": "14 × 12 est-il égal à 168 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1786,
+    "text": "8³ est-il égal à 504 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "8³ = 512"
+  },
+  {
+    "id": 1787,
+    "text": "61 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1789,
+    "text": "83 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1790,
+    "text": "22 × 11 est-il égal à 252 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "22 × 11 = 242"
+  },
+  {
+    "id": 1791,
+    "text": "26 × 8 est-il égal à 208 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1793,
+    "text": "71 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1794,
+    "text": "La racine carrée de 225 est-elle 13 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√225 = 15"
+  },
+  {
+    "id": 1795,
+    "text": "2¹⁰ est-il égal à 1024 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1798,
+    "text": "159 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "159 = 3 × 53"
+  },
+  {
+    "id": 1799,
+    "text": "5⁴ est-il égal à 625 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1800,
+    "text": "211 est-il divisible par 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "211 ÷ 11 = 19 (reste 2)"
+  },
+  {
+    "id": 1802,
+    "text": "253 est-il divisible par 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "253 ÷ 7 = 36 (reste 1)"
+  },
+  {
+    "id": 1803,
+    "text": "14 × 10 est-il égal à 140 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1804,
+    "text": "8 + 4 × 5 est-il égal à 60 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "8 + (4 × 5) = 28"
+  },
+  {
+    "id": 1805,
+    "text": "17 + 3 × 2 est-il égal à 23 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1806,
+    "text": "Le chiffre romain MMXX vaut-il 2010 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "MMXX = 2020"
+  },
+  {
+    "id": 1808,
+    "text": "8 + 3 × 4 est-il égal à 44 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "8 + (3 × 4) = 20"
+  },
+  {
+    "id": 1809,
+    "text": "La racine carrée de 625 est-elle 25 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1812,
+    "text": "235 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "235 ÷ 9 = 26 (reste 1)"
+  },
+  {
+    "id": 1816,
+    "text": "21 × 7 est-il égal à 137 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "21 × 7 = 147"
+  },
+  {
+    "id": 1817,
+    "text": "37 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1818,
+    "text": "Le chiffre romain MM vaut-il 1000 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "MM = 2000"
+  },
+  {
+    "id": 1819,
+    "text": "Le chiffre romain CX vaut-il 110 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1820,
+    "text": "La racine carrée de 324 est-elle 20 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√324 = 18"
+  },
+  {
+    "id": 1823,
+    "text": "198 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1825,
+    "text": "127 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1826,
+    "text": "135 est-il divisible par 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "135 ÷ 7 = 19 (reste 2)"
+  },
+  {
+    "id": 1828,
+    "text": "14² est-il égal à 208 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14² = 196"
+  },
+  {
+    "id": 1829,
+    "text": "27 × 11 est-il égal à 297 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1831,
+    "text": "25 × 7 est-il égal à 175 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1832,
+    "text": "183 est-il divisible par 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "183 ÷ 7 = 26 (reste 1)"
+  },
+  {
+    "id": 1835,
+    "text": "23 × 11 est-il égal à 253 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1837,
+    "text": "163 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1838,
+    "text": "13 × 15 est-il égal à 189 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "13 × 15 = 195"
+  },
+  {
+    "id": 1839,
+    "text": "143 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1840,
+    "text": "Le binaire 101 vaut-il 9 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "101₂ = 5"
+  },
+  {
+    "id": 1841,
+    "text": "26 × 7 est-il égal à 182 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1842,
+    "text": "193 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "193 ÷ 8 = 24 (reste 1)"
+  },
+  {
+    "id": 1843,
+    "text": "41 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1844,
+    "text": "Le binaire 1100 vaut-il 16 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1100₂ = 12"
+  },
+  {
+    "id": 1845,
+    "text": "La racine carrée de 484 est-elle 22 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1848,
+    "text": "4³ est-il égal à 48 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "4³ = 64"
+  },
+  {
+    "id": 1849,
+    "text": "25 × 13 est-il égal à 325 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1850,
+    "text": "Les angles internes d'un polygone à 5 côtés font-ils 450° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(5 − 2) × 180° = 540°"
+  },
+  {
+    "id": 1851,
+    "text": "Le chiffre romain XCIX vaut-il 99 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1852,
+    "text": "201 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "201 = 3 × 67"
+  },
+  {
+    "id": 1855,
+    "text": "227 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "text": "362 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "362 ÷ 9 = 40 (reste 2)"
+  },
+  {
+    "id": 1857,
+    "text": "Le binaire 10000 vaut-il 16 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1858,
+    "text": "18² est-il égal à 336 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "18² = 324"
+  },
+  {
+    "id": 1859,
+    "text": "2⁶ est-il égal à 64 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1860,
+    "text": "182 est-il divisible par 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "182 ÷ 15 = 12 (reste 2)"
+  },
+  {
+    "id": 1861,
+    "text": "16 × 9 est-il égal à 144 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1864,
+    "text": "La racine carrée de 256 est-elle 18 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√256 = 16"
+  },
+  {
+    "id": 1867,
+    "text": "137 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1868,
+    "text": "15 + 9 × 6 est-il égal à 144 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 + (9 × 6) = 69"
+  },
+  {
+    "id": 1869,
+    "text": "233 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1870,
+    "text": "182 est-il divisible par 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "182 ÷ 12 = 15 (reste 2)"
+  },
+  {
+    "id": 1871,
+    "text": "La racine carrée de 289 est-elle 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1872,
+    "text": "La racine carrée de 361 est-elle 17 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√361 = 19"
+  },
+  {
+    "id": 1873,
+    "text": "24 × 14 est-il égal à 336 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1874,
+    "text": "Le binaire 10000 vaut-il 20 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10000₂ = 16"
+  },
+  {
+    "id": 1875,
+    "text": "15 + 5 × 6 est-il égal à 45 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1876,
+    "text": "51 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "51 = 3 × 17"
+  },
+  {
+    "id": 1877,
+    "text": "109 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1878,
+    "text": "21 × 10 est-il égal à 220 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "21 × 10 = 210"
+  },
+  {
+    "id": 1880,
+    "text": "14 + 3 × 5 est-il égal à 85 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 + (3 × 5) = 29"
+  },
+  {
+    "id": 1881,
+    "text": "19 × 13 est-il égal à 247 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1882,
+    "text": "9 + 4 × 3 est-il égal à 39 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "9 + (4 × 3) = 21"
+  },
+  {
+    "id": 1883,
+    "text": "440 est-il divisible par 11 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1884,
+    "text": "25 × 6 est-il égal à 156 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "25 × 6 = 150"
+  },
+  {
+    "id": 1885,
+    "text": "31 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1886,
+    "text": "123 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "123 = 3 × 41"
+  },
+  {
+    "id": 1888,
+    "text": "27 × 6 est-il égal à 172 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "27 × 6 = 162"
+  },
+  {
+    "id": 1889,
+    "text": "101 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1890,
+    "text": "La racine carrée de 144 est-elle 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√144 = 12"
+  },
+  {
+    "id": 1891,
+    "text": "204 est-il divisible par 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1892,
+    "text": "12 + 5 × 6 est-il égal à 102 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "12 + (5 × 6) = 42"
+  },
+  {
+    "id": 1893,
+    "text": "113 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1895,
+    "text": "231 est-il divisible par 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1896,
+    "text": "21 × 6 est-il égal à 136 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "21 × 6 = 126"
+  },
+  {
+    "id": 1897,
+    "text": "12 + 5 × 4 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1898,
+    "text": "Le chiffre romain XIV vaut-il 16 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XIV = 14"
+  },
+  {
+    "id": 1899,
+    "text": "128 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1902,
+    "text": "195 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "195 = 3 × 65"
+  },
+  {
+    "id": 1904,
+    "text": "Le binaire 11111 vaut-il 29 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "11111₂ = 31"
+  },
+  {
+    "id": 1905,
+    "text": "23 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1906,
+    "text": "19 × 11 est-il égal à 215 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "19 × 11 = 209"
+  },
+  {
+    "id": 1907,
+    "text": "272 est-il divisible par 8 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1908,
+    "text": "13 + 8 × 4 est-il égal à 84 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "13 + (8 × 4) = 45"
+  },
+  {
+    "id": 1909,
+    "text": "15 × 13 est-il égal à 195 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1912,
+    "text": "5³ est-il égal à 75 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "5³ = 125"
+  },
+  {
+    "id": 1914,
+    "text": "20² est-il égal à 396 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "20² = 400"
+  },
+  {
+    "id": 1916,
+    "text": "24² est-il égal à 588 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24² = 576"
+  },
+  {
+    "id": 1917,
+    "text": "16² est-il égal à 256 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1918,
+    "text": "13 + 8 × 6 est-il égal à 126 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "13 + (8 × 6) = 61"
+  },
+  {
+    "id": 1919,
+    "text": "Le binaire 110 vaut-il 6 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1920,
+    "text": "24 × 10 est-il égal à 234 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24 × 10 = 240"
+  },
+  {
+    "id": 1922,
+    "text": "207 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "207 = 3 × 69"
+  },
+  {
+    "id": 1924,
+    "text": "10 + 9 × 7 est-il égal à 133 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10 + (9 × 7) = 73"
+  },
+  {
+    "id": 1925,
+    "text": "17 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1926,
+    "text": "Le binaire 111 vaut-il 9 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "111₂ = 7"
+  },
+  {
+    "id": 1928,
+    "text": "27 × 8 est-il égal à 210 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "27 × 8 = 216"
+  },
+  {
+    "id": 1930,
+    "text": "14 + 8 × 2 est-il égal à 44 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 + (8 × 2) = 30"
+  },
+  {
+    "id": 1931,
+    "text": "13 + 6 × 7 est-il égal à 55 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1932,
+    "text": "Les angles internes d'un polygone à 8 côtés font-ils 990° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(8 − 2) × 180° = 1080°"
+  },
+  {
+    "id": 1933,
+    "text": "324 est-il divisible par 9 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1934,
+    "text": "Les angles internes d'un polygone à 3 côtés font-ils 270° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(3 − 2) × 180° = 180°"
+  },
+  {
+    "id": 1935,
+    "text": "22 × 6 est-il égal à 132 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1936,
+    "text": "Les angles internes d'un polygone à 10 côtés font-ils 1530° ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "(10 − 2) × 180° = 1440°"
+  },
+  {
+    "id": 1937,
+    "text": "Le chiffre romain XLII vaut-il 42 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1938,
+    "text": "451 est-il divisible par 15 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "451 ÷ 15 = 30 (reste 1)"
+  },
+  {
+    "id": 1941,
+    "text": "73 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1942,
+    "text": "129 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "129 = 3 × 43"
+  },
+  {
+    "id": 1944,
+    "text": "6 + 8 × 2 est-il égal à 28 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "6 + (8 × 2) = 22"
+  },
+  {
+    "id": 1946,
+    "text": "169 est-il divisible par 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "169 ÷ 12 = 14 (reste 1)"
+  },
+  {
+    "id": 1949,
+    "text": "149 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1950,
+    "text": "11² est-il égal à 125 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "11² = 121"
+  },
+  {
+    "id": 1951,
+    "text": "15² est-il égal à 225 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1952,
+    "text": "21² est-il égal à 445 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "21² = 441"
+  },
+  {
+    "id": 1953,
+    "text": "2⁹ est-il égal à 512 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1955,
+    "text": "22² est-il égal à 484 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1957,
+    "text": "4⁴ est-il égal à 256 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1958,
+    "text": "17 × 12 est-il égal à 214 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17 × 12 = 204"
+  },
+  {
+    "id": 1959,
+    "text": "181 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1961,
+    "text": "13 + 5 × 5 est-il égal à 38 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1965,
+    "text": "Le binaire 1110 vaut-il 14 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1966,
+    "text": "154 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "154 ÷ 8 = 19 (reste 2)"
+  },
+  {
+    "id": 1967,
+    "text": "La racine carrée de 576 est-elle 24 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1969,
+    "text": "Les angles internes d'un polygone à 5 côtés font-ils 540° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1971,
+    "text": "23 × 9 est-il égal à 207 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1972,
+    "text": "Le chiffre romain CX vaut-il 90 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "CX = 110"
+  },
+  {
+    "id": 1974,
+    "text": "17² est-il égal à 279 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "17² = 289"
+  },
+  {
+    "id": 1975,
+    "text": "2⁷ est-il égal à 128 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1976,
+    "text": "137 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "137 ÷ 8 = 17 (reste 1)"
+  },
+  {
+    "id": 1977,
+    "text": "21 × 15 est-il égal à 315 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1978,
+    "text": "350 est-il divisible par 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "350 ÷ 12 = 29 (reste 2)"
+  },
+  {
+    "id": 1979,
+    "text": "25 × 9 est-il égal à 225 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1981,
+    "text": "Le chiffre romain CM vaut-il 900 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1982,
+    "text": "15 × 8 est-il égal à 110 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1985,
+    "text": "20 × 14 est-il égal à 280 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1986,
+    "text": "Le chiffre romain XXIV vaut-il 26 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XXIV = 24"
+  },
+  {
+    "id": 1987,
+    "text": "6 + 4 × 7 est-il égal à 34 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1988,
+    "text": "Le chiffre romain DC vaut-il 400 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "DC = 600"
+  },
+  {
+    "id": 1990,
+    "text": "16 + 7 × 5 est-il égal à 115 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16 + (7 × 5) = 51"
+  },
+  {
+    "id": 1992,
+    "text": "14 × 11 est-il égal à 148 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "14 × 11 = 154"
+  },
+  {
+    "id": 1993,
+    "text": "211 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1994,
+    "text": "254 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "254 ÷ 9 = 28 (reste 2)"
+  },
+  {
+    "id": 1995,
+    "text": "11 + 8 × 4 est-il égal à 43 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1996,
+    "text": "23² est-il égal à 533 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "23² = 529"
+  },
+  {
+    "id": 1997,
+    "text": "8 + 4 × 6 est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 1998,
+    "text": "27 × 7 est-il égal à 199 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "27 × 7 = 189"
+  },
+  {
+    "id": 1999,
+    "text": "La racine carrée de 361 est-elle 19 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2003,
+    "text": "16 × 14 est-il égal à 224 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2004,
+    "text": "255 est-il divisible par 11 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "255 ÷ 11 = 23 (reste 2)"
+  },
+  {
+    "id": 2005,
+    "text": "7 + 5 × 2 est-il égal à 17 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2006,
+    "text": "26 × 14 est-il égal à 358 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "26 × 14 = 364"
+  },
+  {
+    "id": 2007,
+    "text": "25² est-il égal à 625 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2008,
+    "text": "16 × 8 est-il égal à 138 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16 × 8 = 128"
+  },
+  {
+    "id": 2009,
+    "text": "157 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2010,
+    "text": "Le chiffre romain XC vaut-il 110 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "XC = 90"
+  },
+  {
+    "id": 2011,
+    "text": "139 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2012,
+    "text": "111 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "111 = 3 × 37"
+  },
+  {
+    "id": 2014,
+    "text": "7 + 9 × 8 est-il égal à 128 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "7 + (9 × 8) = 79"
+  },
+  {
+    "id": 2015,
+    "text": "24² est-il égal à 576 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2016,
+    "text": "133 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "133 = 7 × 19"
+  },
+  {
+    "id": 2018,
+    "text": "15 × 14 est-il égal à 220 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 × 14 = 210"
+  },
+  {
+    "id": 2019,
+    "text": "29 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2021,
+    "text": "196 est-il divisible par 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2022,
+    "text": "La racine carrée de 121 est-elle 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√121 = 11"
+  },
+  {
+    "id": 2025,
+    "text": "420 est-il divisible par 15 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2026,
+    "text": "18 × 11 est-il égal à 208 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "18 × 11 = 198"
+  },
+  {
+    "id": 2027,
+    "text": "21² est-il égal à 441 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2029,
+    "text": "6 + 7 × 8 est-il égal à 62 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2030,
+    "text": "27 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "27 = 3 × 9"
+  },
+  {
+    "id": 2031,
+    "text": "182 est-il divisible par 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2034,
+    "text": "18 × 14 est-il égal à 258 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "18 × 14 = 252"
+  },
+  {
+    "id": 2035,
+    "text": "La racine carrée de 400 est-elle 20 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2036,
+    "text": "8 + 9 × 3 est-il égal à 51 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "8 + (9 × 3) = 35"
+  },
+  {
+    "id": 2037,
+    "text": "97 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2038,
+    "text": "39 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "39 = 3 × 13"
+  },
+  {
+    "id": 2039,
+    "text": "20 × 15 est-il égal à 300 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2040,
+    "text": "187 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "187 = 11 × 17"
+  },
+  {
+    "id": 2041,
+    "text": "Le binaire 101 vaut-il 5 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2042,
+    "text": "231 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "231 = 3 × 77"
+  },
+  {
+    "id": 2044,
+    "text": "La racine carrée de 400 est-elle 22 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√400 = 20"
+  },
+  {
+    "id": 2045,
+    "text": "103 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2046,
+    "text": "326 est-il divisible par 9 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "326 ÷ 9 = 36 (reste 2)"
+  },
+  {
+    "id": 2047,
+    "text": "133 est-il divisible par 7 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2048,
+    "text": "Le binaire 1010 vaut-il 8 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1010₂ = 10"
+  },
+  {
+    "id": 2049,
+    "text": "Le chiffre romain MMXX vaut-il 2020 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2050,
+    "text": "237 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "237 = 3 × 79"
+  },
+  {
+    "id": 2051,
+    "text": "Le binaire 111 vaut-il 7 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2052,
+    "text": "Le chiffre romain MD vaut-il 1400 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "MD = 1500"
+  },
+  {
+    "id": 2053,
+    "text": "12 + 7 × 6 est-il égal à 54 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2054,
+    "text": "Le chiffre romain CD vaut-il 600 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "CD = 400"
+  },
+  {
+    "id": 2055,
+    "text": "22 × 15 est-il égal à 330 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2056,
+    "text": "Le binaire 10010 vaut-il 16 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10010₂ = 18"
+  },
+  {
+    "id": 2057,
+    "text": "La racine carrée de 196 est-elle 14 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2059,
+    "text": "Le chiffre romain XLIX vaut-il 49 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2060,
+    "text": "15 + 4 × 4 est-il égal à 76 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "15 + (4 × 4) = 31"
+  },
+  {
+    "id": 2061,
+    "text": "Les angles internes d'un polygone à 12 côtés font-ils 1800° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2062,
+    "text": "Le binaire 1101 vaut-il 17 en décimal ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "1101₂ = 13"
+  },
+  {
+    "id": 2063,
+    "text": "23 × 14 est-il égal à 322 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2065,
+    "text": "Les angles internes d'un polygone à 8 côtés font-ils 1080° ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2067,
+    "text": "16 × 10 est-il égal à 160 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2069,
+    "text": "18 × 7 est-il égal à 126 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2070,
+    "text": "6 + 7 × 5 est-il égal à 65 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "6 + (7 × 5) = 41"
+  },
+  {
+    "id": 2071,
+    "text": "Le chiffre romain CD vaut-il 400 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2072,
+    "text": "282 est-il divisible par 8 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "282 ÷ 8 = 35 (reste 2)"
+  },
+  {
+    "id": 2073,
+    "text": "17² est-il égal à 289 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2074,
+    "text": "7 + 4 × 8 est-il égal à 88 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "7 + (4 × 8) = 39"
+  },
+  {
+    "id": 2075,
+    "text": "Le binaire 1100 vaut-il 12 en décimal ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2076,
+    "text": "10⁵ est-il égal à 10000 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "10⁵ = 100000"
+  },
+  {
+    "id": 2077,
+    "text": "9³ est-il égal à 729 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2078,
+    "text": "81 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "81 = 3 × 27"
+  },
+  {
+    "id": 2080,
+    "text": "217 est-il un nombre premier ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "217 = 7 × 31"
+  },
+  {
+    "id": 2081,
+    "text": "67 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2084,
+    "text": "19 × 9 est-il égal à 165 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "19 × 9 = 171"
+  },
+  {
+    "id": 2085,
+    "text": "229 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2087,
+    "text": "2⁵ est-il égal à 32 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2088,
+    "text": "225 est-il divisible par 7 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "225 ÷ 7 = 32 (reste 1)"
+  },
+  {
+    "id": 2089,
+    "text": "27 × 12 est-il égal à 324 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2090,
+    "text": "2⁴ est-il égal à 12 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "2⁴ = 16"
+  },
+  {
+    "id": 2091,
+    "text": "151 est-il un nombre premier ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2092,
+    "text": "27 × 9 est-il égal à 249 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "27 × 9 = 243"
+  },
+  {
+    "id": 2093,
+    "text": "La racine carrée de 144 est-elle 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2094,
+    "text": "2⁸ est-il égal à 128 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "2⁸ = 256"
+  },
+  {
+    "id": 2095,
+    "text": "Le chiffre romain MM vaut-il 2000 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2096,
+    "text": "16 × 15 est-il égal à 230 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "16 × 15 = 240"
+  },
+  {
+    "id": 2097,
+    "text": "300 est-il divisible par 12 ?",
+    "answer": true,
+    "category": "Maths & Logique",
+    "level": 3
+  },
+  {
+    "id": 2098,
+    "text": "24 × 7 est-il égal à 178 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "24 × 7 = 168"
+  },
+  {
+    "id": 2100,
+    "text": "La racine carrée de 529 est-elle 25 ?",
+    "answer": false,
+    "category": "Maths & Logique",
+    "level": 3,
+    "explanation": "√529 = 23"
+  }
+]

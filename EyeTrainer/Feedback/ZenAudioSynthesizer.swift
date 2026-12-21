@@ -34,6 +34,10 @@ public final class ZenAudioSynthesizer {
             // Clear, warm chime signaling "Look left or right now!"
             scheduleChord(frequencies: [587.33, 880.0], duration: 0.40, gain: 0.24)
 
+        case .stretchZoneEntered:
+            // Gentle warm tone confirming neck/back stretch zone entry (helpful during head turns)
+            scheduleChord(frequencies: [440.0, 659.25], duration: 0.24, gain: 0.16)
+
         case .headTurnWarning:
             scheduleTone(frequency: 220.0, duration: 0.18, gain: 0.18)
 

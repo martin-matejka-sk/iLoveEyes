@@ -74,6 +74,8 @@ public enum GamePhase: Sendable, Equatable {
     case calibration(progress: Double)
     /// Interactive 5-second live micro-test (Look far Left -> ✓ -> Look far Right -> ✓).
     case gazeTest(step: GazeTestStep)
+    /// Prominent 2-second Mix-mode block transition card (e.g. Eyes -> Neck -> Back).
+    case exerciseTransition(nextRoundIndex: Int, exercise: RoundExerciseType, remainingTime: TimeInterval)
     /// Reading phase (default 5s): question is displayed while counting down to answering.
     case reading(roundIndex: Int, question: QuizQuestion, remainingTime: TimeInterval)
     /// Answering phase (default 3s): after `detectionGraceDelay`, majority gaze time chooses ÁNO (left) or NIE (right).

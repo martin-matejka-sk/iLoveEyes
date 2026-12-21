@@ -43,12 +43,16 @@ public struct CalibrationCollector: Sendable {
         let centerBlend = trimmedMean(observations.map { $0.lookRightBlend - $0.lookLeftBlend })
         let centerHeadYaw = trimmedMean(observations.map(\.headYawDegrees))
         let centerHeadPitch = trimmedMean(observations.map(\.headPitchDegrees))
+        let centerHeadRoll = trimmedMean(observations.map(\.headRollDegrees))
+        let centerScreenX = trimmedMean(observations.map(\.faceScreenX))
 
         return CalibrationProfile(
             centerGazeYaw: centerYaw,
             centerHorizontalBlend: centerBlend,
             centerHeadYawDegrees: centerHeadYaw,
-            centerHeadPitchDegrees: centerHeadPitch
+            centerHeadPitchDegrees: centerHeadPitch,
+            centerHeadRollDegrees: centerHeadRoll,
+            centerFaceScreenX: centerScreenX
         )
     }
 

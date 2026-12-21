@@ -56,9 +56,10 @@ public struct RawFaceObservation: Sendable, Equatable {
     /// Eye blink blendShapes (0...1).
     public let blinkLeft: Double
     public let blinkRight: Double
-    /// Camera-relative head orientation in degrees.
+    /// Camera-relative portrait head orientation in degrees (-left/NO, +right/YES for yaw & roll).
     public let headYawDegrees: Double
     public let headPitchDegrees: Double
+    public let headRollDegrees: Double
     /// Normalized face position on mirrored portrait screen (0...1, 0.5 = center).
     public let faceScreenX: Double
     public let faceScreenY: Double
@@ -75,6 +76,7 @@ public struct RawFaceObservation: Sendable, Equatable {
         blinkRight: Double,
         headYawDegrees: Double,
         headPitchDegrees: Double,
+        headRollDegrees: Double = 0.0,
         faceScreenX: Double = 0.5,
         faceScreenY: Double = 0.5,
         faceDistanceCm: Double = 40.0
@@ -88,6 +90,7 @@ public struct RawFaceObservation: Sendable, Equatable {
         self.blinkRight = blinkRight
         self.headYawDegrees = headYawDegrees
         self.headPitchDegrees = headPitchDegrees
+        self.headRollDegrees = headRollDegrees
         self.faceScreenX = faceScreenX
         self.faceScreenY = faceScreenY
         self.faceDistanceCm = faceDistanceCm

@@ -1,0 +1,8678 @@
+[
+  {
+    "id": 28,
+    "text": "Does 27 + 22 equal 51?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "27 + 22 = 49"
+  },
+  {
+    "id": 30,
+    "text": "Does 52 − 14 equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "52 − 14 = 38"
+  },
+  {
+    "id": 33,
+    "text": "Is 10% of 60 equal to 6?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 40,
+    "text": "Does 21 + 16 equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "21 + 16 = 37"
+  },
+  {
+    "id": 53,
+    "text": "Does 13 + 17 equal 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 59,
+    "text": "Does 36 − 14 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 63,
+    "text": "Does 26 + 21 equal 47?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 64,
+    "text": "Is 25% of 40 equal to 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25% × 40 = 10"
+  },
+  {
+    "id": 69,
+    "text": "Is 50% of 80 equal to 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 71,
+    "text": "Does 29 − 12 equal 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 72,
+    "text": "Does 48 − 10 equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "48 − 10 = 38"
+  },
+  {
+    "id": 73,
+    "text": "Does 25 + 15 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 75,
+    "text": "Does 18 + 12 equal 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 76,
+    "text": "Does 20 + 11 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "20 + 11 = 31"
+  },
+  {
+    "id": 85,
+    "text": "Does 23 + 14 equal 37?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 86,
+    "text": "Does 26 + 10 equal 35?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "26 + 10 = 36"
+  },
+  {
+    "id": 90,
+    "text": "Does 28 + 20 equal 46?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 + 20 = 48"
+  },
+  {
+    "id": 91,
+    "text": "Does 38 − 15 equal 23?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 95,
+    "text": "Does 52 − 16 equal 36?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 97,
+    "text": "Is 50% of 200 equal to 100?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 98,
+    "text": "Does 50 − 13 equal 35?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "50 − 13 = 37"
+  },
+  {
+    "id": 106,
+    "text": "Does 29 + 20 equal 46?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "29 + 20 = 49"
+  },
+  {
+    "id": 115,
+    "text": "Does 16 + 17 equal 33?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 116,
+    "text": "Does 53 − 17 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "53 − 17 = 36"
+  },
+  {
+    "id": 118,
+    "text": "Is 10% of 100 equal to 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "10% × 100 = 10"
+  },
+  {
+    "id": 123,
+    "text": "Does 29 + 19 equal 48?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 124,
+    "text": "Does 28 − 12 equal 13?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 − 12 = 16"
+  },
+  {
+    "id": 125,
+    "text": "Does 13 + 21 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 126,
+    "text": "Does 28 − 15 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 − 15 = 13"
+  },
+  {
+    "id": 130,
+    "text": "Does 16 + 10 equal 25?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "16 + 10 = 26"
+  },
+  {
+    "id": 133,
+    "text": "Does 19 + 13 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 138,
+    "text": "Does 27 + 12 equal 37?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "27 + 12 = 39"
+  },
+  {
+    "id": 141,
+    "text": "Does 26 + 18 equal 44?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 148,
+    "text": "Does 28 + 10 equal 41?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 + 10 = 38"
+  },
+  {
+    "id": 152,
+    "text": "Is 50% of 400 equal to 205?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "50% × 400 = 200"
+  },
+  {
+    "id": 157,
+    "text": "Does 39 − 10 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 158,
+    "text": "Does 12 + 20 equal 34?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "12 + 20 = 32"
+  },
+  {
+    "id": 160,
+    "text": "Does 41 − 12 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "41 − 12 = 29"
+  },
+  {
+    "id": 161,
+    "text": "Does 29 + 18 equal 47?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 166,
+    "text": "Does 31 − 11 equal 22?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "31 − 11 = 20"
+  },
+  {
+    "id": 185,
+    "text": "Does 26 + 12 equal 38?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 186,
+    "text": "Does 33 − 16 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "33 − 16 = 17"
+  },
+  {
+    "id": 187,
+    "text": "Does 18 + 24 equal 42?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 189,
+    "text": "Does 46 − 14 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 190,
+    "text": "Does 33 − 13 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "33 − 13 = 20"
+  },
+  {
+    "id": 194,
+    "text": "Does 32 − 19 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "32 − 19 = 13"
+  },
+  {
+    "id": 195,
+    "text": "Does 54 − 17 equal 37?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 196,
+    "text": "Does 14 + 24 equal 37?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "14 + 24 = 38"
+  },
+  {
+    "id": 197,
+    "text": "Does 47 − 12 equal 35?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 202,
+    "text": "Is 25% of 100 equal to 30?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25% × 100 = 25"
+  },
+  {
+    "id": 208,
+    "text": "Does 39 − 13 equal 24?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "39 − 13 = 26"
+  },
+  {
+    "id": 212,
+    "text": "Does 28 + 13 equal 39?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 + 13 = 41"
+  },
+  {
+    "id": 218,
+    "text": "Does 25 + 10 equal 34?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25 + 10 = 35"
+  },
+  {
+    "id": 221,
+    "text": "Does 47 − 11 equal 36?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 223,
+    "text": "Does 11 + 18 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 228,
+    "text": "Is 50% of 100 equal to 60?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "50% × 100 = 50"
+  },
+  {
+    "id": 233,
+    "text": "Does 16 + 22 equal 38?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 236,
+    "text": "Does 54 − 12 equal 45?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "54 − 12 = 42"
+  },
+  {
+    "id": 240,
+    "text": "Does 31 − 14 equal 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "31 − 14 = 17"
+  },
+  {
+    "id": 245,
+    "text": "Does 27 − 12 equal 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 247,
+    "text": "Does 46 − 19 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 255,
+    "text": "Does 19 + 18 equal 37?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 256,
+    "text": "Does 27 + 13 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "27 + 13 = 40"
+  },
+  {
+    "id": 257,
+    "text": "Is 50% of 40 equal to 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 261,
+    "text": "Is 25% of 200 equal to 50?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 262,
+    "text": "Does 38 − 18 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "38 − 18 = 20"
+  },
+  {
+    "id": 263,
+    "text": "Does 30 − 14 equal 16?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 271,
+    "text": "Does 29 + 24 equal 53?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 276,
+    "text": "Does 30 − 15 equal 14?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "30 − 15 = 15"
+  },
+  {
+    "id": 297,
+    "text": "Does 10 + 24 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 298,
+    "text": "Does 49 − 13 equal 37?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "49 − 13 = 36"
+  },
+  {
+    "id": 305,
+    "text": "Does 18 + 22 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 308,
+    "text": "Does 49 − 16 equal 35?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "49 − 16 = 33"
+  },
+  {
+    "id": 315,
+    "text": "Does 26 − 4 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 318,
+    "text": "Does 29 + 23 equal 49?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "29 + 23 = 52"
+  },
+  {
+    "id": 321,
+    "text": "Does 9 + 14 equal 23?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 322,
+    "text": "Does 20 + 10 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "20 + 10 = 30"
+  },
+  {
+    "id": 331,
+    "text": "Does 14 + 10 equal 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 335,
+    "text": "Does 30 − 17 equal 13?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 336,
+    "text": "Does 18 + 18 equal 39?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "18 + 18 = 36"
+  },
+  {
+    "id": 337,
+    "text": "Does 34 − 18 equal 16?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 343,
+    "text": "Does 21 + 14 equal 35?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 345,
+    "text": "Does 49 − 10 equal 39?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 347,
+    "text": "Does 15 + 19 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 351,
+    "text": "Is 25% of 20 equal to 5?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 360,
+    "text": "Does 44 − 18 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "44 − 18 = 26"
+  },
+  {
+    "id": 362,
+    "text": "Does 12 + 16 equal 30?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "12 + 16 = 28"
+  },
+  {
+    "id": 365,
+    "text": "Does 18 + 15 equal 33?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 367,
+    "text": "Does 15 + 5 equal 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 368,
+    "text": "Does 15 + 23 equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "15 + 23 = 38"
+  },
+  {
+    "id": 371,
+    "text": "Does 45 − 6 equal 39?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 373,
+    "text": "Does 34 − 12 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 375,
+    "text": "Is 50% of 60 equal to 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 377,
+    "text": "Does 37 − 16 equal 21?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 380,
+    "text": "Is 25% of 400 equal to 110?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25% × 400 = 100"
+  },
+  {
+    "id": 381,
+    "text": "Does 7 + 18 equal 25?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 383,
+    "text": "Does 49 − 8 equal 41?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 384,
+    "text": "Does 23 − 11 equal 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 − 11 = 12"
+  },
+  {
+    "id": 389,
+    "text": "Does 16 + 5 equal 21?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 392,
+    "text": "Does 23 − 3 equal 19?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 − 3 = 20"
+  },
+  {
+    "id": 395,
+    "text": "Does 33 − 4 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 398,
+    "text": "Does 12 + 8 equal 22?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "12 + 8 = 20"
+  },
+  {
+    "id": 402,
+    "text": "Does 23 + 20 equal 41?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 + 20 = 43"
+  },
+  {
+    "id": 405,
+    "text": "Does 5 + 12 equal 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 406,
+    "text": "Does 48 ÷ 6 equal 10?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "48 ÷ 6 = 8"
+  },
+  {
+    "id": 408,
+    "text": "Does 19 + 21 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "19 + 21 = 40"
+  },
+  {
+    "id": 409,
+    "text": "Does 11 + 9 equal 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 410,
+    "text": "Does 21 + 4 equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "21 + 4 = 25"
+  },
+  {
+    "id": 411,
+    "text": "Does 32 − 18 equal 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 412,
+    "text": "Does 17 + 24 equal 43?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "17 + 24 = 41"
+  },
+  {
+    "id": 413,
+    "text": "Does 28 + 12 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 415,
+    "text": "Does 21 + 19 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 417,
+    "text": "Does 54 − 19 equal 35?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 420,
+    "text": "Does 6 + 24 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "6 + 24 = 30"
+  },
+  {
+    "id": 421,
+    "text": "Does 32 − 14 equal 18?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 422,
+    "text": "Does 6 + 21 equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "6 + 21 = 27"
+  },
+  {
+    "id": 423,
+    "text": "Does 18 − 13 equal 5?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 426,
+    "text": "Does 25 − 3 equal 19?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25 − 3 = 22"
+  },
+  {
+    "id": 428,
+    "text": "Does 50 − 4 equal 47?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "50 − 4 = 46"
+  },
+  {
+    "id": 430,
+    "text": "Does 22 + 8 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "22 + 8 = 30"
+  },
+  {
+    "id": 434,
+    "text": "Does 24 + 5 equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 + 5 = 29"
+  },
+  {
+    "id": 435,
+    "text": "Does 27 + 7 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 438,
+    "text": "Does 42 − 4 equal 37?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "42 − 4 = 38"
+  },
+  {
+    "id": 440,
+    "text": "Does 31 − 10 equal 22?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "31 − 10 = 21"
+  },
+  {
+    "id": 444,
+    "text": "Does 22 + 15 equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "22 + 15 = 37"
+  },
+  {
+    "id": 448,
+    "text": "Does 22 − 17 equal 3?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "22 − 17 = 5"
+  },
+  {
+    "id": 455,
+    "text": "Does 26 + 17 equal 43?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 457,
+    "text": "Does 29 − 7 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 460,
+    "text": "Does 17 + 12 equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "17 + 12 = 29"
+  },
+  {
+    "id": 464,
+    "text": "Does 10 + 21 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "10 + 21 = 31"
+  },
+  {
+    "id": 467,
+    "text": "Does 17 + 9 equal 26?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 469,
+    "text": "Does 14 + 12 equal 26?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 470,
+    "text": "Does 14 + 22 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "14 + 22 = 36"
+  },
+  {
+    "id": 473,
+    "text": "Does 25 + 4 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 474,
+    "text": "Does 36 ÷ 4 equal 10?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "36 ÷ 4 = 9"
+  },
+  {
+    "id": 475,
+    "text": "Does 9 + 17 equal 26?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 478,
+    "text": "Does 51 − 5 equal 49?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "51 − 5 = 46"
+  },
+  {
+    "id": 479,
+    "text": "Does 52 − 10 equal 42?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 480,
+    "text": "Does 24 + 21 equal 47?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 + 21 = 45"
+  },
+  {
+    "id": 483,
+    "text": "Does 11 + 16 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 484,
+    "text": "Does 24 + 8 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 + 8 = 32"
+  },
+  {
+    "id": 485,
+    "text": "Does 27 − 5 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 486,
+    "text": "Does 17 − 10 equal 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "17 − 10 = 7"
+  },
+  {
+    "id": 487,
+    "text": "Is 25% of 80 equal to 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 488,
+    "text": "Does 7 + 10 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "7 + 10 = 17"
+  },
+  {
+    "id": 491,
+    "text": "Does 54 − 8 equal 46?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 492,
+    "text": "Does 47 − 9 equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "47 − 9 = 38"
+  },
+  {
+    "id": 494,
+    "text": "Does 17 − 8 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "17 − 8 = 9"
+  },
+  {
+    "id": 495,
+    "text": "Does 14 + 8 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 496,
+    "text": "Does 24 + 9 equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 + 9 = 33"
+  },
+  {
+    "id": 500,
+    "text": "Does 46 − 10 equal 35?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "46 − 10 = 36"
+  },
+  {
+    "id": 503,
+    "text": "Does 10 + 19 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 504,
+    "text": "Does 23 + 5 equal 27?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 + 5 = 28"
+  },
+  {
+    "id": 508,
+    "text": "Does 20 − 5 equal 13?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "20 − 5 = 15"
+  },
+  {
+    "id": 509,
+    "text": "Does 32 − 10 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 512,
+    "text": "Does 26 − 10 equal 18?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "26 − 10 = 16"
+  },
+  {
+    "id": 515,
+    "text": "Does 27 + 6 equal 33?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 516,
+    "text": "Does 24 + 10 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 + 10 = 34"
+  },
+  {
+    "id": 517,
+    "text": "Does 25 + 9 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 518,
+    "text": "Does 44 − 15 equal 32?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "44 − 15 = 29"
+  },
+  {
+    "id": 520,
+    "text": "Does 6 + 14 equal 19?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "6 + 14 = 20"
+  },
+  {
+    "id": 522,
+    "text": "Does 22 − 11 equal 10?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "22 − 11 = 11"
+  },
+  {
+    "id": 523,
+    "text": "Does 44 − 13 equal 31?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 524,
+    "text": "Does 39 − 12 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "39 − 12 = 27"
+  },
+  {
+    "id": 528,
+    "text": "Does 25 + 23 equal 51?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25 + 23 = 48"
+  },
+  {
+    "id": 530,
+    "text": "Does 24 − 7 equal 19?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 − 7 = 17"
+  },
+  {
+    "id": 532,
+    "text": "Does 25 − 17 equal 6?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25 − 17 = 8"
+  },
+  {
+    "id": 536,
+    "text": "Does 36 − 6 equal 32?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "36 − 6 = 30"
+  },
+  {
+    "id": 537,
+    "text": "Does 43 − 14 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 540,
+    "text": "Does 20 − 18 equal 4?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "20 − 18 = 2"
+  },
+  {
+    "id": 542,
+    "text": "Does 25 + 11 equal 39?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "25 + 11 = 36"
+  },
+  {
+    "id": 543,
+    "text": "Does 10 + 11 equal 21?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 544,
+    "text": "Does 48 − 14 equal 33?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "48 − 14 = 34"
+  },
+  {
+    "id": 547,
+    "text": "Does 28 − 4 equal 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 548,
+    "text": "Does 37 − 14 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "37 − 14 = 23"
+  },
+  {
+    "id": 550,
+    "text": "Does 18 + 20 equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "18 + 20 = 38"
+  },
+  {
+    "id": 552,
+    "text": "Does 28 + 7 equal 32?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 + 7 = 35"
+  },
+  {
+    "id": 553,
+    "text": "Does 18 + 7 equal 25?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 555,
+    "text": "Does 47 − 7 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 561,
+    "text": "Does 14 + 9 equal 23?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 563,
+    "text": "Does 14 + 13 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 567,
+    "text": "Does 54 − 13 equal 41?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 568,
+    "text": "Does 47 − 19 equal 30?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "47 − 19 = 28"
+  },
+  {
+    "id": 569,
+    "text": "Does 21 + 5 equal 26?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 573,
+    "text": "Is 50% of 20 equal to 10?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 579,
+    "text": "Does 44 − 10 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 582,
+    "text": "Does 20 + 18 equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "20 + 18 = 38"
+  },
+  {
+    "id": 588,
+    "text": "Does 27 + 15 equal 43?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "27 + 15 = 42"
+  },
+  {
+    "id": 589,
+    "text": "Does 22 − 15 equal 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 590,
+    "text": "Does 19 − 12 equal 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "19 − 12 = 7"
+  },
+  {
+    "id": 591,
+    "text": "Does 26 − 18 equal 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 594,
+    "text": "Does 13 + 5 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "13 + 5 = 18"
+  },
+  {
+    "id": 598,
+    "text": "Does 38 − 8 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "38 − 8 = 30"
+  },
+  {
+    "id": 601,
+    "text": "Is 10% of 80 equal to 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 603,
+    "text": "Does 5 + 23 equal 28?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 605,
+    "text": "Does 21 + 23 equal 44?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 608,
+    "text": "Does 12 + 21 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "12 + 21 = 33"
+  },
+  {
+    "id": 609,
+    "text": "Does 12 + 10 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 610,
+    "text": "Does 18 − 15 equal 4?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "18 − 15 = 3"
+  },
+  {
+    "id": 611,
+    "text": "Does 24 − 17 equal 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 613,
+    "text": "Does 10 + 23 equal 33?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 614,
+    "text": "Does 27 + 8 equal 32?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "27 + 8 = 35"
+  },
+  {
+    "id": 617,
+    "text": "Does 35 − 18 equal 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 624,
+    "text": "Does 15 + 20 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "15 + 20 = 35"
+  },
+  {
+    "id": 625,
+    "text": "Does 21 + 9 equal 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 627,
+    "text": "Does 15 + 12 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 628,
+    "text": "Does 21 − 5 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "21 − 5 = 16"
+  },
+  {
+    "id": 629,
+    "text": "Does 29 + 4 equal 33?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 632,
+    "text": "Does 26 − 7 equal 22?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "26 − 7 = 19"
+  },
+  {
+    "id": 633,
+    "text": "Does 6 + 17 equal 23?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 637,
+    "text": "Does 20 − 9 equal 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 639,
+    "text": "Does 6 + 19 equal 25?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 640,
+    "text": "Does 34 − 7 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "34 − 7 = 27"
+  },
+  {
+    "id": 642,
+    "text": "Does 28 + 6 equal 33?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "28 + 6 = 34"
+  },
+  {
+    "id": 643,
+    "text": "Does 19 − 5 equal 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 644,
+    "text": "Does 29 − 8 equal 23?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "29 − 8 = 21"
+  },
+  {
+    "id": 652,
+    "text": "Does 17 + 4 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "17 + 4 = 21"
+  },
+  {
+    "id": 653,
+    "text": "Does 40 − 16 equal 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 654,
+    "text": "Does 45 − 3 equal 45?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "45 − 3 = 42"
+  },
+  {
+    "id": 656,
+    "text": "Does 23 + 22 equal 47?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 + 22 = 45"
+  },
+  {
+    "id": 659,
+    "text": "Does 5 + 22 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 660,
+    "text": "Does 23 + 19 equal 44?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 + 19 = 42"
+  },
+  {
+    "id": 661,
+    "text": "Does 34 − 9 equal 25?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 662,
+    "text": "Is 10% of 20 equal to 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "10% × 20 = 2"
+  },
+  {
+    "id": 663,
+    "text": "Does 40 − 14 equal 26?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 666,
+    "text": "Does 15 + 17 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "15 + 17 = 32"
+  },
+  {
+    "id": 670,
+    "text": "Does 23 + 16 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "23 + 16 = 39"
+  },
+  {
+    "id": 671,
+    "text": "Does 11 + 13 equal 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 672,
+    "text": "Does 47 − 15 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "47 − 15 = 32"
+  },
+  {
+    "id": 673,
+    "text": "Does 40 − 19 equal 21?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 674,
+    "text": "Does 13 + 4 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "13 + 4 = 17"
+  },
+  {
+    "id": 675,
+    "text": "Does 53 − 18 equal 35?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 678,
+    "text": "Does 38 − 13 equal 24?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "38 − 13 = 25"
+  },
+  {
+    "id": 679,
+    "text": "Does 45 − 15 equal 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 683,
+    "text": "Does 7 + 13 equal 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 684,
+    "text": "Does 46 − 5 equal 42?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "46 − 5 = 41"
+  },
+  {
+    "id": 687,
+    "text": "Does 28 + 11 equal 39?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 690,
+    "text": "Does 24 + 13 equal 34?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "24 + 13 = 37"
+  },
+  {
+    "id": 695,
+    "text": "Does 38 − 6 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 696,
+    "text": "Does 27 + 19 equal 44?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "27 + 19 = 46"
+  },
+  {
+    "id": 697,
+    "text": "Does 40 − 8 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 1
+  },
+  {
+    "id": 700,
+    "text": "Does 18 + 5 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 1,
+    "explanation": "18 + 5 = 23"
+  },
+  {
+    "id": 724,
+    "text": "Does 105 ÷ 5 equal 23?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "105 ÷ 5 = 21"
+  },
+  {
+    "id": 726,
+    "text": "Does 96 − 44 equal 54?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "96 − 44 = 52"
+  },
+  {
+    "id": 728,
+    "text": "Does 98 − 47 equal 41?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "98 − 47 = 51"
+  },
+  {
+    "id": 730,
+    "text": "Does 16 × 4 equal 72?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "16 × 4 = 64"
+  },
+  {
+    "id": 734,
+    "text": "Does 51 + 17 equal 78?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "51 + 17 = 68"
+  },
+  {
+    "id": 740,
+    "text": "Does 176 ÷ 11 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "176 ÷ 11 = 16"
+  },
+  {
+    "id": 741,
+    "text": "Does 16 × 7 equal 112?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 743,
+    "text": "Does 53 + 59 equal 112?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 744,
+    "text": "Does 92 − 23 equal 67?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "92 − 23 = 69"
+  },
+  {
+    "id": 745,
+    "text": "Does 108 − 71 equal 37?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 746,
+    "text": "Does 118 − 29 equal 99?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "118 − 29 = 89"
+  },
+  {
+    "id": 747,
+    "text": "Does 100 − 23 equal 77?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 750,
+    "text": "Does 112 − 35 equal 79?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "112 − 35 = 77"
+  },
+  {
+    "id": 751,
+    "text": "Does 39 + 59 equal 98?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 752,
+    "text": "Is 30% of 300 equal to 85?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "30% × 300 = 90"
+  },
+  {
+    "id": 755,
+    "text": "Does 76 − 20 equal 56?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 757,
+    "text": "Does 44 ÷ 4 equal 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 758,
+    "text": "Does 74 − 38 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "74 − 38 = 36"
+  },
+  {
+    "id": 760,
+    "text": "Does 32 ÷ 4 equal 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "32 ÷ 4 = 8"
+  },
+  {
+    "id": 762,
+    "text": "Does 112 − 29 equal 73?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "112 − 29 = 83"
+  },
+  {
+    "id": 763,
+    "text": "Does 89 + 23 equal 112?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 764,
+    "text": "Does 55 + 23 equal 88?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "55 + 23 = 78"
+  },
+  {
+    "id": 765,
+    "text": "Does 48 ÷ 6 equal 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 766,
+    "text": "Does 53 + 53 equal 116?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "53 + 53 = 106"
+  },
+  {
+    "id": 767,
+    "text": "Does 85 + 71 equal 156?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 768,
+    "text": "Does 71 + 17 equal 98?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "71 + 17 = 88"
+  },
+  {
+    "id": 769,
+    "text": "Does 116 − 65 equal 51?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 770,
+    "text": "Does 87 − 55 equal 22?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "87 − 55 = 32"
+  },
+  {
+    "id": 771,
+    "text": "Is 60% of 60 equal to 36?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 772,
+    "text": "Does 63 + 17 equal 70?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "63 + 17 = 80"
+  },
+  {
+    "id": 773,
+    "text": "Does 200 ÷ 10 equal 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 774,
+    "text": "Does 98 − 41 equal 59?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "98 − 41 = 57"
+  },
+  {
+    "id": 775,
+    "text": "Does 17 × 7 equal 119?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 777,
+    "text": "Does 93 + 68 equal 161?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 778,
+    "text": "Does 53 + 26 equal 69?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "53 + 26 = 79"
+  },
+  {
+    "id": 780,
+    "text": "Does 74 − 35 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "74 − 35 = 39"
+  },
+  {
+    "id": 782,
+    "text": "Does 81 − 43 equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "81 − 43 = 38"
+  },
+  {
+    "id": 783,
+    "text": "Does 93 + 38 equal 131?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 784,
+    "text": "Does 65 + 29 equal 96?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "65 + 29 = 94"
+  },
+  {
+    "id": 785,
+    "text": "Does 49 + 17 equal 66?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 789,
+    "text": "Does 90 − 47 equal 43?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 791,
+    "text": "Does 88 − 53 equal 35?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 794,
+    "text": "Does 99 ÷ 11 equal 10?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "99 ÷ 11 = 9"
+  },
+  {
+    "id": 795,
+    "text": "Does 132 ÷ 12 equal 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 796,
+    "text": "Is 5% of 80 equal to 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "5% × 80 = 4"
+  },
+  {
+    "id": 798,
+    "text": "Does 86 − 56 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "86 − 56 = 30"
+  },
+  {
+    "id": 799,
+    "text": "Does 41 + 26 equal 67?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 801,
+    "text": "Does 100 − 71 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 802,
+    "text": "Does 69 − 41 equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "69 − 41 = 28"
+  },
+  {
+    "id": 803,
+    "text": "Does 88 − 38 equal 50?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 804,
+    "text": "Does 59 + 23 equal 92?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "59 + 23 = 82"
+  },
+  {
+    "id": 805,
+    "text": "Does 43 + 68 equal 111?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 807,
+    "text": "Does 12 × 8 equal 96?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 808,
+    "text": "Does 104 − 53 equal 41?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "104 − 53 = 51"
+  },
+  {
+    "id": 810,
+    "text": "Does 126 ÷ 6 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "126 ÷ 6 = 21"
+  },
+  {
+    "id": 811,
+    "text": "Does 90 − 20 equal 70?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 812,
+    "text": "Does 19 × 8 equal 144?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "19 × 8 = 152"
+  },
+  {
+    "id": 813,
+    "text": "Does 74 − 44 equal 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 814,
+    "text": "Does 65 + 68 equal 131?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "65 + 68 = 133"
+  },
+  {
+    "id": 815,
+    "text": "Does 41 + 41 equal 82?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 816,
+    "text": "Does 69 + 35 equal 102?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "69 + 35 = 104"
+  },
+  {
+    "id": 817,
+    "text": "Does 144 ÷ 12 equal 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 818,
+    "text": "Does 33 + 53 equal 84?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "33 + 53 = 86"
+  },
+  {
+    "id": 819,
+    "text": "Does 17 × 6 equal 102?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 820,
+    "text": "Does 102 − 37 equal 55?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "102 − 37 = 65"
+  },
+  {
+    "id": 821,
+    "text": "Does 87 + 77 equal 164?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 822,
+    "text": "Does 73 + 71 equal 142?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "73 + 71 = 144"
+  },
+  {
+    "id": 823,
+    "text": "Does 75 − 33 equal 42?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 824,
+    "text": "Does 100 ÷ 5 equal 18?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "100 ÷ 5 = 20"
+  },
+  {
+    "id": 828,
+    "text": "Does 12 × 7 equal 92?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "12 × 7 = 84"
+  },
+  {
+    "id": 830,
+    "text": "Does 72 − 38 equal 24?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "72 − 38 = 34"
+  },
+  {
+    "id": 831,
+    "text": "Does 73 + 35 equal 108?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 832,
+    "text": "Does 112 − 41 equal 73?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "112 − 41 = 71"
+  },
+  {
+    "id": 833,
+    "text": "Does 16 × 3 equal 48?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 834,
+    "text": "Does 49 + 50 equal 89?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "49 + 50 = 99"
+  },
+  {
+    "id": 839,
+    "text": "Does 96 − 45 equal 51?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 841,
+    "text": "Is 30% of 40 equal to 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 842,
+    "text": "Is 60% of 150 equal to 85?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "60% × 150 = 90"
+  },
+  {
+    "id": 843,
+    "text": "Is 40% of 80 equal to 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 846,
+    "text": "Does 187 ÷ 11 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "187 ÷ 11 = 17"
+  },
+  {
+    "id": 848,
+    "text": "Does 20 × 4 equal 88?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "20 × 4 = 80"
+  },
+  {
+    "id": 849,
+    "text": "Does 51 + 50 equal 101?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 850,
+    "text": "Does 71 + 65 equal 126?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "71 + 65 = 136"
+  },
+  {
+    "id": 851,
+    "text": "Does 84 − 45 equal 39?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 852,
+    "text": "Does 132 ÷ 11 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "132 ÷ 11 = 12"
+  },
+  {
+    "id": 853,
+    "text": "Does 228 ÷ 12 equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 856,
+    "text": "Is 80% of 60 equal to 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80% × 60 = 48"
+  },
+  {
+    "id": 858,
+    "text": "Does 95 + 53 equal 138?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "95 + 53 = 148"
+  },
+  {
+    "id": 859,
+    "text": "Does 18 × 8 equal 144?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 861,
+    "text": "Does 61 + 77 equal 138?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 862,
+    "text": "Does 96 − 65 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "96 − 65 = 31"
+  },
+  {
+    "id": 865,
+    "text": "Does 11 × 5 equal 55?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 867,
+    "text": "Does 78 − 51 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 869,
+    "text": "Is 60% of 300 equal to 180?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 873,
+    "text": "Does 33 + 26 equal 59?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 875,
+    "text": "Does 43 + 50 equal 93?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 876,
+    "text": "Does 73 + 68 equal 151?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "73 + 68 = 141"
+  },
+  {
+    "id": 877,
+    "text": "Does 120 − 44 equal 76?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 878,
+    "text": "Does 13 × 7 equal 99?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "13 × 7 = 91"
+  },
+  {
+    "id": 879,
+    "text": "Does 93 − 47 equal 46?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 880,
+    "text": "Does 64 − 32 equal 34?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "64 − 32 = 32"
+  },
+  {
+    "id": 882,
+    "text": "Is 15% of 200 equal to 35?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15% × 200 = 30"
+  },
+  {
+    "id": 883,
+    "text": "Does 49 + 32 equal 81?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 889,
+    "text": "Does 108 − 44 equal 64?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 891,
+    "text": "Does 118 − 44 equal 74?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 892,
+    "text": "Does 95 + 20 equal 113?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "95 + 20 = 115"
+  },
+  {
+    "id": 893,
+    "text": "Does 81 + 35 equal 116?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 895,
+    "text": "Is 80% of 120 equal to 96?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 896,
+    "text": "Does 61 + 53 equal 104?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "61 + 53 = 114"
+  },
+  {
+    "id": 897,
+    "text": "Does 19 × 5 equal 95?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 899,
+    "text": "Does 87 + 17 equal 104?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 902,
+    "text": "Does 93 + 77 equal 180?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "93 + 77 = 170"
+  },
+  {
+    "id": 903,
+    "text": "Does 106 − 50 equal 56?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 904,
+    "text": "Does 66 ÷ 6 equal 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "66 ÷ 6 = 11"
+  },
+  {
+    "id": 906,
+    "text": "Does 140 ÷ 10 equal 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "140 ÷ 10 = 14"
+  },
+  {
+    "id": 909,
+    "text": "Does 110 − 50 equal 60?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 910,
+    "text": "Does 89 + 65 equal 144?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "89 + 65 = 154"
+  },
+  {
+    "id": 912,
+    "text": "Is 20% of 150 equal to 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "20% × 150 = 30"
+  },
+  {
+    "id": 914,
+    "text": "Does 37 + 62 equal 101?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "37 + 62 = 99"
+  },
+  {
+    "id": 915,
+    "text": "Does 66 − 20 equal 46?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 916,
+    "text": "Does 51 + 38 equal 99?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "51 + 38 = 89"
+  },
+  {
+    "id": 917,
+    "text": "Does 15 × 5 equal 75?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 918,
+    "text": "Is 75% of 500 equal to 380?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "75% × 500 = 375"
+  },
+  {
+    "id": 919,
+    "text": "Does 14 × 4 equal 56?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 920,
+    "text": "Does 71 + 47 equal 120?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "71 + 47 = 118"
+  },
+  {
+    "id": 923,
+    "text": "Does 45 + 17 equal 62?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 925,
+    "text": "Does 45 + 38 equal 83?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 926,
+    "text": "Does 120 − 17 equal 101?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "120 − 17 = 103"
+  },
+  {
+    "id": 927,
+    "text": "Does 45 + 29 equal 74?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 928,
+    "text": "Does 90 − 65 equal 23?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "90 − 65 = 25"
+  },
+  {
+    "id": 929,
+    "text": "Does 61 + 26 equal 87?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 930,
+    "text": "Is 5% of 120 equal to 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "5% × 120 = 6"
+  },
+  {
+    "id": 931,
+    "text": "Does 14 × 5 equal 70?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 932,
+    "text": "Does 87 − 39 equal 58?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "87 − 39 = 48"
+  },
+  {
+    "id": 933,
+    "text": "Does 49 + 29 equal 78?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 934,
+    "text": "Does 78 − 44 equal 24?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "78 − 44 = 34"
+  },
+  {
+    "id": 935,
+    "text": "Does 43 + 71 equal 114?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 936,
+    "text": "Does 91 + 74 equal 163?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "91 + 74 = 165"
+  },
+  {
+    "id": 939,
+    "text": "Does 112 − 44 equal 68?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 942,
+    "text": "Does 11 × 3 equal 41?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "11 × 3 = 33"
+  },
+  {
+    "id": 947,
+    "text": "Does 73 + 53 equal 126?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 948,
+    "text": "Does 96 − 47 equal 59?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "96 − 47 = 49"
+  },
+  {
+    "id": 949,
+    "text": "Is 75% of 40 equal to 30?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 952,
+    "text": "Does 88 − 50 equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "88 − 50 = 38"
+  },
+  {
+    "id": 953,
+    "text": "Does 92 − 50 equal 42?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 954,
+    "text": "Does 144 ÷ 9 equal 18?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "144 ÷ 9 = 16"
+  },
+  {
+    "id": 955,
+    "text": "Does 77 ÷ 7 equal 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 957,
+    "text": "Does 76 ÷ 4 equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 958,
+    "text": "Does 110 − 74 equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "110 − 74 = 36"
+  },
+  {
+    "id": 960,
+    "text": "Is 60% of 200 equal to 110?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "60% × 200 = 120"
+  },
+  {
+    "id": 963,
+    "text": "Does 102 − 65 equal 37?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 966,
+    "text": "Does 12 × 9 equal 100?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "12 × 9 = 108"
+  },
+  {
+    "id": 967,
+    "text": "Does 11 × 4 equal 44?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 969,
+    "text": "Does 114 ÷ 6 equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 970,
+    "text": "Does 110 − 53 equal 59?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "110 − 53 = 57"
+  },
+  {
+    "id": 976,
+    "text": "Does 65 + 77 equal 144?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "65 + 77 = 142"
+  },
+  {
+    "id": 978,
+    "text": "Does 55 + 35 equal 80?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "55 + 35 = 90"
+  },
+  {
+    "id": 979,
+    "text": "Does 15 × 9 equal 135?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 981,
+    "text": "Is 40% of 300 equal to 120?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 982,
+    "text": "Does 99 − 73 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "99 − 73 = 26"
+  },
+  {
+    "id": 983,
+    "text": "Is 75% of 60 equal to 45?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 985,
+    "text": "Does 154 ÷ 11 equal 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 986,
+    "text": "Does 72 ÷ 6 equal 13?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "72 ÷ 6 = 12"
+  },
+  {
+    "id": 987,
+    "text": "Does 33 + 23 equal 56?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 988,
+    "text": "Does 106 − 68 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "106 − 68 = 38"
+  },
+  {
+    "id": 989,
+    "text": "Does 94 − 62 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 990,
+    "text": "Does 84 − 38 equal 48?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "84 − 38 = 46"
+  },
+  {
+    "id": 993,
+    "text": "Does 76 − 44 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 994,
+    "text": "Is 15% of 80 equal to 2?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15% × 80 = 12"
+  },
+  {
+    "id": 995,
+    "text": "Does 96 − 32 equal 64?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 997,
+    "text": "Does 160 ÷ 10 equal 16?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 998,
+    "text": "Does 16 × 6 equal 88?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "16 × 6 = 96"
+  },
+  {
+    "id": 999,
+    "text": "Does 71 + 59 equal 130?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1001,
+    "text": "Does 37 + 44 equal 81?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1003,
+    "text": "Does 56 ÷ 4 equal 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1005,
+    "text": "Does 17 × 5 equal 85?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1006,
+    "text": "Does 64 − 26 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "64 − 26 = 38"
+  },
+  {
+    "id": 1008,
+    "text": "Does 106 − 65 equal 51?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "106 − 65 = 41"
+  },
+  {
+    "id": 1009,
+    "text": "Does 189 ÷ 9 equal 21?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1012,
+    "text": "Is 80% of 150 equal to 115?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80% × 150 = 120"
+  },
+  {
+    "id": 1014,
+    "text": "Does 63 + 20 equal 81?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "63 + 20 = 83"
+  },
+  {
+    "id": 1016,
+    "text": "Does 91 ÷ 7 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "91 ÷ 7 = 13"
+  },
+  {
+    "id": 1020,
+    "text": "Does 118 − 74 equal 54?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "118 − 74 = 44"
+  },
+  {
+    "id": 1024,
+    "text": "Does 57 + 47 equal 106?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "57 + 47 = 104"
+  },
+  {
+    "id": 1025,
+    "text": "Does 106 − 38 equal 68?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1027,
+    "text": "Does 70 − 20 equal 50?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1028,
+    "text": "Does 108 ÷ 6 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "108 ÷ 6 = 18"
+  },
+  {
+    "id": 1030,
+    "text": "Does 120 − 23 equal 107?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "120 − 23 = 97"
+  },
+  {
+    "id": 1031,
+    "text": "Does 104 − 56 equal 48?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1032,
+    "text": "Does 120 ÷ 6 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "120 ÷ 6 = 20"
+  },
+  {
+    "id": 1034,
+    "text": "Does 51 + 71 equal 132?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "51 + 71 = 122"
+  },
+  {
+    "id": 1036,
+    "text": "Does 168 ÷ 8 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "168 ÷ 8 = 21"
+  },
+  {
+    "id": 1038,
+    "text": "Does 81 − 51 equal 32?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "81 − 51 = 30"
+  },
+  {
+    "id": 1039,
+    "text": "Does 77 + 47 equal 124?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1041,
+    "text": "Does 57 + 41 equal 98?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1044,
+    "text": "Does 40 ÷ 4 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "40 ÷ 4 = 10"
+  },
+  {
+    "id": 1046,
+    "text": "Does 55 + 50 equal 95?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "55 + 50 = 105"
+  },
+  {
+    "id": 1048,
+    "text": "Does 93 − 61 equal 42?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "93 − 61 = 32"
+  },
+  {
+    "id": 1050,
+    "text": "Does 57 + 74 equal 141?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "57 + 74 = 131"
+  },
+  {
+    "id": 1052,
+    "text": "Does 92 − 53 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "92 − 53 = 39"
+  },
+  {
+    "id": 1058,
+    "text": "Does 63 + 77 equal 130?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "63 + 77 = 140"
+  },
+  {
+    "id": 1059,
+    "text": "Does 49 + 77 equal 126?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1060,
+    "text": "Does 85 + 26 equal 101?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "85 + 26 = 111"
+  },
+  {
+    "id": 1061,
+    "text": "Does 84 − 35 equal 49?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1062,
+    "text": "Does 13 × 8 equal 108?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "13 × 8 = 104"
+  },
+  {
+    "id": 1063,
+    "text": "Does 41 + 32 equal 73?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1065,
+    "text": "Does 79 + 62 equal 141?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1066,
+    "text": "Does 53 + 29 equal 84?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "53 + 29 = 82"
+  },
+  {
+    "id": 1068,
+    "text": "Does 41 + 23 equal 74?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "41 + 23 = 64"
+  },
+  {
+    "id": 1072,
+    "text": "Does 14 × 6 equal 80?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "14 × 6 = 84"
+  },
+  {
+    "id": 1073,
+    "text": "Does 11 × 6 equal 66?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1077,
+    "text": "Does 62 − 20 equal 42?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1078,
+    "text": "Does 93 − 67 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "93 − 67 = 26"
+  },
+  {
+    "id": 1079,
+    "text": "Does 73 + 56 equal 129?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1080,
+    "text": "Does 91 + 62 equal 151?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "91 + 62 = 153"
+  },
+  {
+    "id": 1081,
+    "text": "Does 90 − 33 equal 57?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1082,
+    "text": "Does 114 − 50 equal 54?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "114 − 50 = 64"
+  },
+  {
+    "id": 1084,
+    "text": "Does 80 ÷ 8 equal 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80 ÷ 8 = 10"
+  },
+  {
+    "id": 1085,
+    "text": "Does 69 + 65 equal 134?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1086,
+    "text": "Does 49 + 41 equal 92?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "49 + 41 = 90"
+  },
+  {
+    "id": 1087,
+    "text": "Is 80% of 200 equal to 160?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1089,
+    "text": "Does 43 + 53 equal 96?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1094,
+    "text": "Does 92 − 59 equal 23?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "92 − 59 = 33"
+  },
+  {
+    "id": 1095,
+    "text": "Does 110 ÷ 11 equal 10?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1096,
+    "text": "Does 59 + 56 equal 113?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "59 + 56 = 115"
+  },
+  {
+    "id": 1097,
+    "text": "Does 95 ÷ 5 equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1098,
+    "text": "Does 80 ÷ 5 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80 ÷ 5 = 16"
+  },
+  {
+    "id": 1099,
+    "text": "Does 94 − 47 equal 47?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1100,
+    "text": "Does 75 + 68 equal 133?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "75 + 68 = 143"
+  },
+  {
+    "id": 1103,
+    "text": "Does 110 − 65 equal 45?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1104,
+    "text": "Does 121 ÷ 11 equal 13?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "121 ÷ 11 = 11"
+  },
+  {
+    "id": 1106,
+    "text": "Does 106 − 23 equal 85?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "106 − 23 = 83"
+  },
+  {
+    "id": 1111,
+    "text": "Does 108 − 23 equal 85?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1112,
+    "text": "Does 90 ÷ 10 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "90 ÷ 10 = 9"
+  },
+  {
+    "id": 1113,
+    "text": "Does 19 × 7 equal 133?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1115,
+    "text": "Does 102 − 29 equal 73?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1116,
+    "text": "Is 60% of 120 equal to 77?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "60% × 120 = 72"
+  },
+  {
+    "id": 1117,
+    "text": "Does 91 + 71 equal 162?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1119,
+    "text": "Is 20% of 300 equal to 60?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1120,
+    "text": "Does 99 − 39 equal 70?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "99 − 39 = 60"
+  },
+  {
+    "id": 1122,
+    "text": "Does 59 + 68 equal 117?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "59 + 68 = 127"
+  },
+  {
+    "id": 1127,
+    "text": "Does 14 × 7 equal 98?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1130,
+    "text": "Does 78 ÷ 6 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "78 ÷ 6 = 13"
+  },
+  {
+    "id": 1131,
+    "text": "Does 126 ÷ 9 equal 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1132,
+    "text": "Does 171 ÷ 9 equal 17?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "171 ÷ 9 = 19"
+  },
+  {
+    "id": 1133,
+    "text": "Does 84 − 20 equal 64?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1134,
+    "text": "Does 93 + 17 equal 100?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "93 + 17 = 110"
+  },
+  {
+    "id": 1135,
+    "text": "Does 91 + 38 equal 129?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1136,
+    "text": "Does 144 ÷ 8 equal 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "144 ÷ 8 = 18"
+  },
+  {
+    "id": 1137,
+    "text": "Does 65 + 47 equal 112?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1139,
+    "text": "Does 99 − 47 equal 52?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1140,
+    "text": "Does 86 − 29 equal 47?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "86 − 29 = 57"
+  },
+  {
+    "id": 1141,
+    "text": "Does 95 + 41 equal 136?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1143,
+    "text": "Does 43 + 59 equal 102?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1145,
+    "text": "Does 14 × 9 equal 126?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1147,
+    "text": "Does 100 − 32 equal 68?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1148,
+    "text": "Does 84 − 37 equal 49?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "84 − 37 = 47"
+  },
+  {
+    "id": 1149,
+    "text": "Does 47 + 23 equal 70?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1150,
+    "text": "Does 13 × 9 equal 125?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "13 × 9 = 117"
+  },
+  {
+    "id": 1152,
+    "text": "Does 64 ÷ 4 equal 18?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "64 ÷ 4 = 16"
+  },
+  {
+    "id": 1155,
+    "text": "Does 52 ÷ 4 equal 13?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1157,
+    "text": "Does 102 − 77 equal 25?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1159,
+    "text": "Does 77 + 62 equal 139?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1160,
+    "text": "Does 15 × 4 equal 56?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15 × 4 = 60"
+  },
+  {
+    "id": 1161,
+    "text": "Does 79 + 20 equal 99?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1164,
+    "text": "Does 45 + 68 equal 103?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "45 + 68 = 113"
+  },
+  {
+    "id": 1165,
+    "text": "Does 20 × 8 equal 160?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1166,
+    "text": "Does 14 × 3 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "14 × 3 = 42"
+  },
+  {
+    "id": 1167,
+    "text": "Does 114 − 68 equal 46?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1168,
+    "text": "Is 80% of 500 equal to 410?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80% × 500 = 400"
+  },
+  {
+    "id": 1171,
+    "text": "Does 43 + 20 equal 63?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1172,
+    "text": "Does 53 + 38 equal 101?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "53 + 38 = 91"
+  },
+  {
+    "id": 1174,
+    "text": "Does 31 + 68 equal 109?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "31 + 68 = 99"
+  },
+  {
+    "id": 1176,
+    "text": "Does 81 ÷ 9 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "81 ÷ 9 = 9"
+  },
+  {
+    "id": 1177,
+    "text": "Does 85 + 62 equal 147?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1178,
+    "text": "Does 45 + 47 equal 82?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "45 + 47 = 92"
+  },
+  {
+    "id": 1179,
+    "text": "Is 75% of 120 equal to 90?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1181,
+    "text": "Does 47 + 44 equal 91?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1184,
+    "text": "Does 78 − 41 equal 27?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "78 − 41 = 37"
+  },
+  {
+    "id": 1187,
+    "text": "Does 102 − 45 equal 57?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1188,
+    "text": "Does 65 + 32 equal 99?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "65 + 32 = 97"
+  },
+  {
+    "id": 1190,
+    "text": "Does 75 + 17 equal 94?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "75 + 17 = 92"
+  },
+  {
+    "id": 1191,
+    "text": "Does 41 + 47 equal 88?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1195,
+    "text": "Does 70 − 35 equal 35?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1196,
+    "text": "Does 59 + 17 equal 86?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "59 + 17 = 76"
+  },
+  {
+    "id": 1197,
+    "text": "Does 96 − 23 equal 73?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1199,
+    "text": "Does 47 + 26 equal 73?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1204,
+    "text": "Does 81 + 47 equal 126?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "81 + 47 = 128"
+  },
+  {
+    "id": 1205,
+    "text": "Does 76 − 26 equal 50?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1206,
+    "text": "Does 43 + 74 equal 107?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "43 + 74 = 117"
+  },
+  {
+    "id": 1207,
+    "text": "Does 57 + 23 equal 80?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1208,
+    "text": "Does 108 − 77 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "108 − 77 = 31"
+  },
+  {
+    "id": 1210,
+    "text": "Does 14 × 8 equal 108?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "14 × 8 = 112"
+  },
+  {
+    "id": 1211,
+    "text": "Does 112 − 50 equal 62?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1212,
+    "text": "Does 114 − 29 equal 87?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "114 − 29 = 85"
+  },
+  {
+    "id": 1213,
+    "text": "Does 87 + 59 equal 146?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1214,
+    "text": "Does 79 + 68 equal 157?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "79 + 68 = 147"
+  },
+  {
+    "id": 1215,
+    "text": "Does 96 − 56 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1221,
+    "text": "Does 90 − 59 equal 31?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1222,
+    "text": "Does 20 × 9 equal 172?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "20 × 9 = 180"
+  },
+  {
+    "id": 1223,
+    "text": "Is 5% of 60 equal to 3?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1224,
+    "text": "Is 60% of 80 equal to 58?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "60% × 80 = 48"
+  },
+  {
+    "id": 1225,
+    "text": "Does 153 ÷ 9 equal 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1227,
+    "text": "Does 133 ÷ 7 equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1229,
+    "text": "Does 84 − 57 equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1230,
+    "text": "Does 47 + 56 equal 113?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "47 + 56 = 103"
+  },
+  {
+    "id": 1234,
+    "text": "Is 40% of 60 equal to 14?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "40% × 60 = 24"
+  },
+  {
+    "id": 1235,
+    "text": "Does 71 + 50 equal 121?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1236,
+    "text": "Does 15 × 7 equal 113?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15 × 7 = 105"
+  },
+  {
+    "id": 1242,
+    "text": "Does 78 − 31 equal 45?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "78 − 31 = 47"
+  },
+  {
+    "id": 1245,
+    "text": "Is 80% of 300 equal to 240?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1246,
+    "text": "Does 17 × 3 equal 43?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "17 × 3 = 51"
+  },
+  {
+    "id": 1247,
+    "text": "Does 150 ÷ 10 equal 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1248,
+    "text": "Does 15 × 3 equal 53?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15 × 3 = 45"
+  },
+  {
+    "id": 1249,
+    "text": "Does 85 + 68 equal 153?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1252,
+    "text": "Does 37 + 68 equal 103?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "37 + 68 = 105"
+  },
+  {
+    "id": 1253,
+    "text": "Does 64 − 35 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1254,
+    "text": "Is 30% of 150 equal to 50?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "30% × 150 = 45"
+  },
+  {
+    "id": 1255,
+    "text": "Is 15% of 500 equal to 75?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1256,
+    "text": "Does 35 + 65 equal 110?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "35 + 65 = 100"
+  },
+  {
+    "id": 1257,
+    "text": "Does 72 − 35 equal 37?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1258,
+    "text": "Does 77 + 74 equal 153?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "77 + 74 = 151"
+  },
+  {
+    "id": 1262,
+    "text": "Does 66 − 37 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "66 − 37 = 29"
+  },
+  {
+    "id": 1265,
+    "text": "Is 60% of 40 equal to 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1268,
+    "text": "Does 71 + 26 equal 95?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "71 + 26 = 97"
+  },
+  {
+    "id": 1271,
+    "text": "Does 47 + 20 equal 67?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1272,
+    "text": "Does 60 − 33 equal 29?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "60 − 33 = 27"
+  },
+  {
+    "id": 1274,
+    "text": "Is 75% of 200 equal to 155?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "75% × 200 = 150"
+  },
+  {
+    "id": 1275,
+    "text": "Does 100 − 74 equal 26?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1277,
+    "text": "Does 17 × 4 equal 68?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1278,
+    "text": "Does 20 × 5 equal 104?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "20 × 5 = 100"
+  },
+  {
+    "id": 1279,
+    "text": "Does 104 − 47 equal 57?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1280,
+    "text": "Does 156 ÷ 12 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "156 ÷ 12 = 13"
+  },
+  {
+    "id": 1282,
+    "text": "Does 80 ÷ 4 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80 ÷ 4 = 20"
+  },
+  {
+    "id": 1284,
+    "text": "Does 90 ÷ 9 equal 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "90 ÷ 9 = 10"
+  },
+  {
+    "id": 1285,
+    "text": "Does 117 ÷ 9 equal 13?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1286,
+    "text": "Does 104 − 38 equal 64?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "104 − 38 = 66"
+  },
+  {
+    "id": 1287,
+    "text": "Does 94 − 23 equal 71?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1289,
+    "text": "Does 90 − 61 equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1290,
+    "text": "Is 40% of 200 equal to 70?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "40% × 200 = 80"
+  },
+  {
+    "id": 1292,
+    "text": "Does 61 + 74 equal 133?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "61 + 74 = 135"
+  },
+  {
+    "id": 1293,
+    "text": "Does 20 × 3 equal 60?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1294,
+    "text": "Does 110 − 41 equal 79?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "110 − 41 = 69"
+  },
+  {
+    "id": 1295,
+    "text": "Does 45 + 74 equal 119?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1296,
+    "text": "Does 69 + 17 equal 96?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "69 + 17 = 86"
+  },
+  {
+    "id": 1297,
+    "text": "Does 98 − 62 equal 36?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1298,
+    "text": "Does 92 − 32 equal 58?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "92 − 32 = 60"
+  },
+  {
+    "id": 1299,
+    "text": "Does 204 ÷ 12 equal 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1300,
+    "text": "Does 96 − 63 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "96 − 63 = 33"
+  },
+  {
+    "id": 1301,
+    "text": "Does 19 × 6 equal 114?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1302,
+    "text": "Does 45 + 65 equal 120?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "45 + 65 = 110"
+  },
+  {
+    "id": 1304,
+    "text": "Does 93 − 55 equal 48?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "93 − 55 = 38"
+  },
+  {
+    "id": 1308,
+    "text": "Does 94 − 32 equal 72?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "94 − 32 = 62"
+  },
+  {
+    "id": 1310,
+    "text": "Does 13 × 6 equal 74?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "13 × 6 = 78"
+  },
+  {
+    "id": 1311,
+    "text": "Does 31 + 62 equal 93?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1312,
+    "text": "Does 69 + 74 equal 153?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "69 + 74 = 143"
+  },
+  {
+    "id": 1313,
+    "text": "Does 16 × 5 equal 80?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1314,
+    "text": "Does 18 × 7 equal 130?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "18 × 7 = 126"
+  },
+  {
+    "id": 1315,
+    "text": "Does 75 + 35 equal 110?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1318,
+    "text": "Does 63 − 31 equal 42?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "63 − 31 = 32"
+  },
+  {
+    "id": 1319,
+    "text": "Does 65 ÷ 5 equal 13?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1320,
+    "text": "Does 57 + 35 equal 82?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "57 + 35 = 92"
+  },
+  {
+    "id": 1321,
+    "text": "Does 12 × 4 equal 48?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1322,
+    "text": "Does 99 − 59 equal 38?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "99 − 59 = 40"
+  },
+  {
+    "id": 1323,
+    "text": "Does 87 + 74 equal 161?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1325,
+    "text": "Does 180 ÷ 10 equal 18?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1328,
+    "text": "Does 112 − 62 equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "112 − 62 = 50"
+  },
+  {
+    "id": 1332,
+    "text": "Does 168 ÷ 12 equal 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "168 ÷ 12 = 14"
+  },
+  {
+    "id": 1333,
+    "text": "Does 62 − 26 equal 36?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1334,
+    "text": "Does 53 + 65 equal 116?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "53 + 65 = 118"
+  },
+  {
+    "id": 1338,
+    "text": "Does 84 − 55 equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "84 − 55 = 29"
+  },
+  {
+    "id": 1340,
+    "text": "Does 31 + 77 equal 106?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "31 + 77 = 108"
+  },
+  {
+    "id": 1342,
+    "text": "Does 70 ÷ 5 equal 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "70 ÷ 5 = 14"
+  },
+  {
+    "id": 1343,
+    "text": "Does 33 + 68 equal 101?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1344,
+    "text": "Does 61 + 59 equal 118?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "61 + 59 = 120"
+  },
+  {
+    "id": 1346,
+    "text": "Does 19 × 3 equal 65?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "19 × 3 = 57"
+  },
+  {
+    "id": 1347,
+    "text": "Does 55 ÷ 5 equal 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1348,
+    "text": "Does 33 + 41 equal 76?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "33 + 41 = 74"
+  },
+  {
+    "id": 1349,
+    "text": "Does 162 ÷ 9 equal 18?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1351,
+    "text": "Does 18 × 5 equal 90?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1352,
+    "text": "Does 20 × 7 equal 148?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "20 × 7 = 140"
+  },
+  {
+    "id": 1353,
+    "text": "Does 47 + 47 equal 94?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1354,
+    "text": "Does 43 + 23 equal 76?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "43 + 23 = 66"
+  },
+  {
+    "id": 1356,
+    "text": "Does 135 ÷ 9 equal 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "135 ÷ 9 = 15"
+  },
+  {
+    "id": 1357,
+    "text": "Does 180 ÷ 9 equal 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1358,
+    "text": "Does 16 × 9 equal 152?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "16 × 9 = 144"
+  },
+  {
+    "id": 1359,
+    "text": "Is 75% of 300 equal to 225?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1361,
+    "text": "Does 19 × 9 equal 171?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1362,
+    "text": "Does 13 × 5 equal 57?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "13 × 5 = 65"
+  },
+  {
+    "id": 1365,
+    "text": "Does 91 + 59 equal 150?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1366,
+    "text": "Does 43 + 77 equal 118?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "43 + 77 = 120"
+  },
+  {
+    "id": 1367,
+    "text": "Is 20% of 500 equal to 100?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1369,
+    "text": "Does 86 − 23 equal 63?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1370,
+    "text": "Is 5% of 40 equal to 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "5% × 40 = 2"
+  },
+  {
+    "id": 1371,
+    "text": "Does 11 × 8 equal 88?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1372,
+    "text": "Is 15% of 40 equal to 1?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15% × 40 = 6"
+  },
+  {
+    "id": 1373,
+    "text": "Is 40% of 500 equal to 200?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1375,
+    "text": "Is 60% of 500 equal to 300?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1377,
+    "text": "Does 100 ÷ 10 equal 10?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1378,
+    "text": "Is 80% of 80 equal to 69?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "80% × 80 = 64"
+  },
+  {
+    "id": 1379,
+    "text": "Does 12 × 6 equal 72?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1381,
+    "text": "Does 198 ÷ 11 equal 18?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1383,
+    "text": "Is 80% of 40 equal to 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1384,
+    "text": "Does 75 + 20 equal 97?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "75 + 20 = 95"
+  },
+  {
+    "id": 1385,
+    "text": "Does 17 × 8 equal 136?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1388,
+    "text": "Does 190 ÷ 10 equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "190 ÷ 10 = 19"
+  },
+  {
+    "id": 1389,
+    "text": "Does 77 + 56 equal 133?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1391,
+    "text": "Does 108 − 65 equal 43?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1392,
+    "text": "Does 15 × 8 equal 124?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1393,
+    "text": "Does 90 − 50 equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1394,
+    "text": "Does 100 − 38 equal 52?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "100 − 38 = 62"
+  },
+  {
+    "id": 1395,
+    "text": "Does 87 + 32 equal 119?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1397,
+    "text": "Does 91 + 29 equal 120?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1398,
+    "text": "Does 69 + 77 equal 148?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "69 + 77 = 146"
+  },
+  {
+    "id": 1399,
+    "text": "Does 60 ÷ 6 equal 10?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 2
+  },
+  {
+    "id": 1400,
+    "text": "Does 18 × 3 equal 46?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 2,
+    "explanation": "18 × 3 = 54"
+  },
+  {
+    "id": 1425,
+    "text": "Does 13 + 6 × 8 equal 61?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1427,
+    "text": "Do the interior angles of a 7-sided polygon sum to 900°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1430,
+    "text": "Is 268 divisible by 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "268 ÷ 7 = 38 (remainder 2)"
+  },
+  {
+    "id": 1431,
+    "text": "Is 341 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1433,
+    "text": "Is 266 divisible by 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1434,
+    "text": "Does the Roman numeral CM equal 1100?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "CM = 900"
+  },
+  {
+    "id": 1435,
+    "text": "Does 19 × 15 equal 285?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1436,
+    "text": "Do the interior angles of a 9-sided polygon sum to 1170°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(9 − 2) × 180° = 1260°"
+  },
+  {
+    "id": 1437,
+    "text": "Does 4 + 8 × 5 equal 44?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1438,
+    "text": "Does binary 1001 equal 11 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1001₂ = 9"
+  },
+  {
+    "id": 1441,
+    "text": "Does the Roman numeral MCM equal 1900?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1442,
+    "text": "Does 24 × 8 equal 198?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24 × 8 = 192"
+  },
+  {
+    "id": 1443,
+    "text": "Is 156 divisible by 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1444,
+    "text": "Is the square root of 484 equal to 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√484 = 22"
+  },
+  {
+    "id": 1445,
+    "text": "Is 200 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1446,
+    "text": "Does 4 + 3 × 4 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "4 + (3 × 4) = 16"
+  },
+  {
+    "id": 1447,
+    "text": "Is 270 divisible by 9?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1448,
+    "text": "Does 19 × 12 equal 238?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "19 × 12 = 228"
+  },
+  {
+    "id": 1450,
+    "text": "Is the square root of 576 equal to 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√576 = 24"
+  },
+  {
+    "id": 1452,
+    "text": "Does binary 100000 equal 34 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "100000₂ = 32"
+  },
+  {
+    "id": 1453,
+    "text": "Does 7 + 7 × 2 equal 21?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1454,
+    "text": "Does 10 + 7 × 8 equal 136?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10 + (7 × 8) = 66"
+  },
+  {
+    "id": 1456,
+    "text": "Is the square root of 169 equal to 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√169 = 13"
+  },
+  {
+    "id": 1457,
+    "text": "Is 193 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1458,
+    "text": "Does 15 × 11 equal 175?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 × 11 = 165"
+  },
+  {
+    "id": 1459,
+    "text": "Does binary 1101 equal 13 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1460,
+    "text": "Does 13 + 4 × 8 equal 136?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "13 + (4 × 8) = 45"
+  },
+  {
+    "id": 1461,
+    "text": "Does 13 × 9 equal 117?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1462,
+    "text": "Is 213 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "213 = 3 × 71"
+  },
+  {
+    "id": 1463,
+    "text": "Is 405 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1464,
+    "text": "Does 22² equal 494?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "22² = 484"
+  },
+  {
+    "id": 1465,
+    "text": "Is 189 divisible by 9?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1466,
+    "text": "Does 12² equal 156?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "12² = 144"
+  },
+  {
+    "id": 1467,
+    "text": "Does 23 × 10 equal 230?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1468,
+    "text": "Does the Roman numeral XXIX equal 31?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XXIX = 29"
+  },
+  {
+    "id": 1469,
+    "text": "Does the Roman numeral XXIX equal 29?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1472,
+    "text": "Does 16 + 4 × 3 equal 60?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16 + (4 × 3) = 28"
+  },
+  {
+    "id": 1473,
+    "text": "Does 22 × 13 equal 286?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1475,
+    "text": "Does 3³ equal 27?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1476,
+    "text": "Does 16 × 7 equal 118?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16 × 7 = 112"
+  },
+  {
+    "id": 1477,
+    "text": "Does 12 + 8 × 5 equal 52?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1478,
+    "text": "Does 21 × 9 equal 179?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "21 × 9 = 189"
+  },
+  {
+    "id": 1480,
+    "text": "Does 2⁷ equal 124?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "2⁷ = 128"
+  },
+  {
+    "id": 1481,
+    "text": "Does 14 × 15 equal 210?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1482,
+    "text": "Does 15 × 10 equal 144?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 × 10 = 150"
+  },
+  {
+    "id": 1483,
+    "text": "Does 27 × 10 equal 270?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1484,
+    "text": "Does 21 × 13 equal 263?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "21 × 13 = 273"
+  },
+  {
+    "id": 1485,
+    "text": "Does 21 × 14 equal 294?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1486,
+    "text": "Is 141 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "141 = 3 × 47"
+  },
+  {
+    "id": 1487,
+    "text": "Does 26 × 11 equal 286?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1488,
+    "text": "Do the interior angles of a 12-sided polygon sum to 1890°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(12 − 2) × 180° = 1800°"
+  },
+  {
+    "id": 1489,
+    "text": "Does 22 × 12 equal 264?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1490,
+    "text": "Is 169 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "169 = 13 × 13"
+  },
+  {
+    "id": 1491,
+    "text": "Does 4³ equal 64?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1492,
+    "text": "Does 17 × 11 equal 177?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17 × 11 = 187"
+  },
+  {
+    "id": 1494,
+    "text": "Does 26 × 9 equal 228?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "26 × 9 = 234"
+  },
+  {
+    "id": 1496,
+    "text": "Does binary 11000 equal 26 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "11000₂ = 24"
+  },
+  {
+    "id": 1497,
+    "text": "Does 17 + 7 × 3 equal 38?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1498,
+    "text": "Does the Roman numeral MCM equal 2100?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "MCM = 1900"
+  },
+  {
+    "id": 1499,
+    "text": "Does 17 × 14 equal 238?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1500,
+    "text": "Is 221 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "221 = 13 × 17"
+  },
+  {
+    "id": 1501,
+    "text": "Does binary 10100 equal 20 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1502,
+    "text": "Is 69 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "69 = 3 × 23"
+  },
+  {
+    "id": 1504,
+    "text": "Does 17 + 7 × 7 equal 168?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17 + (7 × 7) = 66"
+  },
+  {
+    "id": 1505,
+    "text": "Does 14 + 4 × 2 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1506,
+    "text": "Do the interior angles of a 4-sided polygon sum to 450°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(4 − 2) × 180° = 360°"
+  },
+  {
+    "id": 1507,
+    "text": "Is 53 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1508,
+    "text": "Does 23 × 15 equal 335?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "23 × 15 = 345"
+  },
+  {
+    "id": 1510,
+    "text": "Does 2⁶ equal 36?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "2⁶ = 64"
+  },
+  {
+    "id": 1512,
+    "text": "Does the Roman numeral XL equal 60?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XL = 40"
+  },
+  {
+    "id": 1513,
+    "text": "Is 120 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1514,
+    "text": "Does 2¹⁰ equal 1000?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "2¹⁰ = 1024"
+  },
+  {
+    "id": 1515,
+    "text": "Does 11 + 7 × 6 equal 53?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1517,
+    "text": "Is 240 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1518,
+    "text": "Do the interior angles of a 7-sided polygon sum to 810°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(7 − 2) × 180° = 900°"
+  },
+  {
+    "id": 1519,
+    "text": "Does the Roman numeral LX equal 60?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1520,
+    "text": "Is 193 divisible by 6?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "193 ÷ 6 = 32 (remainder 1)"
+  },
+  {
+    "id": 1521,
+    "text": "Is 59 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1523,
+    "text": "Does 7 + 4 × 6 equal 31?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1526,
+    "text": "Is 209 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "209 = 11 × 19"
+  },
+  {
+    "id": 1527,
+    "text": "Is 197 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1528,
+    "text": "Does the Roman numeral XLII equal 62?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XLII = 42"
+  },
+  {
+    "id": 1530,
+    "text": "Does 20 × 12 equal 230?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "20 × 12 = 240"
+  },
+  {
+    "id": 1534,
+    "text": "Does the Roman numeral LXXV equal 85?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "LXXV = 75"
+  },
+  {
+    "id": 1535,
+    "text": "Does 3⁵ equal 243?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1537,
+    "text": "Does 17 × 9 equal 153?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1538,
+    "text": "Does 20 × 11 equal 210?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "20 × 11 = 220"
+  },
+  {
+    "id": 1539,
+    "text": "Does 18² equal 324?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1542,
+    "text": "Is 177 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "177 ÷ 8 = 22 (remainder 1)"
+  },
+  {
+    "id": 1543,
+    "text": "Is 131 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1545,
+    "text": "Is 385 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1546,
+    "text": "Does 4⁴ equal 128?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "4⁴ = 256"
+  },
+  {
+    "id": 1548,
+    "text": "Does 14 × 13 equal 188?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 × 13 = 182"
+  },
+  {
+    "id": 1549,
+    "text": "Does 27 × 13 equal 351?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1550,
+    "text": "Does the Roman numeral MC equal 900?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "MC = 1100"
+  },
+  {
+    "id": 1551,
+    "text": "Do the interior angles of a 6-sided polygon sum to 720°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1552,
+    "text": "Does 7³ equal 349?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "7³ = 343"
+  },
+  {
+    "id": 1553,
+    "text": "Does the Roman numeral XIV equal 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1555,
+    "text": "Does 10⁴ equal 10000?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1556,
+    "text": "Does binary 1111 equal 19 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1111₂ = 15"
+  },
+  {
+    "id": 1557,
+    "text": "Does binary 1001 equal 9 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1558,
+    "text": "Is 183 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "183 = 3 × 61"
+  },
+  {
+    "id": 1559,
+    "text": "Is 43 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1561,
+    "text": "Does binary 1111 equal 15 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1562,
+    "text": "Does 3⁵ equal 216?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "3⁵ = 243"
+  },
+  {
+    "id": 1563,
+    "text": "Does the Roman numeral XXIV equal 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1565,
+    "text": "Is 336 divisible by 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1566,
+    "text": "Is 272 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "272 ÷ 9 = 30 (remainder 2)"
+  },
+  {
+    "id": 1567,
+    "text": "Does 3⁴ equal 81?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1568,
+    "text": "Is 33 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "33 = 3 × 11"
+  },
+  {
+    "id": 1569,
+    "text": "Is 173 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1570,
+    "text": "Is the square root of 196 equal to 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√196 = 14"
+  },
+  {
+    "id": 1571,
+    "text": "Is 360 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1573,
+    "text": "Does 25 × 10 equal 250?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1574,
+    "text": "Is 219 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "219 = 3 × 73"
+  },
+  {
+    "id": 1575,
+    "text": "Is 223 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1576,
+    "text": "Does 8 + 5 × 3 equal 39?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "8 + (5 × 3) = 23"
+  },
+  {
+    "id": 1577,
+    "text": "Is 495 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1579,
+    "text": "Is 107 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1581,
+    "text": "Does 6³ equal 216?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1583,
+    "text": "Does 11² equal 121?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1586,
+    "text": "Is 170 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "170 ÷ 8 = 21 (remainder 2)"
+  },
+  {
+    "id": 1588,
+    "text": "Does 16² equal 252?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16² = 256"
+  },
+  {
+    "id": 1589,
+    "text": "Does 8 + 3 × 8 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1590,
+    "text": "Does 13 + 6 × 3 equal 57?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "13 + (6 × 3) = 31"
+  },
+  {
+    "id": 1592,
+    "text": "Is 171 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "171 = 3 × 57"
+  },
+  {
+    "id": 1594,
+    "text": "Does 17 × 13 equal 211?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17 × 13 = 221"
+  },
+  {
+    "id": 1595,
+    "text": "Is 79 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1596,
+    "text": "Does 7 + 4 × 4 equal 44?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "7 + (4 × 4) = 23"
+  },
+  {
+    "id": 1597,
+    "text": "Is 288 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1598,
+    "text": "Is the square root of 625 equal to 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√625 = 25"
+  },
+  {
+    "id": 1599,
+    "text": "Is 167 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1600,
+    "text": "Is 57 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "57 = 3 × 19"
+  },
+  {
+    "id": 1602,
+    "text": "Is 119 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "119 = 7 × 17"
+  },
+  {
+    "id": 1603,
+    "text": "Does the Roman numeral XC equal 90?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1604,
+    "text": "Does 6³ equal 196?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "6³ = 216"
+  },
+  {
+    "id": 1605,
+    "text": "Does 2⁸ equal 256?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1606,
+    "text": "Does 13² equal 181?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "13² = 169"
+  },
+  {
+    "id": 1607,
+    "text": "Does 11 + 9 × 6 equal 65?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1609,
+    "text": "Does 10 + 7 × 6 equal 52?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1611,
+    "text": "Does 12² equal 144?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1613,
+    "text": "Does 13² equal 169?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1614,
+    "text": "Is 152 divisible by 6?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "152 ÷ 6 = 25 (remainder 2)"
+  },
+  {
+    "id": 1615,
+    "text": "Is 198 divisible by 6?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1616,
+    "text": "Is 316 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "316 ÷ 9 = 35 (remainder 1)"
+  },
+  {
+    "id": 1617,
+    "text": "Does 9 + 5 × 7 equal 44?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1618,
+    "text": "Does 22 × 14 equal 302?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "22 × 14 = 308"
+  },
+  {
+    "id": 1619,
+    "text": "Does 25 × 8 equal 200?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1620,
+    "text": "Does 14 + 4 × 8 equal 144?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 + (4 × 8) = 46"
+  },
+  {
+    "id": 1622,
+    "text": "Does binary 1110 equal 12 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1110₂ = 14"
+  },
+  {
+    "id": 1624,
+    "text": "Does 14 + 9 × 5 equal 115?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 + (9 × 5) = 59"
+  },
+  {
+    "id": 1625,
+    "text": "Does 4 + 5 × 8 equal 44?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1626,
+    "text": "Is 338 divisible by 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "338 ÷ 12 = 28 (remainder 2)"
+  },
+  {
+    "id": 1627,
+    "text": "Does the Roman numeral DC equal 600?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1628,
+    "text": "Does 19² equal 357?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "19² = 361"
+  },
+  {
+    "id": 1630,
+    "text": "Does 16 × 13 equal 198?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16 × 13 = 208"
+  },
+  {
+    "id": 1632,
+    "text": "Does 4 + 6 × 2 equal 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "4 + (6 × 2) = 16"
+  },
+  {
+    "id": 1633,
+    "text": "Is the square root of 529 equal to 23?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1635,
+    "text": "Is 19 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1636,
+    "text": "Does 7 + 5 × 4 equal 48?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "7 + (5 × 4) = 27"
+  },
+  {
+    "id": 1637,
+    "text": "Do the interior angles of a 9-sided polygon sum to 1260°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1638,
+    "text": "Does binary 10100 equal 24 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10100₂ = 20"
+  },
+  {
+    "id": 1639,
+    "text": "Does the Roman numeral XL equal 40?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1640,
+    "text": "Is 115 divisible by 6?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "115 ÷ 6 = 19 (remainder 1)"
+  },
+  {
+    "id": 1642,
+    "text": "Is 121 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "121 = 11 × 11"
+  },
+  {
+    "id": 1643,
+    "text": "Is 176 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1644,
+    "text": "Is the square root of 441 equal to 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√441 = 21"
+  },
+  {
+    "id": 1645,
+    "text": "Is 199 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1648,
+    "text": "Is 153 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "153 = 3 × 51"
+  },
+  {
+    "id": 1649,
+    "text": "Is 270 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1650,
+    "text": "Does 11 + 5 × 2 equal 32?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "11 + (5 × 2) = 21"
+  },
+  {
+    "id": 1652,
+    "text": "Does 15 × 12 equal 174?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 × 12 = 180"
+  },
+  {
+    "id": 1653,
+    "text": "Is 210 divisible by 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1654,
+    "text": "Does 15 + 4 × 8 equal 152?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 + (4 × 8) = 47"
+  },
+  {
+    "id": 1655,
+    "text": "Does 2⁴ equal 16?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1656,
+    "text": "Does 7 + 4 × 3 equal 33?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "7 + (4 × 3) = 19"
+  },
+  {
+    "id": 1657,
+    "text": "Does 23² equal 529?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1658,
+    "text": "Does 3⁴ equal 64?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "3⁴ = 81"
+  },
+  {
+    "id": 1659,
+    "text": "Do the interior angles of a 10-sided polygon sum to 1440°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1660,
+    "text": "Does the Roman numeral XLIX equal 51?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XLIX = 49"
+  },
+  {
+    "id": 1664,
+    "text": "Does 5⁴ equal 500?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "5⁴ = 625"
+  },
+  {
+    "id": 1665,
+    "text": "Does the Roman numeral MC equal 1100?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1669,
+    "text": "Does binary 10010 equal 18 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1670,
+    "text": "Does 22 × 10 equal 226?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "22 × 10 = 220"
+  },
+  {
+    "id": 1671,
+    "text": "Is 102 divisible by 6?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1672,
+    "text": "Does the Roman numeral LX equal 40?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "LX = 60"
+  },
+  {
+    "id": 1675,
+    "text": "Does 25 × 15 equal 375?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1676,
+    "text": "Does 10 + 5 × 8 equal 120?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10 + (5 × 8) = 50"
+  },
+  {
+    "id": 1677,
+    "text": "Is 315 divisible by 9?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1678,
+    "text": "Is 248 divisible by 6?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "248 ÷ 6 = 41 (remainder 2)"
+  },
+  {
+    "id": 1679,
+    "text": "Is 264 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1680,
+    "text": "Is 371 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "371 ÷ 9 = 41 (remainder 2)"
+  },
+  {
+    "id": 1681,
+    "text": "Is the square root of 121 equal to 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1682,
+    "text": "Is 288 divisible by 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "288 ÷ 7 = 41 (remainder 1)"
+  },
+  {
+    "id": 1683,
+    "text": "Does 21 × 12 equal 252?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1687,
+    "text": "Is 47 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1690,
+    "text": "Is 177 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "177 = 3 × 59"
+  },
+  {
+    "id": 1691,
+    "text": "Is 285 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1693,
+    "text": "Does 25 × 14 equal 350?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1696,
+    "text": "Does 22 × 9 equal 204?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "22 × 9 = 198"
+  },
+  {
+    "id": 1697,
+    "text": "Does 24 × 6 equal 144?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1698,
+    "text": "Does the Roman numeral XIX equal 21?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XIX = 19"
+  },
+  {
+    "id": 1700,
+    "text": "Does 17 + 6 × 6 equal 138?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17 + (6 × 6) = 53"
+  },
+  {
+    "id": 1701,
+    "text": "Does 8 + 6 × 8 equal 56?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1702,
+    "text": "Is 320 divisible by 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "320 ÷ 11 = 29 (remainder 1)"
+  },
+  {
+    "id": 1703,
+    "text": "Do the interior angles of a 4-sided polygon sum to 360°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1704,
+    "text": "Does 26 × 15 equal 396?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "26 × 15 = 390"
+  },
+  {
+    "id": 1705,
+    "text": "Does 14² equal 196?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1706,
+    "text": "Is 93 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "93 = 3 × 31"
+  },
+  {
+    "id": 1708,
+    "text": "Is 105 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "105 = 3 × 35"
+  },
+  {
+    "id": 1709,
+    "text": "Is 429 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1712,
+    "text": "Is 199 divisible by 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "199 ÷ 11 = 18 (remainder 1)"
+  },
+  {
+    "id": 1713,
+    "text": "Is the square root of 256 equal to 16?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1714,
+    "text": "Does 18 × 15 equal 276?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "18 × 15 = 270"
+  },
+  {
+    "id": 1716,
+    "text": "Is 374 divisible by 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "374 ÷ 12 = 31 (remainder 2)"
+  },
+  {
+    "id": 1717,
+    "text": "Is 144 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1719,
+    "text": "Does 12 + 9 × 8 equal 84?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1721,
+    "text": "Does 5 + 3 × 2 equal 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1723,
+    "text": "Is 252 divisible by 9?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1724,
+    "text": "Is 253 divisible by 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "253 ÷ 12 = 21 (remainder 1)"
+  },
+  {
+    "id": 1726,
+    "text": "Does binary 110 equal 8 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "110₂ = 6"
+  },
+  {
+    "id": 1727,
+    "text": "Does 21 × 8 equal 168?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1728,
+    "text": "Does 10⁴ equal 1000?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10⁴ = 10000"
+  },
+  {
+    "id": 1730,
+    "text": "Does 24 × 15 equal 366?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24 × 15 = 360"
+  },
+  {
+    "id": 1732,
+    "text": "Does 17 × 10 equal 180?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17 × 10 = 170"
+  },
+  {
+    "id": 1733,
+    "text": "Does 5 + 8 × 8 equal 69?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1734,
+    "text": "Does 9³ equal 719?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "9³ = 729"
+  },
+  {
+    "id": 1736,
+    "text": "Does 2⁹ equal 256?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "2⁹ = 512"
+  },
+  {
+    "id": 1737,
+    "text": "Does 10⁵ equal 100000?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1739,
+    "text": "Does 8³ equal 512?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1740,
+    "text": "Does binary 1011 equal 9 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1011₂ = 11"
+  },
+  {
+    "id": 1741,
+    "text": "Do the interior angles of a 3-sided polygon sum to 180°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1742,
+    "text": "Does the Roman numeral XCIX equal 101?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XCIX = 99"
+  },
+  {
+    "id": 1743,
+    "text": "Is the square root of 225 equal to 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1744,
+    "text": "Does 25² equal 615?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "25² = 625"
+  },
+  {
+    "id": 1745,
+    "text": "Does 5 + 7 × 8 equal 61?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1746,
+    "text": "Is 203 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "203 = 7 × 29"
+  },
+  {
+    "id": 1747,
+    "text": "Does 13 + 3 × 3 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1748,
+    "text": "Is the square root of 289 equal to 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√289 = 17"
+  },
+  {
+    "id": 1749,
+    "text": "Does binary 1011 equal 11 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1750,
+    "text": "Does 24 × 13 equal 302?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24 × 13 = 312"
+  },
+  {
+    "id": 1751,
+    "text": "Does binary 1010 equal 10 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1752,
+    "text": "Is 63 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "63 = 3 × 21"
+  },
+  {
+    "id": 1753,
+    "text": "Does the Roman numeral XIX equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1754,
+    "text": "Is 161 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "161 = 7 × 23"
+  },
+  {
+    "id": 1756,
+    "text": "Is 241 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "241 ÷ 8 = 30 (remainder 1)"
+  },
+  {
+    "id": 1757,
+    "text": "Does 6 + 4 × 4 equal 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1759,
+    "text": "Is the square root of 169 equal to 13?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1760,
+    "text": "Does 14 + 8 × 8 equal 176?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 + (8 × 8) = 78"
+  },
+  {
+    "id": 1763,
+    "text": "Does 7³ equal 343?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1764,
+    "text": "Is 117 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "117 = 3 × 39"
+  },
+  {
+    "id": 1765,
+    "text": "Does 22 × 8 equal 176?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1767,
+    "text": "Does 13 + 3 × 2 equal 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1768,
+    "text": "Does 24 × 9 equal 206?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24 × 9 = 216"
+  },
+  {
+    "id": 1769,
+    "text": "Is 191 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1770,
+    "text": "Does 15² equal 235?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15² = 225"
+  },
+  {
+    "id": 1771,
+    "text": "Is 179 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1773,
+    "text": "Does 22 × 7 equal 154?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1774,
+    "text": "Does 10 + 7 × 3 equal 51?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10 + (7 × 3) = 31"
+  },
+  {
+    "id": 1775,
+    "text": "Is 168 divisible by 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1776,
+    "text": "Is 99 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "99 = 3 × 33"
+  },
+  {
+    "id": 1777,
+    "text": "Does binary 100000 equal 32 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1779,
+    "text": "Does binary 11111 equal 31 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1780,
+    "text": "Does 4 + 4 × 8 equal 64?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "4 + (4 × 8) = 36"
+  },
+  {
+    "id": 1785,
+    "text": "Does 14 × 12 equal 168?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1786,
+    "text": "Does 8³ equal 504?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "8³ = 512"
+  },
+  {
+    "id": 1787,
+    "text": "Is 61 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1789,
+    "text": "Is 83 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1790,
+    "text": "Does 22 × 11 equal 252?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "22 × 11 = 242"
+  },
+  {
+    "id": 1791,
+    "text": "Does 26 × 8 equal 208?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1793,
+    "text": "Is 71 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1794,
+    "text": "Is the square root of 225 equal to 13?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√225 = 15"
+  },
+  {
+    "id": 1795,
+    "text": "Does 2¹⁰ equal 1024?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1798,
+    "text": "Is 159 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "159 = 3 × 53"
+  },
+  {
+    "id": 1799,
+    "text": "Does 5⁴ equal 625?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1800,
+    "text": "Is 211 divisible by 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "211 ÷ 11 = 19 (remainder 2)"
+  },
+  {
+    "id": 1802,
+    "text": "Is 253 divisible by 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "253 ÷ 7 = 36 (remainder 1)"
+  },
+  {
+    "id": 1803,
+    "text": "Does 14 × 10 equal 140?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1804,
+    "text": "Does 8 + 4 × 5 equal 60?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "8 + (4 × 5) = 28"
+  },
+  {
+    "id": 1805,
+    "text": "Does 17 + 3 × 2 equal 23?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1806,
+    "text": "Does the Roman numeral MMXX equal 2010?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "MMXX = 2020"
+  },
+  {
+    "id": 1808,
+    "text": "Does 8 + 3 × 4 equal 44?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "8 + (3 × 4) = 20"
+  },
+  {
+    "id": 1809,
+    "text": "Is the square root of 625 equal to 25?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1812,
+    "text": "Is 235 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "235 ÷ 9 = 26 (remainder 1)"
+  },
+  {
+    "id": 1816,
+    "text": "Does 21 × 7 equal 137?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "21 × 7 = 147"
+  },
+  {
+    "id": 1817,
+    "text": "Is 37 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1818,
+    "text": "Does the Roman numeral MM equal 1000?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "MM = 2000"
+  },
+  {
+    "id": 1819,
+    "text": "Does the Roman numeral CX equal 110?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1820,
+    "text": "Is the square root of 324 equal to 20?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√324 = 18"
+  },
+  {
+    "id": 1823,
+    "text": "Is 198 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1825,
+    "text": "Is 127 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1826,
+    "text": "Is 135 divisible by 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "135 ÷ 7 = 19 (remainder 2)"
+  },
+  {
+    "id": 1828,
+    "text": "Does 14² equal 208?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14² = 196"
+  },
+  {
+    "id": 1829,
+    "text": "Does 27 × 11 equal 297?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1831,
+    "text": "Does 25 × 7 equal 175?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1832,
+    "text": "Is 183 divisible by 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "183 ÷ 7 = 26 (remainder 1)"
+  },
+  {
+    "id": 1835,
+    "text": "Does 23 × 11 equal 253?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1837,
+    "text": "Is 163 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1838,
+    "text": "Does 13 × 15 equal 189?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "13 × 15 = 195"
+  },
+  {
+    "id": 1839,
+    "text": "Is 143 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1840,
+    "text": "Does binary 101 equal 9 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "101₂ = 5"
+  },
+  {
+    "id": 1841,
+    "text": "Does 26 × 7 equal 182?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1842,
+    "text": "Is 193 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "193 ÷ 8 = 24 (remainder 1)"
+  },
+  {
+    "id": 1843,
+    "text": "Is 41 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1844,
+    "text": "Does binary 1100 equal 16 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1100₂ = 12"
+  },
+  {
+    "id": 1845,
+    "text": "Is the square root of 484 equal to 22?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1848,
+    "text": "Does 4³ equal 48?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "4³ = 64"
+  },
+  {
+    "id": 1849,
+    "text": "Does 25 × 13 equal 325?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1850,
+    "text": "Do the interior angles of a 5-sided polygon sum to 450°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(5 − 2) × 180° = 540°"
+  },
+  {
+    "id": 1851,
+    "text": "Does the Roman numeral XCIX equal 99?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1852,
+    "text": "Is 201 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "201 = 3 × 67"
+  },
+  {
+    "id": 1855,
+    "text": "Is 227 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "text": "Is 362 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "362 ÷ 9 = 40 (remainder 2)"
+  },
+  {
+    "id": 1857,
+    "text": "Does binary 10000 equal 16 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1858,
+    "text": "Does 18² equal 336?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "18² = 324"
+  },
+  {
+    "id": 1859,
+    "text": "Does 2⁶ equal 64?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1860,
+    "text": "Is 182 divisible by 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "182 ÷ 15 = 12 (remainder 2)"
+  },
+  {
+    "id": 1861,
+    "text": "Does 16 × 9 equal 144?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1864,
+    "text": "Is the square root of 256 equal to 18?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√256 = 16"
+  },
+  {
+    "id": 1867,
+    "text": "Is 137 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1868,
+    "text": "Does 15 + 9 × 6 equal 144?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 + (9 × 6) = 69"
+  },
+  {
+    "id": 1869,
+    "text": "Is 233 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1870,
+    "text": "Is 182 divisible by 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "182 ÷ 12 = 15 (remainder 2)"
+  },
+  {
+    "id": 1871,
+    "text": "Is the square root of 289 equal to 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1872,
+    "text": "Is the square root of 361 equal to 17?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√361 = 19"
+  },
+  {
+    "id": 1873,
+    "text": "Does 24 × 14 equal 336?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1874,
+    "text": "Does binary 10000 equal 20 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10000₂ = 16"
+  },
+  {
+    "id": 1875,
+    "text": "Does 15 + 5 × 6 equal 45?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1876,
+    "text": "Is 51 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "51 = 3 × 17"
+  },
+  {
+    "id": 1877,
+    "text": "Is 109 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1878,
+    "text": "Does 21 × 10 equal 220?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "21 × 10 = 210"
+  },
+  {
+    "id": 1880,
+    "text": "Does 14 + 3 × 5 equal 85?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 + (3 × 5) = 29"
+  },
+  {
+    "id": 1881,
+    "text": "Does 19 × 13 equal 247?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1882,
+    "text": "Does 9 + 4 × 3 equal 39?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "9 + (4 × 3) = 21"
+  },
+  {
+    "id": 1883,
+    "text": "Is 440 divisible by 11?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1884,
+    "text": "Does 25 × 6 equal 156?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "25 × 6 = 150"
+  },
+  {
+    "id": 1885,
+    "text": "Is 31 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1886,
+    "text": "Is 123 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "123 = 3 × 41"
+  },
+  {
+    "id": 1888,
+    "text": "Does 27 × 6 equal 172?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "27 × 6 = 162"
+  },
+  {
+    "id": 1889,
+    "text": "Is 101 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1890,
+    "text": "Is the square root of 144 equal to 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√144 = 12"
+  },
+  {
+    "id": 1891,
+    "text": "Is 204 divisible by 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1892,
+    "text": "Does 12 + 5 × 6 equal 102?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "12 + (5 × 6) = 42"
+  },
+  {
+    "id": 1893,
+    "text": "Is 113 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1895,
+    "text": "Is 231 divisible by 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1896,
+    "text": "Does 21 × 6 equal 136?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "21 × 6 = 126"
+  },
+  {
+    "id": 1897,
+    "text": "Does 12 + 5 × 4 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1898,
+    "text": "Does the Roman numeral XIV equal 16?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XIV = 14"
+  },
+  {
+    "id": 1899,
+    "text": "Is 128 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1902,
+    "text": "Is 195 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "195 = 3 × 65"
+  },
+  {
+    "id": 1904,
+    "text": "Does binary 11111 equal 29 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "11111₂ = 31"
+  },
+  {
+    "id": 1905,
+    "text": "Is 23 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1906,
+    "text": "Does 19 × 11 equal 215?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "19 × 11 = 209"
+  },
+  {
+    "id": 1907,
+    "text": "Is 272 divisible by 8?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1908,
+    "text": "Does 13 + 8 × 4 equal 84?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "13 + (8 × 4) = 45"
+  },
+  {
+    "id": 1909,
+    "text": "Does 15 × 13 equal 195?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1912,
+    "text": "Does 5³ equal 75?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "5³ = 125"
+  },
+  {
+    "id": 1914,
+    "text": "Does 20² equal 396?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "20² = 400"
+  },
+  {
+    "id": 1916,
+    "text": "Does 24² equal 588?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24² = 576"
+  },
+  {
+    "id": 1917,
+    "text": "Does 16² equal 256?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1918,
+    "text": "Does 13 + 8 × 6 equal 126?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "13 + (8 × 6) = 61"
+  },
+  {
+    "id": 1919,
+    "text": "Does binary 110 equal 6 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1920,
+    "text": "Does 24 × 10 equal 234?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24 × 10 = 240"
+  },
+  {
+    "id": 1922,
+    "text": "Is 207 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "207 = 3 × 69"
+  },
+  {
+    "id": 1924,
+    "text": "Does 10 + 9 × 7 equal 133?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10 + (9 × 7) = 73"
+  },
+  {
+    "id": 1925,
+    "text": "Is 17 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1926,
+    "text": "Does binary 111 equal 9 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "111₂ = 7"
+  },
+  {
+    "id": 1928,
+    "text": "Does 27 × 8 equal 210?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "27 × 8 = 216"
+  },
+  {
+    "id": 1930,
+    "text": "Does 14 + 8 × 2 equal 44?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 + (8 × 2) = 30"
+  },
+  {
+    "id": 1931,
+    "text": "Does 13 + 6 × 7 equal 55?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1932,
+    "text": "Do the interior angles of a 8-sided polygon sum to 990°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(8 − 2) × 180° = 1080°"
+  },
+  {
+    "id": 1933,
+    "text": "Is 324 divisible by 9?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1934,
+    "text": "Do the interior angles of a 3-sided polygon sum to 270°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(3 − 2) × 180° = 180°"
+  },
+  {
+    "id": 1935,
+    "text": "Does 22 × 6 equal 132?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1936,
+    "text": "Do the interior angles of a 10-sided polygon sum to 1530°?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "(10 − 2) × 180° = 1440°"
+  },
+  {
+    "id": 1937,
+    "text": "Does the Roman numeral XLII equal 42?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1938,
+    "text": "Is 451 divisible by 15?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "451 ÷ 15 = 30 (remainder 1)"
+  },
+  {
+    "id": 1941,
+    "text": "Is 73 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1942,
+    "text": "Is 129 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "129 = 3 × 43"
+  },
+  {
+    "id": 1944,
+    "text": "Does 6 + 8 × 2 equal 28?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "6 + (8 × 2) = 22"
+  },
+  {
+    "id": 1946,
+    "text": "Is 169 divisible by 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "169 ÷ 12 = 14 (remainder 1)"
+  },
+  {
+    "id": 1949,
+    "text": "Is 149 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1950,
+    "text": "Does 11² equal 125?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "11² = 121"
+  },
+  {
+    "id": 1951,
+    "text": "Does 15² equal 225?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1952,
+    "text": "Does 21² equal 445?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "21² = 441"
+  },
+  {
+    "id": 1953,
+    "text": "Does 2⁹ equal 512?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1955,
+    "text": "Does 22² equal 484?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1957,
+    "text": "Does 4⁴ equal 256?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1958,
+    "text": "Does 17 × 12 equal 214?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17 × 12 = 204"
+  },
+  {
+    "id": 1959,
+    "text": "Is 181 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1961,
+    "text": "Does 13 + 5 × 5 equal 38?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1965,
+    "text": "Does binary 1110 equal 14 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1966,
+    "text": "Is 154 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "154 ÷ 8 = 19 (remainder 2)"
+  },
+  {
+    "id": 1967,
+    "text": "Is the square root of 576 equal to 24?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1969,
+    "text": "Do the interior angles of a 5-sided polygon sum to 540°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1971,
+    "text": "Does 23 × 9 equal 207?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1972,
+    "text": "Does the Roman numeral CX equal 90?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "CX = 110"
+  },
+  {
+    "id": 1974,
+    "text": "Does 17² equal 279?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "17² = 289"
+  },
+  {
+    "id": 1975,
+    "text": "Does 2⁷ equal 128?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1976,
+    "text": "Is 137 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "137 ÷ 8 = 17 (remainder 1)"
+  },
+  {
+    "id": 1977,
+    "text": "Does 21 × 15 equal 315?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1978,
+    "text": "Is 350 divisible by 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "350 ÷ 12 = 29 (remainder 2)"
+  },
+  {
+    "id": 1979,
+    "text": "Does 25 × 9 equal 225?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1981,
+    "text": "Does the Roman numeral CM equal 900?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1982,
+    "text": "Does 15 × 8 equal 110?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1985,
+    "text": "Does 20 × 14 equal 280?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1986,
+    "text": "Does the Roman numeral XXIV equal 26?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XXIV = 24"
+  },
+  {
+    "id": 1987,
+    "text": "Does 6 + 4 × 7 equal 34?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1988,
+    "text": "Does the Roman numeral DC equal 400?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "DC = 600"
+  },
+  {
+    "id": 1990,
+    "text": "Does 16 + 7 × 5 equal 115?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16 + (7 × 5) = 51"
+  },
+  {
+    "id": 1992,
+    "text": "Does 14 × 11 equal 148?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "14 × 11 = 154"
+  },
+  {
+    "id": 1993,
+    "text": "Is 211 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1994,
+    "text": "Is 254 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "254 ÷ 9 = 28 (remainder 2)"
+  },
+  {
+    "id": 1995,
+    "text": "Does 11 + 8 × 4 equal 43?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1996,
+    "text": "Does 23² equal 533?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "23² = 529"
+  },
+  {
+    "id": 1997,
+    "text": "Does 8 + 4 × 6 equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 1998,
+    "text": "Does 27 × 7 equal 199?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "27 × 7 = 189"
+  },
+  {
+    "id": 1999,
+    "text": "Is the square root of 361 equal to 19?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2003,
+    "text": "Does 16 × 14 equal 224?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2004,
+    "text": "Is 255 divisible by 11?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "255 ÷ 11 = 23 (remainder 2)"
+  },
+  {
+    "id": 2005,
+    "text": "Does 7 + 5 × 2 equal 17?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2006,
+    "text": "Does 26 × 14 equal 358?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "26 × 14 = 364"
+  },
+  {
+    "id": 2007,
+    "text": "Does 25² equal 625?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2008,
+    "text": "Does 16 × 8 equal 138?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16 × 8 = 128"
+  },
+  {
+    "id": 2009,
+    "text": "Is 157 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2010,
+    "text": "Does the Roman numeral XC equal 110?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "XC = 90"
+  },
+  {
+    "id": 2011,
+    "text": "Is 139 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2012,
+    "text": "Is 111 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "111 = 3 × 37"
+  },
+  {
+    "id": 2014,
+    "text": "Does 7 + 9 × 8 equal 128?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "7 + (9 × 8) = 79"
+  },
+  {
+    "id": 2015,
+    "text": "Does 24² equal 576?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2016,
+    "text": "Is 133 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "133 = 7 × 19"
+  },
+  {
+    "id": 2018,
+    "text": "Does 15 × 14 equal 220?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 × 14 = 210"
+  },
+  {
+    "id": 2019,
+    "text": "Is 29 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2021,
+    "text": "Is 196 divisible by 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2022,
+    "text": "Is the square root of 121 equal to 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√121 = 11"
+  },
+  {
+    "id": 2025,
+    "text": "Is 420 divisible by 15?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2026,
+    "text": "Does 18 × 11 equal 208?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "18 × 11 = 198"
+  },
+  {
+    "id": 2027,
+    "text": "Does 21² equal 441?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2029,
+    "text": "Does 6 + 7 × 8 equal 62?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2030,
+    "text": "Is 27 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "27 = 3 × 9"
+  },
+  {
+    "id": 2031,
+    "text": "Is 182 divisible by 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2034,
+    "text": "Does 18 × 14 equal 258?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "18 × 14 = 252"
+  },
+  {
+    "id": 2035,
+    "text": "Is the square root of 400 equal to 20?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2036,
+    "text": "Does 8 + 9 × 3 equal 51?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "8 + (9 × 3) = 35"
+  },
+  {
+    "id": 2037,
+    "text": "Is 97 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2038,
+    "text": "Is 39 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "39 = 3 × 13"
+  },
+  {
+    "id": 2039,
+    "text": "Does 20 × 15 equal 300?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2040,
+    "text": "Is 187 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "187 = 11 × 17"
+  },
+  {
+    "id": 2041,
+    "text": "Does binary 101 equal 5 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2042,
+    "text": "Is 231 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "231 = 3 × 77"
+  },
+  {
+    "id": 2044,
+    "text": "Is the square root of 400 equal to 22?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√400 = 20"
+  },
+  {
+    "id": 2045,
+    "text": "Is 103 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2046,
+    "text": "Is 326 divisible by 9?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "326 ÷ 9 = 36 (remainder 2)"
+  },
+  {
+    "id": 2047,
+    "text": "Is 133 divisible by 7?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2048,
+    "text": "Does binary 1010 equal 8 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1010₂ = 10"
+  },
+  {
+    "id": 2049,
+    "text": "Does the Roman numeral MMXX equal 2020?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2050,
+    "text": "Is 237 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "237 = 3 × 79"
+  },
+  {
+    "id": 2051,
+    "text": "Does binary 111 equal 7 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2052,
+    "text": "Does the Roman numeral MD equal 1400?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "MD = 1500"
+  },
+  {
+    "id": 2053,
+    "text": "Does 12 + 7 × 6 equal 54?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2054,
+    "text": "Does the Roman numeral CD equal 600?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "CD = 400"
+  },
+  {
+    "id": 2055,
+    "text": "Does 22 × 15 equal 330?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2056,
+    "text": "Does binary 10010 equal 16 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10010₂ = 18"
+  },
+  {
+    "id": 2057,
+    "text": "Is the square root of 196 equal to 14?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2059,
+    "text": "Does the Roman numeral XLIX equal 49?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2060,
+    "text": "Does 15 + 4 × 4 equal 76?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "15 + (4 × 4) = 31"
+  },
+  {
+    "id": 2061,
+    "text": "Do the interior angles of a 12-sided polygon sum to 1800°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2062,
+    "text": "Does binary 1101 equal 17 in decimal?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "1101₂ = 13"
+  },
+  {
+    "id": 2063,
+    "text": "Does 23 × 14 equal 322?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2065,
+    "text": "Do the interior angles of a 8-sided polygon sum to 1080°?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2067,
+    "text": "Does 16 × 10 equal 160?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2069,
+    "text": "Does 18 × 7 equal 126?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2070,
+    "text": "Does 6 + 7 × 5 equal 65?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "6 + (7 × 5) = 41"
+  },
+  {
+    "id": 2071,
+    "text": "Does the Roman numeral CD equal 400?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2072,
+    "text": "Is 282 divisible by 8?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "282 ÷ 8 = 35 (remainder 2)"
+  },
+  {
+    "id": 2073,
+    "text": "Does 17² equal 289?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2074,
+    "text": "Does 7 + 4 × 8 equal 88?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "7 + (4 × 8) = 39"
+  },
+  {
+    "id": 2075,
+    "text": "Does binary 1100 equal 12 in decimal?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2076,
+    "text": "Does 10⁵ equal 10000?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "10⁵ = 100000"
+  },
+  {
+    "id": 2077,
+    "text": "Does 9³ equal 729?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2078,
+    "text": "Is 81 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "81 = 3 × 27"
+  },
+  {
+    "id": 2080,
+    "text": "Is 217 a prime number?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "217 = 7 × 31"
+  },
+  {
+    "id": 2081,
+    "text": "Is 67 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2084,
+    "text": "Does 19 × 9 equal 165?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "19 × 9 = 171"
+  },
+  {
+    "id": 2085,
+    "text": "Is 229 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2087,
+    "text": "Does 2⁵ equal 32?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2088,
+    "text": "Is 225 divisible by 7?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "225 ÷ 7 = 32 (remainder 1)"
+  },
+  {
+    "id": 2089,
+    "text": "Does 27 × 12 equal 324?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2090,
+    "text": "Does 2⁴ equal 12?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "2⁴ = 16"
+  },
+  {
+    "id": 2091,
+    "text": "Is 151 a prime number?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2092,
+    "text": "Does 27 × 9 equal 249?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "27 × 9 = 243"
+  },
+  {
+    "id": 2093,
+    "text": "Is the square root of 144 equal to 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2094,
+    "text": "Does 2⁸ equal 128?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "2⁸ = 256"
+  },
+  {
+    "id": 2095,
+    "text": "Does the Roman numeral MM equal 2000?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2096,
+    "text": "Does 16 × 15 equal 230?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "16 × 15 = 240"
+  },
+  {
+    "id": 2097,
+    "text": "Is 300 divisible by 12?",
+    "answer": true,
+    "category": "Math & Logic",
+    "level": 3
+  },
+  {
+    "id": 2098,
+    "text": "Does 24 × 7 equal 178?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "24 × 7 = 168"
+  },
+  {
+    "id": 2100,
+    "text": "Is the square root of 529 equal to 25?",
+    "answer": false,
+    "category": "Math & Logic",
+    "level": 3,
+    "explanation": "√529 = 23"
+  }
+]

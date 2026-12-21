@@ -80,7 +80,7 @@ public struct HomeView: View {
                                 Circle()
                                     .fill(Theme.accent.opacity(0.14))
                                     .frame(width: 68, height: 68)
-                                Image(systemName: "eye")
+                                Image(systemName: engine.settings.exerciseMode.symbolName)
                                     .font(.system(size: 30, weight: .light))
                                     .foregroundStyle(Theme.accent)
                             }
@@ -89,14 +89,23 @@ public struct HomeView: View {
                                 .font(.system(size: 30, weight: .semibold, design: .rounded))
                                 .foregroundStyle(Theme.textPrimary)
 
-                            Text("\(L10n.t(.subtitleQuiz, lang: lang)) • \(engine.totalAvailableQuestions)")
+                            Text("\(engine.settings.estimatedDurationLabel) • \(engine.settings.exerciseMode.subtitle(lang: lang)) • \(engine.totalAvailableQuestions)")
                                 .font(.subheadline)
                                 .foregroundStyle(Theme.textSecondary)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.82)
+                                .padding(.horizontal, 16)
                         }
                         .padding(.top, 8)
 
                         // Daily Goal & Workday Streak card
                         dailyProgressCard
+
+                        // Break Mode selector (Eyes / Neck / Back / Mix)
+                        ExerciseModeSelectorCard(
+                            selectedMode: $engine.settings.exerciseMode,
+                            language: lang
+                        )
 
                         // Topic filter chips (Curiosity Gap trivia categories)
                         categorySelectorCard
@@ -108,8 +117,8 @@ public struct HomeView: View {
                                 .foregroundStyle(Theme.accent)
 
                             ruleRow(number: "1", text: L10n.t(.rule1, lang: lang))
-                            ruleRow(number: "2", text: L10n.t(.rule2, lang: lang))
-                            ruleRow(number: "3", text: L10n.t(.rule3, lang: lang))
+                            ruleRow(number: "2", text: engine.settings.exerciseMode.rule2Text(lang: lang))
+                            ruleRow(number: "3", text: engine.settings.exerciseMode.rule3Text(lang: lang))
 
                             HStack(spacing: 6) {
                                 Image(systemName: "lock.shield.fill")
@@ -188,7 +197,7 @@ public struct HomeView: View {
                         }
                     } else {
                         Button(action: onStart) {
-                            Text(L10n.t(.startQuiz, lang: lang))
+                            Text(engine.settings.exerciseMode.startButtonTitle(lang: lang))
                                 .font(.headline)
                                 .foregroundStyle(Theme.background)
                                 .frame(maxWidth: .infinity)
@@ -213,6 +222,7 @@ public struct HomeView: View {
         .sheet(isPresented: $showingHelp) {
             GazeTutorialSheet(
                 language: lang,
+                initialMode: engine.settings.exerciseMode,
                 onStartLiveTest: onStartLiveTest
             )
         }
@@ -246,9 +256,27 @@ public struct HomeView: View {
             }
 
             VStack(alignment: .leading, spacing: 3) {
-                Text(L10n.t(.todayBreaks, lang: lang))
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Theme.textPrimary)
+                HStack(spacing: 6) {
+                    Text(L10n.t(.todayBreaks, lang: lang))
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Theme.textPrimary)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.85)
+
+                    if breaksToday >= goal {
+                        HStack(spacing: 3) {
+                            Image(systemName: "checkmark.circle.fill")
+                                .font(.caption2)
+                            Text(L10n.t(.goalCompletedBadge, lang: lang))
+                                .font(.caption2.weight(.semibold))
+                                .lineLimit(1)
+                        }
+                        .foregroundStyle(Theme.hitGreen)
+                        .padding(.horizontal, 7)
+                        .padding(.vertical, 2)
+                        .background(Theme.hitGreen.opacity(0.16), in: Capsule())
+                    }
+                }
                 Text("\(L10n.t(.workdayStreak, lang: lang)): \(streak)d")
                     .font(.caption)
                     .foregroundStyle(Theme.textSecondary)
@@ -277,34 +305,55 @@ public struct HomeView: View {
     // MARK: - Category Selector Chips
 
     private var categorySelectorCard: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        let columns = [
+            GridItem(.flexible(), spacing: 8),
+            GridItem(.flexible(), spacing: 8)
+        ]
+
+        return VStack(alignment: .leading, spacing: 10) {
             Text(L10n.t(.categoriesTitle, lang: lang))
                 .font(.footnote.weight(.semibold))
                 .foregroundStyle(Theme.accent)
 
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 8) {
-                    ForEach(QuizCategory.allCases) { category in
-                        let isSelected = engine.settings.selectedCategories.contains(category)
-                        Button {
-                            toggleCategory(category)
-                        } label: {
-                            HStack(spacing: 6) {
-                                Image(systemName: category.symbolName)
-                                    .font(.caption2)
-                                Text(category.label(lang: lang))
-                                    .font(.caption.weight(.semibold))
+            LazyVGrid(columns: columns, spacing: 8) {
+                ForEach(QuizCategory.allCases) { category in
+                    let isSelected = engine.settings.selectedCategories.contains(category)
+                    Button {
+                        toggleCategory(category)
+                    } label: {
+                        HStack(spacing: 6) {
+                            Image(systemName: category.symbolName)
+                                .font(.caption2.weight(.semibold))
+                                .foregroundStyle(isSelected ? Theme.accent : Theme.textSecondary.opacity(0.8))
+                            Text(category.label(lang: lang))
+                                .font(.caption.weight(isSelected ? .semibold : .medium))
+                                .foregroundStyle(isSelected ? Theme.textPrimary : Theme.textSecondary)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.82)
+                            Spacer(minLength: 0)
+                            if isSelected {
+                                Image(systemName: "checkmark")
+                                    .font(.system(size: 10, weight: .bold))
+                                    .foregroundStyle(Theme.accent)
                             }
-                            .foregroundStyle(isSelected ? Theme.background : Theme.textSecondary)
-                            .padding(.horizontal, 12)
-                            .padding(.vertical, 8)
-                            .background(
-                                isSelected ? Theme.accent : Theme.surfaceElevated,
-                                in: Capsule()
-                            )
                         }
-                        .buttonStyle(.plain)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 9)
+                        .frame(maxWidth: .infinity)
+                        .background(
+                            isSelected ? Theme.accent.opacity(0.10) : Theme.surfaceElevated,
+                            in: RoundedRectangle(cornerRadius: 12)
+                        )
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 12)
+                                .stroke(
+                                    isSelected ? Theme.accent.opacity(0.75) : Theme.textSecondary.opacity(0.16),
+                                    lineWidth: isSelected ? 1.2 : 1
+                                )
+                        )
                     }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(isSelected ? .isSelected : [])
                 }
             }
         }

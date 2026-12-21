@@ -1,1 +1,1 @@
-"NSCameraUsageDescription" = "iLoveEyes usa la cámara frontal TrueDepth para detectar tu mirada (izquierda/derecha) durante la pausa visual. Procesamiento 100 % en el dispositivo: no se graba ni envía ningún vídeo.";
+"NSCameraUsageDescription" = "iLoveEyes usa la cámara frontal TrueDepth para detectar tu mirada, movimiento de cabeza e inclinación del torso durante tus pausas de 2 min. Procesamiento 100 % en el dispositivo: no se graba ni envía ningún vídeo.";
