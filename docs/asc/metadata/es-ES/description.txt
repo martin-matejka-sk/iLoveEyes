@@ -1,0 +1,24 @@
+Regala a tus ojos, cuello y espalda un reset de 2 minutos sin tocar la pantalla.
+iLoveReset (antes iLoveEyes) convierte tus pausas saludables frente al ordenador en un ágil quiz de Sí/No controlado por la cámara frontal TrueDepth de tu iPhone.
+
+Mirar la pantalla todo el día cansa la vista, tensa el cuello y sobrecarga la espalda. En lugar de hacer scroll sin fin en tu descanso, elige un modo de 2 minutos y muévete de forma natural:
+
+4 MODOS DE PAUSA GUIADA
+• Ojos: Enfoca a más de 2 metros más allá del borde del iPhone (Izquierda = NO, Derecha = SÍ) manteniendo la cabeza quieta para relajar la fatiga visual.
+• Cuello: Inclina suavemente la oreja hacia el hombro O gira la cabeza a izquierda/derecha y mantén 2 segundos — ambos movimientos se detectan automáticamente.
+• Espalda: Deja el teléfono firme frente a ti, inclina todo el torso sentado hacia izquierda/derecha y mantén 2 segundos para estirar la columna.
+• Mix: Un reset completo de arriba abajo (Ojos → Cuello → Espalda) con avisos claros de transición.
+
+DISEÑADO PARA JORNADAS REALES
+• Mecánica Hold-to-Stretch: Anillo de retención de 2 segundos con sonido zen y háptica suave para estirar sin prisas, incluso al girar la cabeza.
+• Equilibrio inteligente 50/50: Las rondas de estiramiento equilibran izquierda (NO) y derecha (SÍ) para aliviar ambos lados por igual.
+• Más de 1.400 preguntas curiosas: Ciencia, Historia, Naturaleza, Geografía, Cuerpo y mitos, y Cálculo opcional en 13 idiomas con explicación breve.
+• Recordatorios y Snooze en 1 toque: Programa tu horario laboral (Lun–Vie) e intervalos (20 / 45 / 60 min) con Snooze desde la pantalla bloqueada.
+• Racha laboral sin estrés: Los fines de semana nunca rompen tu racha.
+• 100 % gratis: Sin suscripciones, sin cuentas, sin anuncios.
+
+PRIVACIDAD TOTAL (100 % EN EL DISPOSITIVO)
+iLoveReset usa Apple ARKit y la cámara TrueDepth (iPhone con Face ID) solo en memoria RAM en tiempo real. Nunca se graban, almacenan ni envían vídeos, fotos ni datos faciales.
+
+AVISO
+iLoveReset es una app de bienestar general para fomentar pausas regulares frente a pantallas. No es un dispositivo médico ni diagnostica, trata o previene enfermedades.

@@ -1,0 +1,24 @@
+Give your eyes, neck, and back a 2-minute hands-free reset — without touching your screen.
+iLoveReset (formerly iLoveEyes) turns healthy desk breaks into a smart, engaging Yes/No trivia micro-session powered by your iPhone's front TrueDepth camera.
+
+Staring at a monitor all day locks your eye muscles, stiffens your neck, and tightens your spine. Instead of doomscrolling on your break, pick a 2-minute mode and move naturally while answering curiosity-gap questions:
+
+4 GUIDED BREAK MODES
+• Eyes: Focus 2+ meters past the edge of your iPhone (Left = NO, Right = YES) while keeping your head steady to relax close-up eye strain.
+• Neck: Gently tilt your ear toward your shoulder OR turn your head left/right and hold 2 seconds — both neck movements are detected automatically.
+• Back: Keep your phone steady in front of you, lean your whole upper body left/right, and hold 2 seconds for a seated spinal side stretch.
+• Mix: One complete top-down desk break (Eyes → Neck → Back) with clear transition cues and balanced left/right stretching.
+
+BUILT FOR REAL WORKDAYS
+• Hold-to-Stretch Mechanic: Smooth 2-second hold ring with soft zen chimes and haptics so you stretch safely without rushing — even when looking away during head turns.
+• Smart 50/50 Side Balance: Stretch rounds quietly balance Left (NO) and Right (YES) answers so both sides of your neck and spine get equal relief.
+• 1,400+ Curiosity Trivia Questions: Science, History, Nature, Geography, Body & Myths, and optional Mental Math across 13 languages, complete with crisp 1-sentence explanations.
+• Workday Reminders & One-Tap Snooze: Schedule work hours (Mon–Fri) and intervals (20 / 45 / 60 min) with instant Lock Screen Snooze (+10 / +30 min).
+• Stress-Free Workday Streak: Track your daily reset goal without weekends ever breaking your streak.
+• 100% Free: No subscriptions, no accounts, no ads.
+
+PRIVACY BY DESIGN (100% ON-DEVICE)
+iLoveReset uses Apple's ARKit and the front TrueDepth camera (Face ID iPhones) solely in volatile memory (RAM) to detect gaze, head orientation, and torso lean in real time. Zero video, photos, face meshes, or biometric data are ever recorded, stored, or transmitted. App Privacy: Data Not Collected.
+
+DISCLAIMER
+iLoveReset is a general wellness and desk-break companion designed to encourage regular eye, neck, and back breaks from digital displays. It is not a medical device and does not diagnose, treat, cure, or prevent any medical condition.

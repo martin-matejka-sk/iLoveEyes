@@ -1,0 +1,10 @@
+iLoveEyes agora é iLoveReset!
+
+Expandimos sua pausa de 2 minutos sem mãos dos olhos para toda a parte superior do corpo:
+• NOVO seletor de modo na tela inicial: Olhos, Pescoço, Costas ou Mix.
+• NOVO modo Pescoço: Incline a orelha ao ombro OU vire a cabeça para esquerda/direita — ambos detectados automaticamente.
+• NOVO modo Costas: Alongamento lateral do tronco sentado com calibração de postura.
+• NOVO modo Mix (Olhos → Pescoço → Costas): Reset completo de 2 minutos com cartões de transição claros.
+• Hold-to-Stretch e equilíbrio 50/50: Confirmação suave de 2 segundos com áudio/háptica e alongamento equilibrado.
+• Guia animado (?) atualizado para Olhos, Pescoço e Costas, além de correção ao abrir por notificações do iOS.
+• Todas as suas configurações, calibração e sequência permanecem intactas!

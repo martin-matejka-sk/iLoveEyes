@@ -1,0 +1,24 @@
+Dopraj očiam, krku a chrbtu 2-minútový hands-free reset od monitora — úplne bez dotyku displeja.
+iLoveReset (predtým iLoveEyes) premieňa zdravú pracovnú prestávku na chytrý Áno/Nie kvíz ovládaný prednou TrueDepth kamerou iPhonu.
+
+Celodenné sedenie pri obrazovke unavuje oči, stuhne z neho šija a trpí chrbtica. Namiesto bezcieľneho scrollovania si vyber jeden zo 4 režimov a rozhýb sa pri zaujímavých otázkach:
+
+4 REŽIMY MIKRO-PAUZY
+• Oči: Zaostri 2+ metre mimo okraj iPhonu (Vľavo = NIE, Vpravo = ÁNO) s nehybnou hlavou a uvoľni zaostrovacie svaly.
+• Krk: Nakloň ucho k ramenu ALEBO plynulo otoč hlavu do strany a podrž 2 sekundy — kamera rozpozná oba pohyby automaticky.
+• Chrbát: Polož telefón pred seba, nakloň celý trup v sede doľava/doprava a podrž 2 sekundy pre bočný strečing chrbtice.
+• Mix: Kompletný 2-minútový reset zhora nadol (Oči → Krk → Chrbát) v jednom sedení s výrazným prechodom medzi partiami.
+
+NAVRHNUTÉ PRE PRACOVNÝ DEŇ
+• Hold-to-Stretch: Plynulý 2-sekundový prstenec výdrže s jemným zen zvukom a haptikou — vieš, kedy si v správnej polohe, aj keď otočíš hlavu nabok.
+• Chytré 50/50 vyváženie strán: V strečingových kolách aplikácia vyvažuje ľavú a pravú stranu, aby si telo pretiahol rovnomerne.
+• Vyše 1 400 zvedavostných otázok: Veda, História, Príroda, Geografia, Telo a mýty a voliteľná Matematika v 13 jazykoch s krátkym vysvetlením.
+• Pripomienky a Snooze na 1 klik: Nastav si pracovný čas (Po–Pi), interval (20 / 45 / 60 min) a odlož pauzu priamo zo zamknutej obrazovky.
+• Pracovná séria bez stresu: Všetky režimy sa rátajú do denného cieľa a víkendy tvoju sériu nerozbijú.
+• 100 % zadarmo: Bez predplatného, bez registrácie, bez reklám.
+
+SÚKROMIE NA PRVOM MIESTE (100 % V ZARIADENÍ)
+iLoveReset využíva ARKit a prednú TrueDepth kameru (iPhony s Face ID) výhradne v operačnej pamäti (RAM) na okamžité rozpoznanie pohľadu, polohy hlavy a úklonu trupu. Žiadne video, fotky ani tvárové dáta sa nikdy neukladajú ani nikam neodosielajú.
+
+UPOZORNENIE
+iLoveReset je wellness spoločník na podporu pravidelných prestávok od monitora. Nie je zdravotníckou pomôckou a neslúži na diagnostiku, liečbu ani prevenciu ochorení.

@@ -1,0 +1,24 @@
+Offrez à vos yeux, votre cou et votre dos un reset de 2 minutes — sans jamais toucher l'écran.
+iLoveReset (anciennement iLoveEyes) transforme vos pauses écran en un quiz Oui/Non mains libres propulsé par la caméra frontale TrueDepth de votre iPhone.
+
+Fixer un écran toute la journée fatigue les yeux, raidit la nuque et tend le dos. Plutôt que de scroller pendant votre pause, choisissez un mode de 2 minutes et bougez naturellement :
+
+4 MODES DE PAUSE GUIDÉE
+• Yeux : Regardez à 2+ mètres au-delà du bord de l'iPhone (Gauche = NON, Droite = OUI) en gardant la tête fixe pour relâcher la fatigue visuelle.
+• Cou : Inclinez doucement l'oreille vers l'épaule OU tournez la tête à gauche/droite et maintenez 2 secondes — les deux mouvements sont détectés automatiquement.
+• Dos : Gardez le téléphone stable devant vous, penchez tout le buste assis à gauche/droite et maintenez 2 secondes pour un étirement latéral du dos.
+• Mix : Un reset complet de haut en bas (Yeux → Cou → Dos) avec des transitions visuelles claires.
+
+CONÇU POUR VOS JOURNÉES DE TRAVAIL
+• Hold-to-Stretch : Anneau fluide de 2 secondes avec son zen et retour haptique pour s'étirer sans se presser, même en détournant le regard.
+• Équilibre intelligent 50/50 : Les sessions d'étirement équilibrent gauche (NON) et droite (OUI) pour soulager les deux côtés.
+• Plus de 1 400 questions de culture : Sciences, Histoire, Nature, Géographie, Corps & mythes et Calcul optionnel en 13 langues avec explication courte.
+• Rappels et Snooze en 1 geste : Planifiez vos horaires (Lun–Ven) et intervalles (20 / 45 / 60 min) avec Snooze depuis l'écran verrouillé.
+• Série de jours ouvrés sans stress : Les week-ends ne cassent jamais votre série.
+• 100 % gratuit : Sans abonnement, sans compte, sans publicité.
+
+CONFIDENTIALITÉ PAR CONCEPTION (100 % LOCAL)
+iLoveReset utilise Apple ARKit et la caméra TrueDepth (iPhone avec Face ID) uniquement en mémoire vive (RAM) en temps réel. Aucune vidéo, photo ni donnée faciale n'est jamais enregistrée ou transmise.
+
+AVERTISSEMENT
+iLoveReset est un compagnon de bien-être conçu pour encourager des pauses régulières devant les écrans. Ce n'est pas un dispositif médical.

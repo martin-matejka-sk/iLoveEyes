@@ -1,0 +1,24 @@
+Dê aos seus olhos, pescoço e costas um reset de 2 minutos — sem tocar na tela.
+iLoveReset (antigo iLoveEyes) transforma pausas saudáveis no trabalho em um quiz de Sim/Não sem usar as mãos, movido pela câmera frontal TrueDepth do seu iPhone.
+
+Olhar para a tela o dia todo cansa a vista, enrijece o pescoço e tensiona a coluna. Em vez de rolar o feed na pausa, escolha um modo de 2 minutos e movimente-se naturalmente:
+
+4 MODOS DE PAUSA GUIADA
+• Olhos: Foque a 2+ metros além da borda do iPhone (Esquerda = NÃO, Direita = SIM) mantendo a cabeça parada para relaxar o cansaço visual.
+• Pescoço: Incline suavemente a orelha em direção ao ombro OU vire a cabeça para esquerda/direita e segure 2 segundos — ambos os movimentos são detectados automaticamente.
+• Costas: Mantenha o celular firme à sua frente, incline todo o tronco sentado para esquerda/direita e segure 2 segundos para alongar a coluna.
+• Mix: Um reset completo de cima para baixo (Olhos → Pescoço → Costas) com transições visuais claras.
+
+FEITO PARA DIAS REAIS DE TRABALHO
+• Hold-to-Stretch: Anel suave de 2 segundos com som zen e háptica para alongar sem pressa, mesmo ao virar a cabeça.
+• Equilíbrio inteligente 50/50: As rodadas de alongamento equilibram esquerda (NÃO) e direita (SIM) para aliviar ambos os lados igualmente.
+• Mais de 1.400 perguntas curiosas: Ciência, História, Natureza, Geografia, Corpo e mitos e Cálculo opcional em 13 idiomas com explicação curta.
+• Lembretes e Soneca em 1 toque: Configure seu expediente (Seg–Sex) e intervalos (20 / 45 / 60 min) com soneca na tela bloqueada.
+• Sequência sem estresse: Os fins de semana nunca quebram sua sequência.
+• 100% grátis: Sem assinaturas, sem contas, sem anúncios.
+
+PRIVACIDADE TOTAL (100% NO DISPOSITIVO)
+iLoveReset usa Apple ARKit e a câmera TrueDepth (iPhones com Face ID) apenas na memória RAM em tempo real. Nenhum vídeo, foto ou dado facial é gravado, armazenado ou enviado.
+
+AVISO
+iLoveReset é um companheiro de bem-estar para incentivar pausas regulares das telas. Não é um dispositivo médico.

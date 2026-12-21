@@ -1,0 +1,10 @@
+iLoveEyes zmienia nazwę na iLoveReset!
+
+Rozszerzyliśmy 2-minutową przerwę bez użycia rąk z oczu na całą górną część ciała:
+• NOWY przełącznik trybów na ekranie głównym: Oczy, Szyja, Plecy lub Mix.
+• NOWY tryb Szyja: Przechyl ucho do barku LUB obróć głowę w lewo/prawo — oba ruchy wykrywane automatycznie.
+• NOWY tryb Plecy: Boczne rozciąganie tułowia na siedząco z kalibracją postawy.
+• NOWY tryb Mix (Oczy → Szyja → Plecy): Pełny 2-minutowy reset z czytelnymi kartami przejścia.
+• Hold-to-Stretch i balans 50/50: 2-sekundowe potwierdzenie dźwiękiem/haptyką i równomierne rozciąganie obu stron.
+• Zaktualizowany animowany przewodnik (?) oraz poprawka otwierania aplikacji z powiadomień iOS.
+• Wszystkie ustawienia, kalibracja i seria robocza pozostają zachowane!

@@ -1,0 +1,10 @@
+iLoveEyes devient iLoveReset !
+
+Nous avons étendu votre pause mains libres de 2 minutes au-delà des yeux pour soulager tout le haut du corps :
+• NOUVEAU sélecteur de mode sur l'écran d'accueil : Yeux, Cou, Dos ou Mix.
+• NOUVEAU mode Cou : Inclinez l'oreille vers l'épaule OU tournez la tête à gauche/droite — les deux mouvements sont reconnus automatiquement.
+• NOUVEAU mode Dos : Étirement latéral du buste assis avec calibration de posture.
+• NOUVEAU mode Mix (Yeux → Cou → Dos) : Reset complet de 2 minutes avec cartes de transition claires.
+• Hold-to-Stretch & équilibre 50/50 : Maintien de 2 secondes avec repères audio/haptiques et étirements équilibrés.
+• Guide animé (?) mis à jour pour Yeux, Cou et Dos, plus correctif d'ouverture depuis les notifications iOS.
+• Tous vos réglages, votre calibration et votre série restent intacts !

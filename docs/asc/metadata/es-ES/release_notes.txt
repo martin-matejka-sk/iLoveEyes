@@ -1,0 +1,10 @@
+¡iLoveEyes ahora es iLoveReset!
+
+Ampliamos tu pausa de 2 minutos sin manos más allá de los ojos para aliviar toda la parte superior del cuerpo:
+• NUEVO selector de modos en la pantalla principal: Ojos, Cuello, Espalda o Mix.
+• NUEVO modo Cuello: Inclina la oreja al hombro O gira la cabeza a izquierda/derecha — ambos se detectan automáticamente.
+• NUEVO modo Espalda: Estiramiento lateral de torso sentado con calibración de postura.
+• NUEVO modo Mix (Ojos → Cuello → Espalda): Reset completo de 2 minutos con transiciones visuales claras.
+• Hold-to-Stretch y equilibrio 50/50: Confirmación suave de 2 segundos con sonido/háptica y estiramiento equilibrado.
+• Guía animada (?) actualizada para Ojos, Cuello y Espalda, además de corrección al abrir desde notificaciones de iOS.
+• ¡Todos tus ajustes, calibración y racha laboral se conservan intactos!

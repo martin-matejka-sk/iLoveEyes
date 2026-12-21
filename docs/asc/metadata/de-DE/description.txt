@@ -1,0 +1,24 @@
+Gönn deinen Augen, deinem Nacken und deinem Rücken einen 2-minütigen freihändigen Reset — ganz ohne Berührung des Bildschirms.
+iLoveReset (ehemals iLoveEyes) macht aus gesunden Bildschirmpausen ein smartes Ja/Nein-Wissensquiz über die TrueDepth-Frontkamera deines iPhones.
+
+Langes Starren auf den Monitor ermüdet die Augenmuskeln, verspannt den Nacken und belastet die Wirbelsäule. Statt in der Pause endlos zu scrollen, wähle einen von 4 Modi und bewege dich natürlich:
+
+4 GEFÜHRTE PAUSENMODI
+• Augen: Fokussiere 2+ Meter am iPhone vorbei (Links = NEIN, Rechts = JA), während dein Kopf ruhig bleibt, um Nahstress zu lösen.
+• Nacken: Neige sanft dein Ohr zur Schulter ODER drehe den Kopf nach links/rechts und halte 2 Sekunden — beide Bewegungen werden automatisch erkannt.
+• Rücken: Halte das iPhone ruhig vor dir, neige den gesamten Oberkörper im Sitzen nach links/rechts und halte 2 Sekunden für eine seitliche Rückendehnung.
+• Mix: Ein kompletter 2-Minuten-Reset von oben nach unten (Augen → Nacken → Rücken) mit klaren Übergängen.
+
+FÜR ECHTE ARBEITSTAGE GEMACHT
+• Hold-to-Stretch: Ruhiger 2-Sekunden-Haltering mit sanftem Zen-Ton und Haptik — du weißt genau, wann die Dehnung zählt, selbst beim Wegschauen.
+• Smartes 50/50-Seiten-Gleichgewicht: Dehnrunden balancieren Links (NEIN) und Rechts (JA) aus, damit beide Seiten gleichmäßig entlastet werden.
+• Über 1.400 Wissensfragen: Wissenschaft, Geschichte, Natur, Geografie, Körper & Mythen sowie optional Kopfrechnen in 13 Sprachen mit kurzer Erklärung.
+• Erinnerungen & 1-Tap-Snooze: Arbeitszeiten (Mo–Fr) und Intervalle (20 / 45 / 60 Min) mit sofortigem Sperrbildschirm-Snooze (+10 / +30 Min).
+• Stressfreier Arbeitstage-Streak: Wochenenden unterbrechen deinen Streak niemals.
+• 100 % kostenlos: Keine Abos, keine Konten, keine Werbung.
+
+DATENSCHUTZ AB WERK (100 % ON-DEVICE)
+iLoveReset nutzt Apple ARKit und die TrueDepth-Frontkamera (Face ID iPhones) ausschließlich im Arbeitsspeicher (RAM) zur Echtzeit-Erkennung von Blick, Kopf- und Oberkörperbewegung. Es werden niemals Videos, Fotos oder Gesichtsdaten gespeichert oder übertragen.
+
+HINWEIS
+iLoveReset ist ein allgemeiner Wellness-Begleiter für regelmäßige Bildschirmpausen. Es ist kein Medizinprodukt und dient weder der Diagnose noch der Behandlung oder Vorbeugung von Krankheiten.

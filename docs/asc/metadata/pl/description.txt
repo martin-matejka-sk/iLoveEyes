@@ -1,0 +1,24 @@
+Podaruj oczom, szyi i plecom 2-minutowy reset od monitora — bez dotykania ekranu.
+iLoveReset (dawniej iLoveEyes) zamienia zdrową przerwę w pracy w inteligentny quiz Tak/Nie sterowany przednią kamerą TrueDepth w iPhonie.
+
+Całodzienne patrzenie w ekran męczy wzrok, usztywnia kark i obciąża kręgosłup. Zamiast bezmyślnie scrollować w przerwie, wybierz jeden z 4 trybów i rozruszaj się przy ciekawych pytaniach:
+
+4 TRYBY PRZERWY Z PRZEWODNIKIEM
+• Oczy: Skieruj wzrok 2+ metry poza krawędź iPhone'a (Lewo = NIE, Prawo = TAK) przy nieruchomej głowie, aby rozluźnić mięśnie oczu.
+• Szyja: Delikatnie przechyl ucho do barku LUB obróć głowę w lewo/prawo i przytrzymaj 2 sekundy — oba ruchy są wykrywane automatycznie.
+• Plecy: Postaw telefon przed sobą, przechyl cały tułów na siedząco w lewo/prawo i przytrzymaj 2 sekundy, aby rozciągnąć kręgosłup.
+• Mix: Kompletny 2-minutowy reset z góry na dół (Oczy → Szyja → Plecy) z wyraźnymi przejściami między partiami.
+
+STWORZONE NA PRAWDZIWY DZIEŃ PRACY
+• Hold-to-Stretch: Płynny 2-sekundowy pierścień z delikatnym dźwiękiem zen i haptyką — wiesz, kiedy pozycja jest zaliczona, nawet gdy odwracasz wzrok.
+• Inteligentny balans 50/50: Rundy rozciągania równoważą lewą (NIE) i prawą (TAK) stronę, zapewniając równomierną ulgę.
+• Ponad 1400 ciekawostek: Nauka, Historia, Przyroda, Geografia, Ciało i mity oraz opcjonalna Matematyka w 13 językach z krótkim wyjaśnieniem.
+• Przypomnienia i drzemka 1 kliknięciem: Ustaw godziny pracy (Pn–Pt) i interwały (20 / 45 / 60 min) z drzemką na ekranie blokady.
+• Bezstresowa seria robocza: Weekendy nigdy nie przerywają Twojej serii.
+• 100% za darmo: Bez subskrypcji, bez konta, bez reklam.
+
+PRYWATNOŚĆ OD PODSTAW (100% NA URZĄDZENIU)
+iLoveReset korzysta z Apple ARKit i kamery TrueDepth (iPhone z Face ID) wyłącznie w pamięci RAM w czasie rzeczywistym. Żadne wideo, zdjęcia ani dane twarzy nigdy nie są zapisywane ani wysyłane.
+
+ZASTRZEŻENIE
+iLoveReset to aplikacja wellness wspierająca regularne przerwy od ekranu. Nie jest wyrobem medycznym.

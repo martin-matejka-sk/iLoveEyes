@@ -1,0 +1,24 @@
+Dopřej očím, krku a zádům 2minutový hands-free reset od monitoru — úplně bez dotyku displeje.
+iLoveReset (dříve iLoveEyes) proměňuje zdravou pracovní přestávku v chytrý Ano/Ne kvíz ovládaný přední TrueDepth kamerou iPhonu.
+
+Celodenní sezení u obrazovky unavuje oči, zatuhne z něj šíje a trpí páteř. Místo bezcílného scrollování si vyber jeden ze 4 režimů a rozhýbej se u zajímavých otázek:
+
+4 REŽIMY MIKROPAUZY
+• Oči: Zaostři 2+ metry mimo okraj iPhonu (Vlevo = NE, Vpravo = ANO) s nehybnou hlavou a uvolni zaostřovací svaly.
+• Krk: Nakloň ucho k rameni NEBO plynule otoč hlavu do strany a podrž 2 sekundy — kamera rozpozná oba pohyby automaticky.
+• Záda: Polož telefon před sebe, nakloň celý trup vsedě doleva/doprava a podrž 2 sekundy pro boční protažení páteře.
+• Mix: Kompletní 2minutový reset shora dolů (Oči → Krk → Záda) v jednom sezení s jasným přechodem mezi partiemi.
+
+NAVRŽENO PRO PRACOVNÍ DEN
+• Hold-to-Stretch: Plynulý 2sekundový prstenec výdrže s jemným zen zvukem a haptikou — víš, kdy jsi ve správné poloze, i když otočíš hlavu na stranu.
+• Chytré 50/50 vyvážení stran: V protahovacích kolech aplikace vyvažuje levou a pravou stranu, aby se tělo protáhlo rovnoměrně.
+• Přes 1 400 zvídavých otázek: Věda, Historie, Příroda, Zeměpis, Tělo a mýty a volitelná Matematika ve 13 jazycích s krátkým vysvětlením.
+• Připomínky a Snooze na 1 klik: Nastav si pracovní dobu (Po–Pá), interval (20 / 45 / 60 min) a odlož pauzu přímo ze zamčené obrazovky.
+• Pracovní série bez stresu: Všechny režimy se počítají do denního cíle a víkendy tvou sérii nerozbijí.
+• 100 % zdarma: Bez předplatného, bez registrace, bez reklam.
+
+SOUKROMÍ NA PRVNÍM MÍSTĚ (100 % V ZAŘÍZENÍ)
+iLoveReset využívá ARKit a přední TrueDepth kameru (iPhony s Face ID) výhradně v operační paměti (RAM) pro okamžité rozpoznání pohledu, polohy hlavy a úklonu trupu. Žádné video, fotky ani obličejová data se nikdy neukládají ani nikam neodesílají.
+
+UPOZORNĚNÍ
+iLoveReset je wellness společník pro podporu pravidelných přestávek od monitoru. Není zdravotnickým prostředkem a neslouží k diagnostice, léčbě ani prevenci onemocnění.

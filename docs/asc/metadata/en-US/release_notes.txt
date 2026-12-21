@@ -1,0 +1,10 @@
+iLoveEyes is now iLoveReset!
+
+We expanded your 2-minute hands-free break beyond eyes so your whole upper body can recover from screen time:
+• NEW Break Mode Switcher: Choose Eyes, Neck, Back, or Mix right from the Home screen.
+• NEW Neck Stretch Mode: Tilt your ear toward your shoulder OR gently turn your head left/right — both movements are detected automatically.
+• NEW Back Side-Bend Mode: Seated torso side stretches with relaxed posture calibration.
+• NEW Mix Mode (Eyes → Neck → Back): One complete 2-minute desk reset with big visual block transitions.
+• Hold-to-Stretch & Smart 50/50 Balance: Smooth 2-second hold confirmation with audio/haptic cues and balanced left/right stretches.
+• Updated animated in-app guide covering Eyes, Neck, and Back, plus a reliability fix for opening breaks directly from iOS notifications.
+• All your existing settings, calibration, and Workday Streak stay intact!
