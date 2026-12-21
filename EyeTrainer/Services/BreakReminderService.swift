@@ -4,7 +4,9 @@ import Foundation
 /// Schedules local eye-break reminders within work hours and handles interactive
 /// Lock Screen actions: Start Break, Snooze +10 min, and Snooze +30 min.
 @MainActor
-public final class BreakReminderService: NSObject, UNUserNotificationCenterDelegate {
+public final class BreakReminderService: NSObject, @preconcurrency UNUserNotificationCenterDelegate {
+    public static let shared = BreakReminderService()
+
     public enum Identifiers {
         public static let category = "ILOVEEYES_BREAK_REMINDER"
         public static let actionStartBreak = "ILOVEEYES_ACTION_START_BREAK"
@@ -14,21 +16,36 @@ public final class BreakReminderService: NSObject, UNUserNotificationCenterDeleg
         public static let snoozeID = "iloveeyes.reminder.snooze"
     }
 
-    public var onStartBreakFromNotification: (@MainActor () -> Void)?
+    public var onStartBreakFromNotification: (@MainActor () -> Void)? {
+        didSet {
+            if hasPendingStartBreak, let handler = onStartBreakFromNotification {
+                hasPendingStartBreak = false
+                handler()
+            }
+        }
+    }
 
     private let center: UNUserNotificationCenter
+    private var currentLanguage: AppLanguage = .systemDefault
+    private var hasPendingStartBreak = false
 
     public init(center: UNUserNotificationCenter = .current()) {
         self.center = center
         super.init()
     }
 
+    public func registerAsCurrentDelegate() {
+        center.delegate = self
+    }
+
     public func configureDelegate(language: AppLanguage) {
+        currentLanguage = language
         center.delegate = self
         registerCategories(language: language)
     }
 
     public func registerCategories(language: AppLanguage) {
+        currentLanguage = language
         let startAction = UNNotificationAction(
             identifier: Identifiers.actionStartBreak,
             title: L10n.t(.notifActionStart, lang: language),
@@ -116,6 +133,15 @@ public final class BreakReminderService: NSObject, UNUserNotificationCenterDeleg
 
     /// Schedules a one-off snooze reminder `minutes` from now.
     public func scheduleSnooze(minutes: Int, language: AppLanguage) async {
+        currentLanguage = language
+        let status = await authorizationStatus()
+        if status == .notDetermined {
+            let granted = await requestAuthorization()
+            guard granted else { return }
+        } else if status != .authorized && status != .provisional {
+            return
+        }
+
         let content = makeNotificationContent(language: language, isSnoozed: true)
         let trigger = UNTimeIntervalNotificationTrigger(
             timeInterval: TimeInterval(max(1, minutes) * 60),
@@ -156,32 +182,38 @@ public final class BreakReminderService: NSObject, UNUserNotificationCenterDeleg
         return content
     }
 
-    // MARK: - UNUserNotificationCenterDelegate
+    public func handleNotificationAction(_ actionID: String) async {
+        switch actionID {
+        case Identifiers.actionSnooze10:
+            await scheduleSnooze(minutes: 10, language: currentLanguage)
+        case Identifiers.actionSnooze30:
+            await scheduleSnooze(minutes: 30, language: currentLanguage)
+        case Identifiers.actionStartBreak, UNNotificationDefaultActionIdentifier:
+            if let handler = onStartBreakFromNotification {
+                handler()
+            } else {
+                hasPendingStartBreak = true
+            }
+        default:
+            break
+        }
+    }
 
-    nonisolated public func userNotificationCenter(
+    // MARK: - UNUserNotificationCenterDelegate
+    // Isolated to @MainActor via @preconcurrency conformance so UIKit's synthesized Objective-C
+    // completion handlers are always invoked on the main thread (preventing BSDispatchQueueAssertMain SIGABRT).
+
+    public func userNotificationCenter(
         _ center: UNUserNotificationCenter,
         willPresent notification: UNNotification
     ) async -> UNNotificationPresentationOptions {
         [.banner, .sound]
     }
 
-    nonisolated public func userNotificationCenter(
+    public func userNotificationCenter(
         _ center: UNUserNotificationCenter,
         didReceive response: UNNotificationResponse
     ) async {
-        let actionID = response.actionIdentifier
-        await MainActor.run {
-            let lang = AppLanguage.systemDefault
-            switch actionID {
-            case Identifiers.actionSnooze10:
-                Task { await self.scheduleSnooze(minutes: 10, language: lang) }
-            case Identifiers.actionSnooze30:
-                Task { await self.scheduleSnooze(minutes: 30, language: lang) }
-            case Identifiers.actionStartBreak, UNNotificationDefaultActionIdentifier:
-                self.onStartBreakFromNotification?()
-            default:
-                break
-            }
-        }
+        await handleNotificationAction(response.actionIdentifier)
     }
 }

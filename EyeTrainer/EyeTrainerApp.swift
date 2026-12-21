@@ -1,7 +1,28 @@
 import SwiftUI
+import UIKit
+import UserNotifications
+
+final class EyeTrainerAppDelegate: NSObject, UIApplicationDelegate {
+    func application(
+        _ application: UIApplication,
+        willFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
+    ) -> Bool {
+        BreakReminderService.shared.registerAsCurrentDelegate()
+        return true
+    }
+
+    func application(
+        _ application: UIApplication,
+        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
+    ) -> Bool {
+        BreakReminderService.shared.registerAsCurrentDelegate()
+        return true
+    }
+}
 
 @main
 struct EyeTrainerApp: App {
+    @UIApplicationDelegateAdaptor(EyeTrainerAppDelegate.self) private var appDelegate
     @State private var coordinator = AppCoordinator()
     @Environment(\.scenePhase) private var scenePhase
 
@@ -11,7 +32,7 @@ struct EyeTrainerApp: App {
                 .preferredColorScheme(.dark)
                 .onChange(of: scenePhase) { _, newPhase in
                     if newPhase == .active {
-                        coordinator.cameraPermission.refresh()
+                        coordinator.handleSceneBecameActive()
                     }
                 }
         }
@@ -37,14 +58,15 @@ final class AppCoordinator {
 
     let engine: GameEngine
     private(set) var activeMockService: MockEyeTrackingService?
+    private var pendingStartFromNotification: Bool = false
 
-    init() {
+    init(reminderService: BreakReminderService = .shared) {
         let supported = ARKitEyeTrackingService.isSupported
         self.isTrueDepthAvailable = supported
         let store = ProgressStore()
         self.progressStore = store
         self.cameraPermission = CameraPermissionManager()
-        self.reminderService = BreakReminderService()
+        self.reminderService = reminderService
 
         let savedSettings = store.loadSettings()
         let savedCalibration = store.loadCalibration()
@@ -109,9 +131,36 @@ final class AppCoordinator {
         reminderService.configureDelegate(language: engine.settings.language)
         reminderService.onStartBreakFromNotification = { [weak self] in
             guard let self else { return }
-            if self.progressStore.hasCompletedOnboarding {
-                self.startSessionWithPermissionCheck()
-            }
+            self.handleStartBreakFromNotification()
+        }
+    }
+
+    func handleSceneBecameActive() {
+        cameraPermission.refresh()
+        if pendingStartFromNotification {
+            pendingStartFromNotification = false
+            startBreakIfIdleOrSummary()
+        }
+    }
+
+    private func handleStartBreakFromNotification() {
+        guard progressStore.hasCompletedOnboarding else { return }
+        if UIApplication.shared.applicationState == .active {
+            pendingStartFromNotification = false
+            startBreakIfIdleOrSummary()
+        } else {
+            // Defer ARSession / camera startup until the scene reaches .active foreground state.
+            pendingStartFromNotification = true
+        }
+    }
+
+    private func startBreakIfIdleOrSummary() {
+        guard progressStore.hasCompletedOnboarding else { return }
+        switch engine.phase {
+        case .idle, .sessionSummary:
+            startSessionWithPermissionCheck()
+        default:
+            break
         }
     }
 

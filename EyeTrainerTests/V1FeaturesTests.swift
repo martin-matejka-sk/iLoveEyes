@@ -1,3 +1,4 @@
+import UserNotifications
 import XCTest
 @testable import EyeTrainer
 
@@ -154,6 +155,43 @@ final class V1FeaturesTests: XCTestCase {
         } else {
             XCTFail("Expected .reading(roundIndex: 1), got \(engine.phase)")
         }
+    }
+
+    func testNotificationTapInvokesCompletionOnMainThreadAndBuffersColdLaunchAction() async {
+        let service = BreakReminderService()
+
+        // 1. Cold-launch buffering: tap arrives before AppCoordinator attaches callback
+        await service.handleNotificationAction(UNNotificationDefaultActionIdentifier)
+        var startTriggeredCount = 0
+        service.onStartBreakFromNotification = {
+            startTriggeredCount += 1
+        }
+        XCTAssertEqual(startTriggeredCount, 1)
+
+        // 2. Subsequent notification tap triggers immediately
+        await service.handleNotificationAction(BreakReminderService.Identifiers.actionStartBreak)
+        XCTAssertEqual(startTriggeredCount, 2)
+
+        // 3. Verify synthesized ObjC delegate completionHandler runs strictly on MainThread
+        let sel = NSSelectorFromString("userNotificationCenter:willPresentNotification:withCompletionHandler:")
+        guard let method = class_getInstanceMethod(BreakReminderService.self, sel) else {
+            return XCTFail("Missing ObjC selector \(sel)")
+        }
+        typealias WillPresentIMP = @convention(c) (
+            AnyObject,
+            Selector,
+            AnyObject?,
+            AnyObject?,
+            @escaping @convention(block) (UInt) -> Void
+        ) -> Void
+        let imp = unsafeBitCast(method_getImplementation(method), to: WillPresentIMP.self)
+
+        let ranOnMain = await withCheckedContinuation { (cont: CheckedContinuation<Bool, Never>) in
+            imp(service, sel, nil, nil) { _ in
+                cont.resume(returning: Thread.isMainThread)
+            }
+        }
+        XCTAssertTrue(ranOnMain, "UNUserNotificationCenterDelegate completionHandler must execute on MainThread")
     }
 }
 
