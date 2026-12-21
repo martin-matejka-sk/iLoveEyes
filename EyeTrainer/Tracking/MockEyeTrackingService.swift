@@ -11,6 +11,7 @@ public final class MockEyeTrackingService: EyeTrackingProviding, @unchecked Send
         var isHeadTurned: Bool = false
         var mockOffsetX: Double = 0.5
         var mockOffsetY: Double = 0.5
+        var simulatedExercise: RoundExerciseType = .eyeGaze
         var blinkUntil: TimeInterval = 0
         var processor = GazeSignalProcessor()
         var isRunning: Bool = false
@@ -112,6 +113,10 @@ public final class MockEyeTrackingService: EyeTrackingProviding, @unchecked Send
         }
     }
 
+    public func setSimulatedExercise(_ exercise: RoundExerciseType) {
+        stateLock.withLock { $0.simulatedExercise = exercise }
+    }
+
     private func stopLoop() {
         loopTask?.cancel()
         loopTask = nil
@@ -123,11 +128,32 @@ public final class MockEyeTrackingService: EyeTrackingProviding, @unchecked Send
         let uptime = ProcessInfo.processInfo.systemUptime
         return stateLock.withLock { state in
             let isBlinking = uptime < state.blinkUntil
-            let headYaw = state.isHeadTurned ? (state.processor.settings.headTurnToleranceDegrees + 6.0) : 0.0
+            let headYaw: Double
+            let headRoll: Double
+            let screenX: Double
 
-            let gazeYaw = state.targetX * 0.24
-            let lookRight = state.targetX > 0 ? min(1.0, state.targetX * 0.58) : 0.0
-            let lookLeft = state.targetX < 0 ? min(1.0, abs(state.targetX) * 0.58) : 0.0
+            switch state.simulatedExercise {
+            case .eyeGaze:
+                headYaw = state.isHeadTurned ? (state.processor.settings.headTurnToleranceDegrees + 6.0) : 0.0
+                headRoll = 0.0
+                screenX = state.mockOffsetX
+            case .neckTilt:
+                headYaw = 0.0
+                headRoll = state.targetX * 26.0
+                screenX = state.mockOffsetX
+            case .neckTurn:
+                headYaw = state.targetX * 34.0
+                headRoll = 0.0
+                screenX = state.mockOffsetX
+            case .backSideBend:
+                headYaw = 0.0
+                headRoll = state.targetX * 16.0
+                screenX = max(0.05, min(0.95, 0.5 + state.targetX * 0.18))
+            }
+
+            let gazeYaw = state.simulatedExercise == .eyeGaze ? (state.targetX * 0.24) : 0.0
+            let lookRight = (state.simulatedExercise == .eyeGaze && state.targetX > 0) ? min(1.0, state.targetX * 0.58) : 0.0
+            let lookLeft = (state.simulatedExercise == .eyeGaze && state.targetX < 0) ? min(1.0, abs(state.targetX) * 0.58) : 0.0
             let blinkVal = isBlinking ? 0.95 : 0.05
 
             let raw = RawFaceObservation(
@@ -140,7 +166,8 @@ public final class MockEyeTrackingService: EyeTrackingProviding, @unchecked Send
                 blinkRight: blinkVal,
                 headYawDegrees: headYaw,
                 headPitchDegrees: 0.0,
-                faceScreenX: state.mockOffsetX,
+                headRollDegrees: headRoll,
+                faceScreenX: screenX,
                 faceScreenY: state.mockOffsetY,
                 faceDistanceCm: 40.0
             )

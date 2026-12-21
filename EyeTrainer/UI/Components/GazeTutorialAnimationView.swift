@@ -227,32 +227,62 @@ private struct GazeBeamShape: Shape {
     }
 }
 
-/// Modal help sheet accessible from the "?" button on HomeView.
+/// Modal help sheet accessible from the "?" button on HomeView (covers Eyes, Neck, and Back).
 public struct GazeTutorialSheet: View {
     public let language: AppLanguage
+    public let initialMode: ExerciseMode
     public let onStartLiveTest: () -> Void
     @Environment(\.dismiss) private var dismiss
 
-    public init(language: AppLanguage, onStartLiveTest: @escaping () -> Void) {
+    @State private var selectedTab: ExerciseMode
+
+    public init(
+        language: AppLanguage,
+        initialMode: ExerciseMode = .eyes,
+        onStartLiveTest: @escaping () -> Void
+    ) {
         self.language = language
+        self.initialMode = initialMode
         self.onStartLiveTest = onStartLiveTest
+        let defaultTab: ExerciseMode = (initialMode == .neck || initialMode == .back) ? initialMode : .eyes
+        self._selectedTab = State(initialValue: defaultTab)
     }
+
+    private let tutorialTabs: [ExerciseMode] = [.eyes, .neck, .back]
 
     public var body: some View {
         NavigationStack {
             ZStack {
                 Theme.background.ignoresSafeArea()
 
-                VStack(spacing: 18) {
-                    GazeTutorialAnimationView(language: language, compact: false)
+                VStack(spacing: 16) {
+                    Picker("", selection: $selectedTab) {
+                        ForEach(tutorialTabs) { tab in
+                            Text(tab.label(lang: language)).tag(tab)
+                        }
+                    }
+                    .pickerStyle(.segmented)
+
+                    switch selectedTab {
+                    case .neck:
+                        StretchTutorialAnimationView(target: .neck, language: language)
+                    case .back:
+                        StretchTutorialAnimationView(target: .back, language: language)
+                    default:
+                        GazeTutorialAnimationView(language: language, compact: false)
+                    }
 
                     VStack(alignment: .leading, spacing: 10) {
                         Text(L10n.t(.howToPlay, lang: language))
                             .font(.footnote.weight(.semibold))
                             .foregroundStyle(Theme.accent)
 
-                        tipRow(icon: "eye.fill", text: L10n.t(.tutorialTipDistance, lang: language))
-                        tipRow(icon: "arrow.left.and.right", text: L10n.t(.rule2, lang: language))
+                        if selectedTab == .eyes {
+                            tipRow(icon: "eye.fill", text: L10n.t(.tutorialTipDistance, lang: language))
+                        } else if selectedTab == .back {
+                            tipRow(icon: "iphone.gen3", text: L10n.t(.modeStationaryPhoneTip, lang: language))
+                        }
+                        tipRow(icon: "arrow.left.and.right", text: selectedTab.rule2Text(lang: language))
                         tipRow(icon: "lock.shield.fill", text: L10n.t(.privacyBadgeShort, lang: language))
                     }
                     .padding(16)
@@ -261,16 +291,18 @@ public struct GazeTutorialSheet: View {
 
                     Spacer()
 
-                    Button {
-                        dismiss()
-                        onStartLiveTest()
-                    } label: {
-                        Label(L10n.t(.try5sGazeTest, lang: language), systemImage: "scope")
-                            .font(.headline)
-                            .foregroundStyle(Theme.background)
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 16)
-                            .background(Theme.accent, in: RoundedRectangle(cornerRadius: 16))
+                    if selectedTab == .eyes {
+                        Button {
+                            dismiss()
+                            onStartLiveTest()
+                        } label: {
+                            Label(L10n.t(.try5sGazeTest, lang: language), systemImage: "scope")
+                                .font(.headline)
+                                .foregroundStyle(Theme.background)
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 16)
+                                .background(Theme.accent, in: RoundedRectangle(cornerRadius: 16))
+                        }
                     }
                 }
                 .padding(20)

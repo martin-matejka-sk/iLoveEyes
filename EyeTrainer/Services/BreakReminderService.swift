@@ -7,6 +7,7 @@ import Foundation
 public final class BreakReminderService: NSObject, @preconcurrency UNUserNotificationCenterDelegate {
     public static let shared = BreakReminderService()
 
+    // Stable notification identifiers preserved from iLoveEyes for seamless upgrade compatibility.
     public enum Identifiers {
         public static let category = "ILOVEEYES_BREAK_REMINDER"
         public static let actionStartBreak = "ILOVEEYES_ACTION_START_BREAK"

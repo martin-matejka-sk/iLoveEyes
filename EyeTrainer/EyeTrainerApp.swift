@@ -281,6 +281,7 @@ struct RootView: View {
                 SessionSummaryView(
                     stats: stats,
                     language: coordinator.engine.settings.language,
+                    exerciseMode: coordinator.engine.settings.exerciseMode,
                     breaksToday: coordinator.progressStore.breaksToday(),
                     dailyGoal: coordinator.engine.settings.dailyBreakGoal,
                     workdayStreak: coordinator.progressStore.workdayStreak(),

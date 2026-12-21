@@ -14,13 +14,13 @@ public struct GamePlayView: View {
             ZStack {
                 splitBackgroundLayer
 
-                // Subtle live horizontal gaze indicator dot (helpful in Mock mode)
+                // Subtle live deflection indicator dot (helpful in Mock mode)
                 if let sample = engine.latestSample, sample.isFaceTracked, shouldShowGazeDot {
                     Circle()
-                        .fill(sample.isBlinking ? Theme.textSecondary.opacity(0.25) : Theme.accent.opacity(0.65))
+                        .fill((!engine.currentExercise.isStretch && sample.isBlinking) ? Theme.textSecondary.opacity(0.25) : Theme.accent.opacity(0.65))
                         .frame(width: 14, height: 14)
                         .position(
-                            x: geo.size.width * (0.5 + sample.normalizedX * 0.45),
+                            x: geo.size.width * (0.5 + engine.liveNormalizedDeflection * 0.45),
                             y: geo.size.height * 0.5
                         )
                         .allowsHitTesting(false)
@@ -60,6 +60,12 @@ public struct GamePlayView: View {
         }
         .preferredColorScheme(.dark)
         .statusBarHidden(true)
+        .onAppear {
+            mockService?.setSimulatedExercise(engine.currentExercise)
+        }
+        .onChange(of: engine.currentExercise) { _, newExercise in
+            mockService?.setSimulatedExercise(newExercise)
+        }
     }
 
     // MARK: - Split Detection Arrows & Full-Screen Result Backdrop
@@ -84,10 +90,12 @@ public struct GamePlayView: View {
                 }
                 .ignoresSafeArea()
 
+                #if DEBUG
                 Rectangle()
                     .fill(Theme.surfaceElevated.opacity(0.45))
                     .frame(width: 1)
                     .ignoresSafeArea()
+                #endif
             }
 
             // Distinct full-screen result backdrop (no 50/50 split)
@@ -102,7 +110,7 @@ public struct GamePlayView: View {
 
     private func peripheralArrowHalf(for side: GazeSide) -> some View {
         let isDetected = liveDetectedSide == side
-        let isHeadWarn = engine.latestSample?.isHeadTurnedBeyondLimit ?? false
+        let isHeadWarn = !engine.currentExercise.isStretch && (engine.latestSample?.isHeadTurnedBeyondLimit ?? false)
         let activeColor = isHeadWarn ? Theme.warningAmber : Theme.detectionSoftGreen
 
         return ZStack {
@@ -211,20 +219,40 @@ public struct GamePlayView: View {
                 }
 
                 VStack(spacing: 6) {
-                    Text(L10n.t(.calibrateTitle, lang: lang))
-                        .font(.headline)
-                        .foregroundStyle(Theme.textPrimary)
-                    Text(L10n.t(.calibrateSubtitle, lang: lang))
-                        .font(.caption)
-                        .foregroundStyle(Theme.textSecondary)
+                    Text(
+                        engine.settings.exerciseMode.isPostureOnlyCalibration
+                            ? L10n.t(.calibratePostureTitle, lang: lang)
+                            : L10n.t(.calibrateTitle, lang: lang)
+                    )
+                    .font(.headline)
+                    .foregroundStyle(Theme.textPrimary)
+                    Text(
+                        engine.settings.exerciseMode.isPostureOnlyCalibration
+                            ? L10n.t(.calibratePostureSubtitle, lang: lang)
+                            : L10n.t(.calibrateSubtitle, lang: lang)
+                    )
+                    .font(.caption)
+                    .foregroundStyle(Theme.textSecondary)
                 }
             }
 
         case .gazeTest(let step):
             gazeTestOverlay(step: step)
 
+        case .exerciseTransition(_, let exercise, let remainingTime):
+            ExerciseTransitionOverlay(
+                exercise: exercise,
+                remainingTime: remainingTime,
+                language: lang
+            )
+
         case .reading(_, let question, let remainingTime):
-            VStack(spacing: 22) {
+            VStack(spacing: 18) {
+                if engine.settings.exerciseMode != .eyes || engine.currentExercise.isStretch {
+                    ExerciseTypeBadge(exercise: engine.currentExercise, language: lang)
+                        .transition(.scale.combined(with: .opacity))
+                }
+
                 questionCard(question: question)
 
                 ZStack {
@@ -247,15 +275,29 @@ public struct GamePlayView: View {
                     sideAnswerPill(side: .right, isActive: liveDetectedSide == .right)
                 }
 
-                Text(L10n.t(.readingHint, lang: lang))
-                    .font(.caption)
-                    .foregroundStyle(Theme.textSecondary)
-                    .multilineTextAlignment(.center)
-                    .padding(.horizontal, 28)
+                if engine.needsReturnToCenter {
+                    ReturnToCenterBanner(language: lang)
+                        .padding(.top, 6)
+                } else {
+                    Text(engine.currentExercise.isStretch ? engine.currentExercise.movementPrompt(lang: lang) : L10n.t(.readingHint, lang: lang))
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(Theme.textPrimary.opacity(0.90))
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(.horizontal, 18)
+                        .padding(.vertical, 8)
+                        .background(Theme.surface.opacity(0.75), in: Capsule())
+                        .padding(.horizontal, 24)
+                        .padding(.top, 6)
+                }
             }
 
         case .answering(_, let question, let remainingTime, _, let isInGrace, let liveSide, let isHeadWarn):
-            VStack(spacing: 20) {
+            VStack(spacing: 18) {
+                if engine.settings.exerciseMode != .eyes || engine.currentExercise.isStretch {
+                    ExerciseTypeBadge(exercise: engine.currentExercise, language: lang)
+                }
+
                 questionCard(question: question)
 
                 HStack(spacing: 36) {
@@ -263,28 +305,45 @@ public struct GamePlayView: View {
                     sideAnswerPill(side: .right, isActive: liveSide == .right)
                 }
 
-                ZStack {
-                    Circle()
-                        .stroke(Theme.surfaceElevated, lineWidth: 5)
-                        .frame(width: 78, height: 78)
-                    Circle()
-                        .trim(from: 0, to: max(0, min(1, remainingTime / max(1, engine.settings.answeringInterval))))
-                        .stroke(Theme.accent, style: StrokeStyle(lineWidth: 5, lineCap: .round))
-                        .rotationEffect(.degrees(-90))
-                        .frame(width: 78, height: 78)
-                    Text("\(max(1, Int(ceil(remainingTime))))")
-                        .font(.system(size: 30, weight: .bold, design: .rounded))
-                        .foregroundStyle(Theme.textPrimary)
-                        .monospacedDigit()
+                if engine.currentExercise.isStretch {
+                    StretchHoldRingView(
+                        remainingTime: remainingTime,
+                        totalWindow: max(engine.currentExercise.minimumAnsweringWindow, engine.settings.answeringInterval),
+                        holdProgress: engine.stretchHoldProgress,
+                        isHoldingSide: liveSide != nil
+                    )
+                } else {
+                    ZStack {
+                        Circle()
+                            .stroke(Theme.surfaceElevated, lineWidth: 5)
+                            .frame(width: 78, height: 78)
+                        Circle()
+                            .trim(from: 0, to: max(0, min(1, remainingTime / max(1, engine.settings.answeringInterval))))
+                            .stroke(Theme.accent, style: StrokeStyle(lineWidth: 5, lineCap: .round))
+                            .rotationEffect(.degrees(-90))
+                            .frame(width: 78, height: 78)
+                        Text("\(max(1, Int(ceil(remainingTime))))")
+                            .font(.system(size: 30, weight: .bold, design: .rounded))
+                            .foregroundStyle(Theme.textPrimary)
+                            .monospacedDigit()
+                    }
                 }
 
-                if isHeadWarn {
+                if isHeadWarn && !engine.currentExercise.isStretch {
                     Label(L10n.t(.straightenHeadBanner, lang: lang), systemImage: "exclamationmark.triangle.fill")
                         .font(.footnote.weight(.semibold))
                         .foregroundStyle(Theme.warningAmber)
                         .padding(.horizontal, 16)
                         .padding(.vertical, 10)
                         .background(Theme.surface.opacity(0.92), in: Capsule())
+                } else if engine.currentExercise.isStretch {
+                    Text(liveSide != nil ? L10n.t(.holdStretchPrompt, lang: lang) : engine.currentExercise.movementPrompt(lang: lang))
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(liveSide != nil ? Theme.detectionSoftGreen : Theme.textPrimary)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal, 18)
+                        .padding(.vertical, 8)
+                        .background(Theme.surface.opacity(0.84), in: Capsule())
                 } else {
                     Text(isInGrace ? L10n.t(.lookPrompt, lang: lang) : L10n.t(.holdPrompt, lang: lang))
                         .font(.subheadline.weight(.medium))
@@ -437,16 +496,18 @@ public struct GamePlayView: View {
         VStack(spacing: 10) {
             HStack(spacing: 8) {
                 Text("L\(question.level)")
-                    .font(.caption2.bold())
-                    .foregroundStyle(Theme.background)
+                    .font(.caption2.weight(.semibold))
+                    .foregroundStyle(Theme.textSecondary)
                     .padding(.horizontal, 7)
                     .padding(.vertical, 2)
-                    .background(Theme.accent, in: Capsule())
+                    .background(Theme.surfaceElevated, in: Capsule())
 
                 Text(question.category.uppercased())
-                    .font(.caption2.bold())
-                    .tracking(1.1)
-                    .foregroundStyle(Theme.accent)
+                    .font(.caption2.weight(.semibold))
+                    .tracking(1.0)
+                    .foregroundStyle(Theme.textSecondary.opacity(0.85))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.85)
             }
 
             Text(question.text)
@@ -504,7 +565,7 @@ public struct GamePlayView: View {
                 return (
                     "clock.badge.exclamationmark.fill",
                     L10n.t(.pointsZero, lang: lang),
-                    "\(L10n.t(.timeoutResult, lang: lang)) \(correctText)",
+                    "\(engine.currentExercise.timeoutMessage(lang: lang)) \(correctText)",
                     Theme.warningAmber
                 )
             }
@@ -554,6 +615,33 @@ public struct GamePlayView: View {
                 .lineLimit(nil)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.top, 2)
+
+            // Clear next-step countdown + tap-to-continue action
+            HStack(spacing: 12) {
+                Text("\(L10n.t(.nextQuestionIn, lang: lang)) \(max(1, Int(ceil(engine.resultRemainingSeconds)))) s")
+                    .font(.caption.weight(.medium))
+                    .foregroundStyle(Theme.textSecondary)
+                    .monospacedDigit()
+
+                Spacer()
+
+                Button {
+                    engine.skipResultToNextRound()
+                } label: {
+                    HStack(spacing: 4) {
+                        Text(L10n.t(.continueAction, lang: lang))
+                            .font(.caption.weight(.semibold))
+                        Image(systemName: "arrow.right")
+                            .font(.caption2.weight(.bold))
+                    }
+                    .foregroundStyle(Theme.accent)
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 6)
+                    .background(Theme.accent.opacity(0.14), in: Capsule())
+                }
+                .buttonStyle(.plain)
+            }
+            .padding(.top, 6)
         }
         .padding(.horizontal, 22)
         .padding(.vertical, 22)
@@ -726,10 +814,17 @@ public struct GamePlayView: View {
     private var liveDetectedSide: GazeSide? {
         guard isLiveDetectionPhase,
               let sample = engine.latestSample,
-              sample.isFaceTracked,
-              !sample.isBlinking else {
+              sample.isFaceTracked else {
             return nil
         }
+        if engine.currentExercise.isStretch {
+            return StretchSignalEvaluator.evaluate(
+                sample: sample,
+                calibration: engine.calibrationProfile,
+                exercise: engine.currentExercise
+            ).detectedSide
+        }
+        guard !sample.isBlinking else { return nil }
         if case .side(let side) = sample.zone {
             return side
         }
@@ -752,7 +847,8 @@ public struct GamePlayView: View {
 
     private var currentRoundDisplay: Int {
         switch engine.phase {
-        case .reading(let r, _, _),
+        case .exerciseTransition(let r, _, _),
+             .reading(let r, _, _),
              .answering(let r, _, _, _, _, _, _),
              .roundResult(let r, _, _):
             return r

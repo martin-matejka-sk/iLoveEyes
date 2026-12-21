@@ -1,0 +1,9038 @@
+[
+  {
+    "id": 4,
+    "text": "هل 18 + 13 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "18 + 13 = 31"
+  },
+  {
+    "id": 5,
+    "text": "هل 11 + 19 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 6,
+    "text": "هل 30 − 11 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "30 − 11 = 19"
+  },
+  {
+    "id": 8,
+    "text": "هل 28 − 10 يساوي 19؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 − 10 = 18"
+  },
+  {
+    "id": 21,
+    "text": "هل 23 − 10 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 28,
+    "text": "هل 27 + 22 يساوي 51؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "27 + 22 = 49"
+  },
+  {
+    "id": 30,
+    "text": "هل 52 − 14 يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "52 − 14 = 38"
+  },
+  {
+    "id": 33,
+    "text": "هل 10% من 60 يساوي 6؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 40,
+    "text": "هل 21 + 16 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "21 + 16 = 37"
+  },
+  {
+    "id": 53,
+    "text": "هل 13 + 17 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 59,
+    "text": "هل 36 − 14 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 63,
+    "text": "هل 26 + 21 يساوي 47؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 64,
+    "text": "هل 25% من 40 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25% × 40 = 10"
+  },
+  {
+    "id": 69,
+    "text": "هل 50% من 80 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 71,
+    "text": "هل 29 − 12 يساوي 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 72,
+    "text": "هل 48 − 10 يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "48 − 10 = 38"
+  },
+  {
+    "id": 73,
+    "text": "هل 25 + 15 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 75,
+    "text": "هل 18 + 12 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 76,
+    "text": "هل 20 + 11 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "20 + 11 = 31"
+  },
+  {
+    "id": 85,
+    "text": "هل 23 + 14 يساوي 37؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 86,
+    "text": "هل 26 + 10 يساوي 35؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "26 + 10 = 36"
+  },
+  {
+    "id": 90,
+    "text": "هل 28 + 20 يساوي 46؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 + 20 = 48"
+  },
+  {
+    "id": 91,
+    "text": "هل 38 − 15 يساوي 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 95,
+    "text": "هل 52 − 16 يساوي 36؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 97,
+    "text": "هل 50% من 200 يساوي 100؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 98,
+    "text": "هل 50 − 13 يساوي 35؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "50 − 13 = 37"
+  },
+  {
+    "id": 106,
+    "text": "هل 29 + 20 يساوي 46؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "29 + 20 = 49"
+  },
+  {
+    "id": 115,
+    "text": "هل 16 + 17 يساوي 33؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 116,
+    "text": "هل 53 − 17 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "53 − 17 = 36"
+  },
+  {
+    "id": 118,
+    "text": "هل 10% من 100 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "10% × 100 = 10"
+  },
+  {
+    "id": 123,
+    "text": "هل 29 + 19 يساوي 48؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 124,
+    "text": "هل 28 − 12 يساوي 13؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 − 12 = 16"
+  },
+  {
+    "id": 125,
+    "text": "هل 13 + 21 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 126,
+    "text": "هل 28 − 15 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 − 15 = 13"
+  },
+  {
+    "id": 130,
+    "text": "هل 16 + 10 يساوي 25؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "16 + 10 = 26"
+  },
+  {
+    "id": 133,
+    "text": "هل 19 + 13 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 138,
+    "text": "هل 27 + 12 يساوي 37؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "27 + 12 = 39"
+  },
+  {
+    "id": 141,
+    "text": "هل 26 + 18 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 148,
+    "text": "هل 28 + 10 يساوي 41؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 + 10 = 38"
+  },
+  {
+    "id": 152,
+    "text": "هل 50% من 400 يساوي 205؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "50% × 400 = 200"
+  },
+  {
+    "id": 157,
+    "text": "هل 39 − 10 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 158,
+    "text": "هل 12 + 20 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "12 + 20 = 32"
+  },
+  {
+    "id": 160,
+    "text": "هل 41 − 12 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "41 − 12 = 29"
+  },
+  {
+    "id": 161,
+    "text": "هل 29 + 18 يساوي 47؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 166,
+    "text": "هل 31 − 11 يساوي 22؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "31 − 11 = 20"
+  },
+  {
+    "id": 185,
+    "text": "هل 26 + 12 يساوي 38؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 186,
+    "text": "هل 33 − 16 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "33 − 16 = 17"
+  },
+  {
+    "id": 187,
+    "text": "هل 18 + 24 يساوي 42؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 189,
+    "text": "هل 46 − 14 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 190,
+    "text": "هل 33 − 13 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "33 − 13 = 20"
+  },
+  {
+    "id": 194,
+    "text": "هل 32 − 19 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "32 − 19 = 13"
+  },
+  {
+    "id": 195,
+    "text": "هل 54 − 17 يساوي 37؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 196,
+    "text": "هل 14 + 24 يساوي 37؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "14 + 24 = 38"
+  },
+  {
+    "id": 197,
+    "text": "هل 47 − 12 يساوي 35؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 202,
+    "text": "هل 25% من 100 يساوي 30؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25% × 100 = 25"
+  },
+  {
+    "id": 208,
+    "text": "هل 39 − 13 يساوي 24؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "39 − 13 = 26"
+  },
+  {
+    "id": 212,
+    "text": "هل 28 + 13 يساوي 39؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 + 13 = 41"
+  },
+  {
+    "id": 218,
+    "text": "هل 25 + 10 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25 + 10 = 35"
+  },
+  {
+    "id": 221,
+    "text": "هل 47 − 11 يساوي 36؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 223,
+    "text": "هل 11 + 18 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 228,
+    "text": "هل 50% من 100 يساوي 60؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "50% × 100 = 50"
+  },
+  {
+    "id": 233,
+    "text": "هل 16 + 22 يساوي 38؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 236,
+    "text": "هل 54 − 12 يساوي 45؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "54 − 12 = 42"
+  },
+  {
+    "id": 240,
+    "text": "هل 31 − 14 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "31 − 14 = 17"
+  },
+  {
+    "id": 245,
+    "text": "هل 27 − 12 يساوي 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 247,
+    "text": "هل 46 − 19 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 255,
+    "text": "هل 19 + 18 يساوي 37؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 256,
+    "text": "هل 27 + 13 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "27 + 13 = 40"
+  },
+  {
+    "id": 257,
+    "text": "هل 50% من 40 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 261,
+    "text": "هل 25% من 200 يساوي 50؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 262,
+    "text": "هل 38 − 18 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "38 − 18 = 20"
+  },
+  {
+    "id": 263,
+    "text": "هل 30 − 14 يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 271,
+    "text": "هل 29 + 24 يساوي 53؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 276,
+    "text": "هل 30 − 15 يساوي 14؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "30 − 15 = 15"
+  },
+  {
+    "id": 279,
+    "text": "هل 18 + 4 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 281,
+    "text": "هل 17 − 11 يساوي 6؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 285,
+    "text": "هل 15 + 8 يساوي 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 295,
+    "text": "هل 53 − 8 يساوي 45؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 297,
+    "text": "هل 10 + 24 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 298,
+    "text": "هل 49 − 13 يساوي 37؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "49 − 13 = 36"
+  },
+  {
+    "id": 299,
+    "text": "هل 30 − 5 يساوي 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 305,
+    "text": "هل 18 + 22 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 308,
+    "text": "هل 49 − 16 يساوي 35؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "49 − 16 = 33"
+  },
+  {
+    "id": 313,
+    "text": "هل 23 − 7 يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 315,
+    "text": "هل 26 − 4 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 318,
+    "text": "هل 29 + 23 يساوي 49؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "29 + 23 = 52"
+  },
+  {
+    "id": 321,
+    "text": "هل 9 + 14 يساوي 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 322,
+    "text": "هل 20 + 10 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "20 + 10 = 30"
+  },
+  {
+    "id": 331,
+    "text": "هل 14 + 10 يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 335,
+    "text": "هل 30 − 17 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 336,
+    "text": "هل 18 + 18 يساوي 39؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "18 + 18 = 36"
+  },
+  {
+    "id": 337,
+    "text": "هل 34 − 18 يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 338,
+    "text": "هل 38 − 7 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "38 − 7 = 31"
+  },
+  {
+    "id": 343,
+    "text": "هل 21 + 14 يساوي 35؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 344,
+    "text": "هل 10 + 8 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "10 + 8 = 18"
+  },
+  {
+    "id": 345,
+    "text": "هل 49 − 10 يساوي 39؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 347,
+    "text": "هل 15 + 19 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 348,
+    "text": "هل 54 − 4 يساوي 53؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "54 − 4 = 50"
+  },
+  {
+    "id": 350,
+    "text": "هل 9 + 12 يساوي 23؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "9 + 12 = 21"
+  },
+  {
+    "id": 351,
+    "text": "هل 25% من 20 يساوي 5؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 360,
+    "text": "هل 44 − 18 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "44 − 18 = 26"
+  },
+  {
+    "id": 362,
+    "text": "هل 12 + 16 يساوي 30؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "12 + 16 = 28"
+  },
+  {
+    "id": 365,
+    "text": "هل 18 + 15 يساوي 33؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 366,
+    "text": "هل 8 + 21 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "8 + 21 = 29"
+  },
+  {
+    "id": 367,
+    "text": "هل 15 + 5 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 368,
+    "text": "هل 15 + 23 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "15 + 23 = 38"
+  },
+  {
+    "id": 371,
+    "text": "هل 45 − 6 يساوي 39؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 373,
+    "text": "هل 34 − 12 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 375,
+    "text": "هل 50% من 60 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 377,
+    "text": "هل 37 − 16 يساوي 21؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 380,
+    "text": "هل 25% من 400 يساوي 110؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25% × 400 = 100"
+  },
+  {
+    "id": 381,
+    "text": "هل 7 + 18 يساوي 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 383,
+    "text": "هل 49 − 8 يساوي 41؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 384,
+    "text": "هل 23 − 11 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 − 11 = 12"
+  },
+  {
+    "id": 389,
+    "text": "هل 16 + 5 يساوي 21؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 392,
+    "text": "هل 23 − 3 يساوي 19؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 − 3 = 20"
+  },
+  {
+    "id": 395,
+    "text": "هل 33 − 4 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 398,
+    "text": "هل 12 + 8 يساوي 22؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "12 + 8 = 20"
+  },
+  {
+    "id": 402,
+    "text": "هل 23 + 20 يساوي 41؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 + 20 = 43"
+  },
+  {
+    "id": 405,
+    "text": "هل 5 + 12 يساوي 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 406,
+    "text": "هل 48 ÷ 6 يساوي 10؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "48 ÷ 6 = 8"
+  },
+  {
+    "id": 408,
+    "text": "هل 19 + 21 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "19 + 21 = 40"
+  },
+  {
+    "id": 409,
+    "text": "هل 11 + 9 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 410,
+    "text": "هل 21 + 4 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "21 + 4 = 25"
+  },
+  {
+    "id": 411,
+    "text": "هل 32 − 18 يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 412,
+    "text": "هل 17 + 24 يساوي 43؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "17 + 24 = 41"
+  },
+  {
+    "id": 413,
+    "text": "هل 28 + 12 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 415,
+    "text": "هل 21 + 19 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 417,
+    "text": "هل 54 − 19 يساوي 35؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 420,
+    "text": "هل 6 + 24 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "6 + 24 = 30"
+  },
+  {
+    "id": 421,
+    "text": "هل 32 − 14 يساوي 18؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 422,
+    "text": "هل 6 + 21 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "6 + 21 = 27"
+  },
+  {
+    "id": 423,
+    "text": "هل 18 − 13 يساوي 5؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 426,
+    "text": "هل 25 − 3 يساوي 19؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25 − 3 = 22"
+  },
+  {
+    "id": 428,
+    "text": "هل 50 − 4 يساوي 47؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "50 − 4 = 46"
+  },
+  {
+    "id": 430,
+    "text": "هل 22 + 8 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "22 + 8 = 30"
+  },
+  {
+    "id": 434,
+    "text": "هل 24 + 5 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 + 5 = 29"
+  },
+  {
+    "id": 435,
+    "text": "هل 27 + 7 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 438,
+    "text": "هل 42 − 4 يساوي 37؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "42 − 4 = 38"
+  },
+  {
+    "id": 440,
+    "text": "هل 31 − 10 يساوي 22؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "31 − 10 = 21"
+  },
+  {
+    "id": 444,
+    "text": "هل 22 + 15 يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "22 + 15 = 37"
+  },
+  {
+    "id": 448,
+    "text": "هل 22 − 17 يساوي 3؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "22 − 17 = 5"
+  },
+  {
+    "id": 455,
+    "text": "هل 26 + 17 يساوي 43؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 457,
+    "text": "هل 29 − 7 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 460,
+    "text": "هل 17 + 12 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "17 + 12 = 29"
+  },
+  {
+    "id": 464,
+    "text": "هل 10 + 21 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "10 + 21 = 31"
+  },
+  {
+    "id": 467,
+    "text": "هل 17 + 9 يساوي 26؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 469,
+    "text": "هل 14 + 12 يساوي 26؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 470,
+    "text": "هل 14 + 22 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "14 + 22 = 36"
+  },
+  {
+    "id": 473,
+    "text": "هل 25 + 4 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 474,
+    "text": "هل 36 ÷ 4 يساوي 10؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "36 ÷ 4 = 9"
+  },
+  {
+    "id": 475,
+    "text": "هل 9 + 17 يساوي 26؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 478,
+    "text": "هل 51 − 5 يساوي 49؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "51 − 5 = 46"
+  },
+  {
+    "id": 479,
+    "text": "هل 52 − 10 يساوي 42؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 480,
+    "text": "هل 24 + 21 يساوي 47؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 + 21 = 45"
+  },
+  {
+    "id": 483,
+    "text": "هل 11 + 16 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 484,
+    "text": "هل 24 + 8 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 + 8 = 32"
+  },
+  {
+    "id": 485,
+    "text": "هل 27 − 5 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 486,
+    "text": "هل 17 − 10 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "17 − 10 = 7"
+  },
+  {
+    "id": 487,
+    "text": "هل 25% من 80 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 488,
+    "text": "هل 7 + 10 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "7 + 10 = 17"
+  },
+  {
+    "id": 491,
+    "text": "هل 54 − 8 يساوي 46؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 492,
+    "text": "هل 47 − 9 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "47 − 9 = 38"
+  },
+  {
+    "id": 494,
+    "text": "هل 17 − 8 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "17 − 8 = 9"
+  },
+  {
+    "id": 495,
+    "text": "هل 14 + 8 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 496,
+    "text": "هل 24 + 9 يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 + 9 = 33"
+  },
+  {
+    "id": 500,
+    "text": "هل 46 − 10 يساوي 35؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "46 − 10 = 36"
+  },
+  {
+    "id": 503,
+    "text": "هل 10 + 19 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 504,
+    "text": "هل 23 + 5 يساوي 27؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 + 5 = 28"
+  },
+  {
+    "id": 508,
+    "text": "هل 20 − 5 يساوي 13؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "20 − 5 = 15"
+  },
+  {
+    "id": 509,
+    "text": "هل 32 − 10 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 512,
+    "text": "هل 26 − 10 يساوي 18؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "26 − 10 = 16"
+  },
+  {
+    "id": 515,
+    "text": "هل 27 + 6 يساوي 33؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 516,
+    "text": "هل 24 + 10 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 + 10 = 34"
+  },
+  {
+    "id": 517,
+    "text": "هل 25 + 9 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 518,
+    "text": "هل 44 − 15 يساوي 32؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "44 − 15 = 29"
+  },
+  {
+    "id": 520,
+    "text": "هل 6 + 14 يساوي 19؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "6 + 14 = 20"
+  },
+  {
+    "id": 522,
+    "text": "هل 22 − 11 يساوي 10؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "22 − 11 = 11"
+  },
+  {
+    "id": 523,
+    "text": "هل 44 − 13 يساوي 31؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 524,
+    "text": "هل 39 − 12 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "39 − 12 = 27"
+  },
+  {
+    "id": 528,
+    "text": "هل 25 + 23 يساوي 51؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25 + 23 = 48"
+  },
+  {
+    "id": 530,
+    "text": "هل 24 − 7 يساوي 19؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 − 7 = 17"
+  },
+  {
+    "id": 532,
+    "text": "هل 25 − 17 يساوي 6؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25 − 17 = 8"
+  },
+  {
+    "id": 536,
+    "text": "هل 36 − 6 يساوي 32؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "36 − 6 = 30"
+  },
+  {
+    "id": 537,
+    "text": "هل 43 − 14 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 540,
+    "text": "هل 20 − 18 يساوي 4؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "20 − 18 = 2"
+  },
+  {
+    "id": 542,
+    "text": "هل 25 + 11 يساوي 39؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "25 + 11 = 36"
+  },
+  {
+    "id": 543,
+    "text": "هل 10 + 11 يساوي 21؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 544,
+    "text": "هل 48 − 14 يساوي 33؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "48 − 14 = 34"
+  },
+  {
+    "id": 547,
+    "text": "هل 28 − 4 يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 548,
+    "text": "هل 37 − 14 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "37 − 14 = 23"
+  },
+  {
+    "id": 550,
+    "text": "هل 18 + 20 يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "18 + 20 = 38"
+  },
+  {
+    "id": 552,
+    "text": "هل 28 + 7 يساوي 32؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 + 7 = 35"
+  },
+  {
+    "id": 553,
+    "text": "هل 18 + 7 يساوي 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 555,
+    "text": "هل 47 − 7 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 561,
+    "text": "هل 14 + 9 يساوي 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 563,
+    "text": "هل 14 + 13 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 567,
+    "text": "هل 54 − 13 يساوي 41؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 568,
+    "text": "هل 47 − 19 يساوي 30؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "47 − 19 = 28"
+  },
+  {
+    "id": 569,
+    "text": "هل 21 + 5 يساوي 26؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 573,
+    "text": "هل 50% من 20 يساوي 10؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 579,
+    "text": "هل 44 − 10 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 582,
+    "text": "هل 20 + 18 يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "20 + 18 = 38"
+  },
+  {
+    "id": 588,
+    "text": "هل 27 + 15 يساوي 43؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "27 + 15 = 42"
+  },
+  {
+    "id": 589,
+    "text": "هل 22 − 15 يساوي 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 590,
+    "text": "هل 19 − 12 يساوي 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "19 − 12 = 7"
+  },
+  {
+    "id": 591,
+    "text": "هل 26 − 18 يساوي 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 594,
+    "text": "هل 13 + 5 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "13 + 5 = 18"
+  },
+  {
+    "id": 598,
+    "text": "هل 38 − 8 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "38 − 8 = 30"
+  },
+  {
+    "id": 601,
+    "text": "هل 10% من 80 يساوي 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 603,
+    "text": "هل 5 + 23 يساوي 28؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 605,
+    "text": "هل 21 + 23 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 608,
+    "text": "هل 12 + 21 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "12 + 21 = 33"
+  },
+  {
+    "id": 609,
+    "text": "هل 12 + 10 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 610,
+    "text": "هل 18 − 15 يساوي 4؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "18 − 15 = 3"
+  },
+  {
+    "id": 611,
+    "text": "هل 24 − 17 يساوي 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 613,
+    "text": "هل 10 + 23 يساوي 33؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 614,
+    "text": "هل 27 + 8 يساوي 32؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "27 + 8 = 35"
+  },
+  {
+    "id": 617,
+    "text": "هل 35 − 18 يساوي 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 624,
+    "text": "هل 15 + 20 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "15 + 20 = 35"
+  },
+  {
+    "id": 625,
+    "text": "هل 21 + 9 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 627,
+    "text": "هل 15 + 12 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 628,
+    "text": "هل 21 − 5 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "21 − 5 = 16"
+  },
+  {
+    "id": 629,
+    "text": "هل 29 + 4 يساوي 33؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 632,
+    "text": "هل 26 − 7 يساوي 22؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "26 − 7 = 19"
+  },
+  {
+    "id": 633,
+    "text": "هل 6 + 17 يساوي 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 637,
+    "text": "هل 20 − 9 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 639,
+    "text": "هل 6 + 19 يساوي 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 640,
+    "text": "هل 34 − 7 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "34 − 7 = 27"
+  },
+  {
+    "id": 642,
+    "text": "هل 28 + 6 يساوي 33؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "28 + 6 = 34"
+  },
+  {
+    "id": 643,
+    "text": "هل 19 − 5 يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 644,
+    "text": "هل 29 − 8 يساوي 23؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "29 − 8 = 21"
+  },
+  {
+    "id": 652,
+    "text": "هل 17 + 4 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "17 + 4 = 21"
+  },
+  {
+    "id": 653,
+    "text": "هل 40 − 16 يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 654,
+    "text": "هل 45 − 3 يساوي 45؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "45 − 3 = 42"
+  },
+  {
+    "id": 656,
+    "text": "هل 23 + 22 يساوي 47؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 + 22 = 45"
+  },
+  {
+    "id": 659,
+    "text": "هل 5 + 22 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 660,
+    "text": "هل 23 + 19 يساوي 44؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 + 19 = 42"
+  },
+  {
+    "id": 661,
+    "text": "هل 34 − 9 يساوي 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 662,
+    "text": "هل 10% من 20 يساوي 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "10% × 20 = 2"
+  },
+  {
+    "id": 663,
+    "text": "هل 40 − 14 يساوي 26؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 666,
+    "text": "هل 15 + 17 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "15 + 17 = 32"
+  },
+  {
+    "id": 670,
+    "text": "هل 23 + 16 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "23 + 16 = 39"
+  },
+  {
+    "id": 671,
+    "text": "هل 11 + 13 يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 672,
+    "text": "هل 47 − 15 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "47 − 15 = 32"
+  },
+  {
+    "id": 673,
+    "text": "هل 40 − 19 يساوي 21؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 674,
+    "text": "هل 13 + 4 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "13 + 4 = 17"
+  },
+  {
+    "id": 675,
+    "text": "هل 53 − 18 يساوي 35؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 678,
+    "text": "هل 38 − 13 يساوي 24؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "38 − 13 = 25"
+  },
+  {
+    "id": 679,
+    "text": "هل 45 − 15 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 683,
+    "text": "هل 7 + 13 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 684,
+    "text": "هل 46 − 5 يساوي 42؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "46 − 5 = 41"
+  },
+  {
+    "id": 687,
+    "text": "هل 28 + 11 يساوي 39؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 690,
+    "text": "هل 24 + 13 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "24 + 13 = 37"
+  },
+  {
+    "id": 695,
+    "text": "هل 38 − 6 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 696,
+    "text": "هل 27 + 19 يساوي 44؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "27 + 19 = 46"
+  },
+  {
+    "id": 697,
+    "text": "هل 40 − 8 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 1
+  },
+  {
+    "id": 700,
+    "text": "هل 18 + 5 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 1,
+    "explanation": "18 + 5 = 23"
+  },
+  {
+    "id": 701,
+    "text": "هل 96 ÷ 8 يساوي 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 702,
+    "text": "هل 39 + 17 يساوي 46؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "39 + 17 = 56"
+  },
+  {
+    "id": 703,
+    "text": "هل 114 − 41 يساوي 73؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 704,
+    "text": "هل 17 × 9 يساوي 161؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "17 × 9 = 153"
+  },
+  {
+    "id": 706,
+    "text": "هل 70 − 26 يساوي 46؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "70 − 26 = 44"
+  },
+  {
+    "id": 707,
+    "text": "هل 66 − 35 يساوي 31؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 708,
+    "text": "هل 143 ÷ 11 يساوي 14؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "143 ÷ 11 = 13"
+  },
+  {
+    "id": 711,
+    "text": "هل 112 ÷ 7 يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 712,
+    "text": "هل 12 × 3 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "12 × 3 = 36"
+  },
+  {
+    "id": 714,
+    "text": "هل 114 − 32 يساوي 92؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "114 − 32 = 82"
+  },
+  {
+    "id": 715,
+    "text": "هل 104 ÷ 8 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 716,
+    "text": "هل 39 + 47 يساوي 88؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "39 + 47 = 86"
+  },
+  {
+    "id": 722,
+    "text": "هل 13 × 3 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "13 × 3 = 39"
+  },
+  {
+    "id": 723,
+    "text": "هل 87 − 43 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 724,
+    "text": "هل 105 ÷ 5 يساوي 23؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "105 ÷ 5 = 21"
+  },
+  {
+    "id": 726,
+    "text": "هل 96 − 44 يساوي 54؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "96 − 44 = 52"
+  },
+  {
+    "id": 728,
+    "text": "هل 98 − 47 يساوي 41؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "98 − 47 = 51"
+  },
+  {
+    "id": 730,
+    "text": "هل 16 × 4 يساوي 72؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "16 × 4 = 64"
+  },
+  {
+    "id": 731,
+    "text": "هل 114 − 62 يساوي 52؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 734,
+    "text": "هل 51 + 17 يساوي 78؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "51 + 17 = 68"
+  },
+  {
+    "id": 735,
+    "text": "هل 30% من 120 يساوي 36؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 740,
+    "text": "هل 176 ÷ 11 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "176 ÷ 11 = 16"
+  },
+  {
+    "id": 741,
+    "text": "هل 16 × 7 يساوي 112؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 743,
+    "text": "هل 53 + 59 يساوي 112؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 744,
+    "text": "هل 92 − 23 يساوي 67؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "92 − 23 = 69"
+  },
+  {
+    "id": 745,
+    "text": "هل 108 − 71 يساوي 37؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 746,
+    "text": "هل 118 − 29 يساوي 99؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "118 − 29 = 89"
+  },
+  {
+    "id": 747,
+    "text": "هل 100 − 23 يساوي 77؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 750,
+    "text": "هل 112 − 35 يساوي 79؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "112 − 35 = 77"
+  },
+  {
+    "id": 751,
+    "text": "هل 39 + 59 يساوي 98؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 752,
+    "text": "هل 30% من 300 يساوي 85؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "30% × 300 = 90"
+  },
+  {
+    "id": 755,
+    "text": "هل 76 − 20 يساوي 56؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 757,
+    "text": "هل 44 ÷ 4 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 758,
+    "text": "هل 74 − 38 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "74 − 38 = 36"
+  },
+  {
+    "id": 760,
+    "text": "هل 32 ÷ 4 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "32 ÷ 4 = 8"
+  },
+  {
+    "id": 762,
+    "text": "هل 112 − 29 يساوي 73؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "112 − 29 = 83"
+  },
+  {
+    "id": 763,
+    "text": "هل 89 + 23 يساوي 112؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 764,
+    "text": "هل 55 + 23 يساوي 88؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "55 + 23 = 78"
+  },
+  {
+    "id": 765,
+    "text": "هل 48 ÷ 6 يساوي 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 766,
+    "text": "هل 53 + 53 يساوي 116؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "53 + 53 = 106"
+  },
+  {
+    "id": 767,
+    "text": "هل 85 + 71 يساوي 156؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 768,
+    "text": "هل 71 + 17 يساوي 98؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "71 + 17 = 88"
+  },
+  {
+    "id": 769,
+    "text": "هل 116 − 65 يساوي 51؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 770,
+    "text": "هل 87 − 55 يساوي 22؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "87 − 55 = 32"
+  },
+  {
+    "id": 771,
+    "text": "هل 60% من 60 يساوي 36؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 772,
+    "text": "هل 63 + 17 يساوي 70؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "63 + 17 = 80"
+  },
+  {
+    "id": 773,
+    "text": "هل 200 ÷ 10 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 774,
+    "text": "هل 98 − 41 يساوي 59؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "98 − 41 = 57"
+  },
+  {
+    "id": 775,
+    "text": "هل 17 × 7 يساوي 119؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 777,
+    "text": "هل 93 + 68 يساوي 161؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 778,
+    "text": "هل 53 + 26 يساوي 69؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "53 + 26 = 79"
+  },
+  {
+    "id": 780,
+    "text": "هل 74 − 35 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "74 − 35 = 39"
+  },
+  {
+    "id": 782,
+    "text": "هل 81 − 43 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "81 − 43 = 38"
+  },
+  {
+    "id": 783,
+    "text": "هل 93 + 38 يساوي 131؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 784,
+    "text": "هل 65 + 29 يساوي 96؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "65 + 29 = 94"
+  },
+  {
+    "id": 785,
+    "text": "هل 49 + 17 يساوي 66؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 789,
+    "text": "هل 90 − 47 يساوي 43؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 791,
+    "text": "هل 88 − 53 يساوي 35؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 794,
+    "text": "هل 99 ÷ 11 يساوي 10؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "99 ÷ 11 = 9"
+  },
+  {
+    "id": 795,
+    "text": "هل 132 ÷ 12 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 796,
+    "text": "هل 5% من 80 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "5% × 80 = 4"
+  },
+  {
+    "id": 798,
+    "text": "هل 86 − 56 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "86 − 56 = 30"
+  },
+  {
+    "id": 799,
+    "text": "هل 41 + 26 يساوي 67؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 801,
+    "text": "هل 100 − 71 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 802,
+    "text": "هل 69 − 41 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "69 − 41 = 28"
+  },
+  {
+    "id": 803,
+    "text": "هل 88 − 38 يساوي 50؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 804,
+    "text": "هل 59 + 23 يساوي 92؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "59 + 23 = 82"
+  },
+  {
+    "id": 805,
+    "text": "هل 43 + 68 يساوي 111؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 807,
+    "text": "هل 12 × 8 يساوي 96؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 808,
+    "text": "هل 104 − 53 يساوي 41؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "104 − 53 = 51"
+  },
+  {
+    "id": 810,
+    "text": "هل 126 ÷ 6 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "126 ÷ 6 = 21"
+  },
+  {
+    "id": 811,
+    "text": "هل 90 − 20 يساوي 70؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 812,
+    "text": "هل 19 × 8 يساوي 144؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "19 × 8 = 152"
+  },
+  {
+    "id": 813,
+    "text": "هل 74 − 44 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 814,
+    "text": "هل 65 + 68 يساوي 131؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "65 + 68 = 133"
+  },
+  {
+    "id": 815,
+    "text": "هل 41 + 41 يساوي 82؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 816,
+    "text": "هل 69 + 35 يساوي 102؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "69 + 35 = 104"
+  },
+  {
+    "id": 817,
+    "text": "هل 144 ÷ 12 يساوي 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 818,
+    "text": "هل 33 + 53 يساوي 84؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "33 + 53 = 86"
+  },
+  {
+    "id": 819,
+    "text": "هل 17 × 6 يساوي 102؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 820,
+    "text": "هل 102 − 37 يساوي 55؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "102 − 37 = 65"
+  },
+  {
+    "id": 821,
+    "text": "هل 87 + 77 يساوي 164؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 822,
+    "text": "هل 73 + 71 يساوي 142؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "73 + 71 = 144"
+  },
+  {
+    "id": 823,
+    "text": "هل 75 − 33 يساوي 42؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 824,
+    "text": "هل 100 ÷ 5 يساوي 18؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "100 ÷ 5 = 20"
+  },
+  {
+    "id": 828,
+    "text": "هل 12 × 7 يساوي 92؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "12 × 7 = 84"
+  },
+  {
+    "id": 830,
+    "text": "هل 72 − 38 يساوي 24؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "72 − 38 = 34"
+  },
+  {
+    "id": 831,
+    "text": "هل 73 + 35 يساوي 108؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 832,
+    "text": "هل 112 − 41 يساوي 73؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "112 − 41 = 71"
+  },
+  {
+    "id": 833,
+    "text": "هل 16 × 3 يساوي 48؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 834,
+    "text": "هل 49 + 50 يساوي 89؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "49 + 50 = 99"
+  },
+  {
+    "id": 839,
+    "text": "هل 96 − 45 يساوي 51؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 841,
+    "text": "هل 30% من 40 يساوي 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 842,
+    "text": "هل 60% من 150 يساوي 85؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "60% × 150 = 90"
+  },
+  {
+    "id": 843,
+    "text": "هل 40% من 80 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 846,
+    "text": "هل 187 ÷ 11 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "187 ÷ 11 = 17"
+  },
+  {
+    "id": 848,
+    "text": "هل 20 × 4 يساوي 88؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "20 × 4 = 80"
+  },
+  {
+    "id": 849,
+    "text": "هل 51 + 50 يساوي 101؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 850,
+    "text": "هل 71 + 65 يساوي 126؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "71 + 65 = 136"
+  },
+  {
+    "id": 851,
+    "text": "هل 84 − 45 يساوي 39؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 852,
+    "text": "هل 132 ÷ 11 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "132 ÷ 11 = 12"
+  },
+  {
+    "id": 853,
+    "text": "هل 228 ÷ 12 يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 856,
+    "text": "هل 80% من 60 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80% × 60 = 48"
+  },
+  {
+    "id": 858,
+    "text": "هل 95 + 53 يساوي 138؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "95 + 53 = 148"
+  },
+  {
+    "id": 859,
+    "text": "هل 18 × 8 يساوي 144؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 861,
+    "text": "هل 61 + 77 يساوي 138؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 862,
+    "text": "هل 96 − 65 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "96 − 65 = 31"
+  },
+  {
+    "id": 865,
+    "text": "هل 11 × 5 يساوي 55؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 867,
+    "text": "هل 78 − 51 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 869,
+    "text": "هل 60% من 300 يساوي 180؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 873,
+    "text": "هل 33 + 26 يساوي 59؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 875,
+    "text": "هل 43 + 50 يساوي 93؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 876,
+    "text": "هل 73 + 68 يساوي 151؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "73 + 68 = 141"
+  },
+  {
+    "id": 877,
+    "text": "هل 120 − 44 يساوي 76؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 878,
+    "text": "هل 13 × 7 يساوي 99؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "13 × 7 = 91"
+  },
+  {
+    "id": 879,
+    "text": "هل 93 − 47 يساوي 46؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 880,
+    "text": "هل 64 − 32 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "64 − 32 = 32"
+  },
+  {
+    "id": 882,
+    "text": "هل 15% من 200 يساوي 35؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15% × 200 = 30"
+  },
+  {
+    "id": 883,
+    "text": "هل 49 + 32 يساوي 81؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 889,
+    "text": "هل 108 − 44 يساوي 64؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 891,
+    "text": "هل 118 − 44 يساوي 74؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 892,
+    "text": "هل 95 + 20 يساوي 113؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "95 + 20 = 115"
+  },
+  {
+    "id": 893,
+    "text": "هل 81 + 35 يساوي 116؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 895,
+    "text": "هل 80% من 120 يساوي 96؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 896,
+    "text": "هل 61 + 53 يساوي 104؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "61 + 53 = 114"
+  },
+  {
+    "id": 897,
+    "text": "هل 19 × 5 يساوي 95؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 899,
+    "text": "هل 87 + 17 يساوي 104؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 902,
+    "text": "هل 93 + 77 يساوي 180؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "93 + 77 = 170"
+  },
+  {
+    "id": 903,
+    "text": "هل 106 − 50 يساوي 56؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 904,
+    "text": "هل 66 ÷ 6 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "66 ÷ 6 = 11"
+  },
+  {
+    "id": 906,
+    "text": "هل 140 ÷ 10 يساوي 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "140 ÷ 10 = 14"
+  },
+  {
+    "id": 909,
+    "text": "هل 110 − 50 يساوي 60؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 910,
+    "text": "هل 89 + 65 يساوي 144؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "89 + 65 = 154"
+  },
+  {
+    "id": 912,
+    "text": "هل 20% من 150 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "20% × 150 = 30"
+  },
+  {
+    "id": 914,
+    "text": "هل 37 + 62 يساوي 101؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "37 + 62 = 99"
+  },
+  {
+    "id": 915,
+    "text": "هل 66 − 20 يساوي 46؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 916,
+    "text": "هل 51 + 38 يساوي 99؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "51 + 38 = 89"
+  },
+  {
+    "id": 917,
+    "text": "هل 15 × 5 يساوي 75؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 918,
+    "text": "هل 75% من 500 يساوي 380؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "75% × 500 = 375"
+  },
+  {
+    "id": 919,
+    "text": "هل 14 × 4 يساوي 56؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 920,
+    "text": "هل 71 + 47 يساوي 120؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "71 + 47 = 118"
+  },
+  {
+    "id": 923,
+    "text": "هل 45 + 17 يساوي 62؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 925,
+    "text": "هل 45 + 38 يساوي 83؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 926,
+    "text": "هل 120 − 17 يساوي 101؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "120 − 17 = 103"
+  },
+  {
+    "id": 927,
+    "text": "هل 45 + 29 يساوي 74؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 928,
+    "text": "هل 90 − 65 يساوي 23؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "90 − 65 = 25"
+  },
+  {
+    "id": 929,
+    "text": "هل 61 + 26 يساوي 87؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 930,
+    "text": "هل 5% من 120 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "5% × 120 = 6"
+  },
+  {
+    "id": 931,
+    "text": "هل 14 × 5 يساوي 70؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 932,
+    "text": "هل 87 − 39 يساوي 58؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "87 − 39 = 48"
+  },
+  {
+    "id": 933,
+    "text": "هل 49 + 29 يساوي 78؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 934,
+    "text": "هل 78 − 44 يساوي 24؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "78 − 44 = 34"
+  },
+  {
+    "id": 935,
+    "text": "هل 43 + 71 يساوي 114؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 936,
+    "text": "هل 91 + 74 يساوي 163؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "91 + 74 = 165"
+  },
+  {
+    "id": 939,
+    "text": "هل 112 − 44 يساوي 68؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 942,
+    "text": "هل 11 × 3 يساوي 41؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "11 × 3 = 33"
+  },
+  {
+    "id": 947,
+    "text": "هل 73 + 53 يساوي 126؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 948,
+    "text": "هل 96 − 47 يساوي 59؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "96 − 47 = 49"
+  },
+  {
+    "id": 949,
+    "text": "هل 75% من 40 يساوي 30؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 952,
+    "text": "هل 88 − 50 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "88 − 50 = 38"
+  },
+  {
+    "id": 953,
+    "text": "هل 92 − 50 يساوي 42؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 954,
+    "text": "هل 144 ÷ 9 يساوي 18؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "144 ÷ 9 = 16"
+  },
+  {
+    "id": 955,
+    "text": "هل 77 ÷ 7 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 957,
+    "text": "هل 76 ÷ 4 يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 958,
+    "text": "هل 110 − 74 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "110 − 74 = 36"
+  },
+  {
+    "id": 960,
+    "text": "هل 60% من 200 يساوي 110؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "60% × 200 = 120"
+  },
+  {
+    "id": 963,
+    "text": "هل 102 − 65 يساوي 37؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 966,
+    "text": "هل 12 × 9 يساوي 100؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "12 × 9 = 108"
+  },
+  {
+    "id": 967,
+    "text": "هل 11 × 4 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 969,
+    "text": "هل 114 ÷ 6 يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 970,
+    "text": "هل 110 − 53 يساوي 59؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "110 − 53 = 57"
+  },
+  {
+    "id": 976,
+    "text": "هل 65 + 77 يساوي 144؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "65 + 77 = 142"
+  },
+  {
+    "id": 978,
+    "text": "هل 55 + 35 يساوي 80؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "55 + 35 = 90"
+  },
+  {
+    "id": 979,
+    "text": "هل 15 × 9 يساوي 135؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 981,
+    "text": "هل 40% من 300 يساوي 120؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 982,
+    "text": "هل 99 − 73 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "99 − 73 = 26"
+  },
+  {
+    "id": 983,
+    "text": "هل 75% من 60 يساوي 45؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 985,
+    "text": "هل 154 ÷ 11 يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 986,
+    "text": "هل 72 ÷ 6 يساوي 13؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "72 ÷ 6 = 12"
+  },
+  {
+    "id": 987,
+    "text": "هل 33 + 23 يساوي 56؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 988,
+    "text": "هل 106 − 68 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "106 − 68 = 38"
+  },
+  {
+    "id": 989,
+    "text": "هل 94 − 62 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 990,
+    "text": "هل 84 − 38 يساوي 48؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "84 − 38 = 46"
+  },
+  {
+    "id": 993,
+    "text": "هل 76 − 44 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 994,
+    "text": "هل 15% من 80 يساوي 2؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15% × 80 = 12"
+  },
+  {
+    "id": 995,
+    "text": "هل 96 − 32 يساوي 64؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 997,
+    "text": "هل 160 ÷ 10 يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 998,
+    "text": "هل 16 × 6 يساوي 88؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "16 × 6 = 96"
+  },
+  {
+    "id": 999,
+    "text": "هل 71 + 59 يساوي 130؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1001,
+    "text": "هل 37 + 44 يساوي 81؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1003,
+    "text": "هل 56 ÷ 4 يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1005,
+    "text": "هل 17 × 5 يساوي 85؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1006,
+    "text": "هل 64 − 26 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "64 − 26 = 38"
+  },
+  {
+    "id": 1008,
+    "text": "هل 106 − 65 يساوي 51؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "106 − 65 = 41"
+  },
+  {
+    "id": 1009,
+    "text": "هل 189 ÷ 9 يساوي 21؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1012,
+    "text": "هل 80% من 150 يساوي 115؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80% × 150 = 120"
+  },
+  {
+    "id": 1014,
+    "text": "هل 63 + 20 يساوي 81؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "63 + 20 = 83"
+  },
+  {
+    "id": 1016,
+    "text": "هل 91 ÷ 7 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "91 ÷ 7 = 13"
+  },
+  {
+    "id": 1020,
+    "text": "هل 118 − 74 يساوي 54؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "118 − 74 = 44"
+  },
+  {
+    "id": 1024,
+    "text": "هل 57 + 47 يساوي 106؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "57 + 47 = 104"
+  },
+  {
+    "id": 1025,
+    "text": "هل 106 − 38 يساوي 68؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1027,
+    "text": "هل 70 − 20 يساوي 50؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1028,
+    "text": "هل 108 ÷ 6 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "108 ÷ 6 = 18"
+  },
+  {
+    "id": 1030,
+    "text": "هل 120 − 23 يساوي 107؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "120 − 23 = 97"
+  },
+  {
+    "id": 1031,
+    "text": "هل 104 − 56 يساوي 48؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1032,
+    "text": "هل 120 ÷ 6 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "120 ÷ 6 = 20"
+  },
+  {
+    "id": 1034,
+    "text": "هل 51 + 71 يساوي 132؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "51 + 71 = 122"
+  },
+  {
+    "id": 1036,
+    "text": "هل 168 ÷ 8 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "168 ÷ 8 = 21"
+  },
+  {
+    "id": 1038,
+    "text": "هل 81 − 51 يساوي 32؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "81 − 51 = 30"
+  },
+  {
+    "id": 1039,
+    "text": "هل 77 + 47 يساوي 124؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1041,
+    "text": "هل 57 + 41 يساوي 98؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1044,
+    "text": "هل 40 ÷ 4 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "40 ÷ 4 = 10"
+  },
+  {
+    "id": 1046,
+    "text": "هل 55 + 50 يساوي 95؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "55 + 50 = 105"
+  },
+  {
+    "id": 1048,
+    "text": "هل 93 − 61 يساوي 42؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "93 − 61 = 32"
+  },
+  {
+    "id": 1050,
+    "text": "هل 57 + 74 يساوي 141؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "57 + 74 = 131"
+  },
+  {
+    "id": 1052,
+    "text": "هل 92 − 53 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "92 − 53 = 39"
+  },
+  {
+    "id": 1058,
+    "text": "هل 63 + 77 يساوي 130؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "63 + 77 = 140"
+  },
+  {
+    "id": 1059,
+    "text": "هل 49 + 77 يساوي 126؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1060,
+    "text": "هل 85 + 26 يساوي 101؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "85 + 26 = 111"
+  },
+  {
+    "id": 1061,
+    "text": "هل 84 − 35 يساوي 49؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1062,
+    "text": "هل 13 × 8 يساوي 108؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "13 × 8 = 104"
+  },
+  {
+    "id": 1063,
+    "text": "هل 41 + 32 يساوي 73؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1065,
+    "text": "هل 79 + 62 يساوي 141؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1066,
+    "text": "هل 53 + 29 يساوي 84؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "53 + 29 = 82"
+  },
+  {
+    "id": 1068,
+    "text": "هل 41 + 23 يساوي 74؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "41 + 23 = 64"
+  },
+  {
+    "id": 1072,
+    "text": "هل 14 × 6 يساوي 80؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "14 × 6 = 84"
+  },
+  {
+    "id": 1073,
+    "text": "هل 11 × 6 يساوي 66؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1077,
+    "text": "هل 62 − 20 يساوي 42؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1078,
+    "text": "هل 93 − 67 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "93 − 67 = 26"
+  },
+  {
+    "id": 1079,
+    "text": "هل 73 + 56 يساوي 129؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1080,
+    "text": "هل 91 + 62 يساوي 151؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "91 + 62 = 153"
+  },
+  {
+    "id": 1081,
+    "text": "هل 90 − 33 يساوي 57؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1082,
+    "text": "هل 114 − 50 يساوي 54؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "114 − 50 = 64"
+  },
+  {
+    "id": 1084,
+    "text": "هل 80 ÷ 8 يساوي 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80 ÷ 8 = 10"
+  },
+  {
+    "id": 1085,
+    "text": "هل 69 + 65 يساوي 134؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1086,
+    "text": "هل 49 + 41 يساوي 92؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "49 + 41 = 90"
+  },
+  {
+    "id": 1087,
+    "text": "هل 80% من 200 يساوي 160؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1089,
+    "text": "هل 43 + 53 يساوي 96؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1094,
+    "text": "هل 92 − 59 يساوي 23؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "92 − 59 = 33"
+  },
+  {
+    "id": 1095,
+    "text": "هل 110 ÷ 11 يساوي 10؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1096,
+    "text": "هل 59 + 56 يساوي 113؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "59 + 56 = 115"
+  },
+  {
+    "id": 1097,
+    "text": "هل 95 ÷ 5 يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1098,
+    "text": "هل 80 ÷ 5 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80 ÷ 5 = 16"
+  },
+  {
+    "id": 1099,
+    "text": "هل 94 − 47 يساوي 47؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1100,
+    "text": "هل 75 + 68 يساوي 133؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "75 + 68 = 143"
+  },
+  {
+    "id": 1103,
+    "text": "هل 110 − 65 يساوي 45؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1104,
+    "text": "هل 121 ÷ 11 يساوي 13؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "121 ÷ 11 = 11"
+  },
+  {
+    "id": 1106,
+    "text": "هل 106 − 23 يساوي 85؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "106 − 23 = 83"
+  },
+  {
+    "id": 1111,
+    "text": "هل 108 − 23 يساوي 85؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1112,
+    "text": "هل 90 ÷ 10 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "90 ÷ 10 = 9"
+  },
+  {
+    "id": 1113,
+    "text": "هل 19 × 7 يساوي 133؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1115,
+    "text": "هل 102 − 29 يساوي 73؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1116,
+    "text": "هل 60% من 120 يساوي 77؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "60% × 120 = 72"
+  },
+  {
+    "id": 1117,
+    "text": "هل 91 + 71 يساوي 162؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1119,
+    "text": "هل 20% من 300 يساوي 60؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1120,
+    "text": "هل 99 − 39 يساوي 70؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "99 − 39 = 60"
+  },
+  {
+    "id": 1122,
+    "text": "هل 59 + 68 يساوي 117؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "59 + 68 = 127"
+  },
+  {
+    "id": 1127,
+    "text": "هل 14 × 7 يساوي 98؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1130,
+    "text": "هل 78 ÷ 6 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "78 ÷ 6 = 13"
+  },
+  {
+    "id": 1131,
+    "text": "هل 126 ÷ 9 يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1132,
+    "text": "هل 171 ÷ 9 يساوي 17؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "171 ÷ 9 = 19"
+  },
+  {
+    "id": 1133,
+    "text": "هل 84 − 20 يساوي 64؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1134,
+    "text": "هل 93 + 17 يساوي 100؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "93 + 17 = 110"
+  },
+  {
+    "id": 1135,
+    "text": "هل 91 + 38 يساوي 129؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1136,
+    "text": "هل 144 ÷ 8 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "144 ÷ 8 = 18"
+  },
+  {
+    "id": 1137,
+    "text": "هل 65 + 47 يساوي 112؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1139,
+    "text": "هل 99 − 47 يساوي 52؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1140,
+    "text": "هل 86 − 29 يساوي 47؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "86 − 29 = 57"
+  },
+  {
+    "id": 1141,
+    "text": "هل 95 + 41 يساوي 136؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1143,
+    "text": "هل 43 + 59 يساوي 102؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1145,
+    "text": "هل 14 × 9 يساوي 126؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1147,
+    "text": "هل 100 − 32 يساوي 68؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1148,
+    "text": "هل 84 − 37 يساوي 49؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "84 − 37 = 47"
+  },
+  {
+    "id": 1149,
+    "text": "هل 47 + 23 يساوي 70؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1150,
+    "text": "هل 13 × 9 يساوي 125؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "13 × 9 = 117"
+  },
+  {
+    "id": 1152,
+    "text": "هل 64 ÷ 4 يساوي 18؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "64 ÷ 4 = 16"
+  },
+  {
+    "id": 1155,
+    "text": "هل 52 ÷ 4 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1157,
+    "text": "هل 102 − 77 يساوي 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1159,
+    "text": "هل 77 + 62 يساوي 139؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1160,
+    "text": "هل 15 × 4 يساوي 56؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15 × 4 = 60"
+  },
+  {
+    "id": 1161,
+    "text": "هل 79 + 20 يساوي 99؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1164,
+    "text": "هل 45 + 68 يساوي 103؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "45 + 68 = 113"
+  },
+  {
+    "id": 1165,
+    "text": "هل 20 × 8 يساوي 160؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1166,
+    "text": "هل 14 × 3 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "14 × 3 = 42"
+  },
+  {
+    "id": 1167,
+    "text": "هل 114 − 68 يساوي 46؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1168,
+    "text": "هل 80% من 500 يساوي 410؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80% × 500 = 400"
+  },
+  {
+    "id": 1171,
+    "text": "هل 43 + 20 يساوي 63؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1172,
+    "text": "هل 53 + 38 يساوي 101؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "53 + 38 = 91"
+  },
+  {
+    "id": 1174,
+    "text": "هل 31 + 68 يساوي 109؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "31 + 68 = 99"
+  },
+  {
+    "id": 1176,
+    "text": "هل 81 ÷ 9 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "81 ÷ 9 = 9"
+  },
+  {
+    "id": 1177,
+    "text": "هل 85 + 62 يساوي 147؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1178,
+    "text": "هل 45 + 47 يساوي 82؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "45 + 47 = 92"
+  },
+  {
+    "id": 1179,
+    "text": "هل 75% من 120 يساوي 90؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1181,
+    "text": "هل 47 + 44 يساوي 91؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1184,
+    "text": "هل 78 − 41 يساوي 27؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "78 − 41 = 37"
+  },
+  {
+    "id": 1187,
+    "text": "هل 102 − 45 يساوي 57؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1188,
+    "text": "هل 65 + 32 يساوي 99؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "65 + 32 = 97"
+  },
+  {
+    "id": 1190,
+    "text": "هل 75 + 17 يساوي 94؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "75 + 17 = 92"
+  },
+  {
+    "id": 1191,
+    "text": "هل 41 + 47 يساوي 88؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1195,
+    "text": "هل 70 − 35 يساوي 35؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1196,
+    "text": "هل 59 + 17 يساوي 86؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "59 + 17 = 76"
+  },
+  {
+    "id": 1197,
+    "text": "هل 96 − 23 يساوي 73؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1199,
+    "text": "هل 47 + 26 يساوي 73؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1204,
+    "text": "هل 81 + 47 يساوي 126؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "81 + 47 = 128"
+  },
+  {
+    "id": 1205,
+    "text": "هل 76 − 26 يساوي 50؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1206,
+    "text": "هل 43 + 74 يساوي 107؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "43 + 74 = 117"
+  },
+  {
+    "id": 1207,
+    "text": "هل 57 + 23 يساوي 80؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1208,
+    "text": "هل 108 − 77 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "108 − 77 = 31"
+  },
+  {
+    "id": 1210,
+    "text": "هل 14 × 8 يساوي 108؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "14 × 8 = 112"
+  },
+  {
+    "id": 1211,
+    "text": "هل 112 − 50 يساوي 62؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1212,
+    "text": "هل 114 − 29 يساوي 87؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "114 − 29 = 85"
+  },
+  {
+    "id": 1213,
+    "text": "هل 87 + 59 يساوي 146؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1214,
+    "text": "هل 79 + 68 يساوي 157؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "79 + 68 = 147"
+  },
+  {
+    "id": 1215,
+    "text": "هل 96 − 56 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1221,
+    "text": "هل 90 − 59 يساوي 31؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1222,
+    "text": "هل 20 × 9 يساوي 172؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "20 × 9 = 180"
+  },
+  {
+    "id": 1223,
+    "text": "هل 5% من 60 يساوي 3؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1224,
+    "text": "هل 60% من 80 يساوي 58؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "60% × 80 = 48"
+  },
+  {
+    "id": 1225,
+    "text": "هل 153 ÷ 9 يساوي 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1227,
+    "text": "هل 133 ÷ 7 يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1229,
+    "text": "هل 84 − 57 يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1230,
+    "text": "هل 47 + 56 يساوي 113؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "47 + 56 = 103"
+  },
+  {
+    "id": 1234,
+    "text": "هل 40% من 60 يساوي 14؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "40% × 60 = 24"
+  },
+  {
+    "id": 1235,
+    "text": "هل 71 + 50 يساوي 121؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1236,
+    "text": "هل 15 × 7 يساوي 113؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15 × 7 = 105"
+  },
+  {
+    "id": 1242,
+    "text": "هل 78 − 31 يساوي 45؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "78 − 31 = 47"
+  },
+  {
+    "id": 1245,
+    "text": "هل 80% من 300 يساوي 240؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1246,
+    "text": "هل 17 × 3 يساوي 43؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "17 × 3 = 51"
+  },
+  {
+    "id": 1247,
+    "text": "هل 150 ÷ 10 يساوي 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1248,
+    "text": "هل 15 × 3 يساوي 53؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15 × 3 = 45"
+  },
+  {
+    "id": 1249,
+    "text": "هل 85 + 68 يساوي 153؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1252,
+    "text": "هل 37 + 68 يساوي 103؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "37 + 68 = 105"
+  },
+  {
+    "id": 1253,
+    "text": "هل 64 − 35 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1254,
+    "text": "هل 30% من 150 يساوي 50؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "30% × 150 = 45"
+  },
+  {
+    "id": 1255,
+    "text": "هل 15% من 500 يساوي 75؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1256,
+    "text": "هل 35 + 65 يساوي 110؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "35 + 65 = 100"
+  },
+  {
+    "id": 1257,
+    "text": "هل 72 − 35 يساوي 37؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1258,
+    "text": "هل 77 + 74 يساوي 153؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "77 + 74 = 151"
+  },
+  {
+    "id": 1262,
+    "text": "هل 66 − 37 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "66 − 37 = 29"
+  },
+  {
+    "id": 1265,
+    "text": "هل 60% من 40 يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1268,
+    "text": "هل 71 + 26 يساوي 95؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "71 + 26 = 97"
+  },
+  {
+    "id": 1271,
+    "text": "هل 47 + 20 يساوي 67؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1272,
+    "text": "هل 60 − 33 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "60 − 33 = 27"
+  },
+  {
+    "id": 1274,
+    "text": "هل 75% من 200 يساوي 155؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "75% × 200 = 150"
+  },
+  {
+    "id": 1275,
+    "text": "هل 100 − 74 يساوي 26؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1277,
+    "text": "هل 17 × 4 يساوي 68؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1278,
+    "text": "هل 20 × 5 يساوي 104؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "20 × 5 = 100"
+  },
+  {
+    "id": 1279,
+    "text": "هل 104 − 47 يساوي 57؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1280,
+    "text": "هل 156 ÷ 12 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "156 ÷ 12 = 13"
+  },
+  {
+    "id": 1282,
+    "text": "هل 80 ÷ 4 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80 ÷ 4 = 20"
+  },
+  {
+    "id": 1284,
+    "text": "هل 90 ÷ 9 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "90 ÷ 9 = 10"
+  },
+  {
+    "id": 1285,
+    "text": "هل 117 ÷ 9 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1286,
+    "text": "هل 104 − 38 يساوي 64؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "104 − 38 = 66"
+  },
+  {
+    "id": 1287,
+    "text": "هل 94 − 23 يساوي 71؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1289,
+    "text": "هل 90 − 61 يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1290,
+    "text": "هل 40% من 200 يساوي 70؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "40% × 200 = 80"
+  },
+  {
+    "id": 1292,
+    "text": "هل 61 + 74 يساوي 133؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "61 + 74 = 135"
+  },
+  {
+    "id": 1293,
+    "text": "هل 20 × 3 يساوي 60؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1294,
+    "text": "هل 110 − 41 يساوي 79؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "110 − 41 = 69"
+  },
+  {
+    "id": 1295,
+    "text": "هل 45 + 74 يساوي 119؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1296,
+    "text": "هل 69 + 17 يساوي 96؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "69 + 17 = 86"
+  },
+  {
+    "id": 1297,
+    "text": "هل 98 − 62 يساوي 36؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1298,
+    "text": "هل 92 − 32 يساوي 58؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "92 − 32 = 60"
+  },
+  {
+    "id": 1299,
+    "text": "هل 204 ÷ 12 يساوي 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1300,
+    "text": "هل 96 − 63 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "96 − 63 = 33"
+  },
+  {
+    "id": 1301,
+    "text": "هل 19 × 6 يساوي 114؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1302,
+    "text": "هل 45 + 65 يساوي 120؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "45 + 65 = 110"
+  },
+  {
+    "id": 1304,
+    "text": "هل 93 − 55 يساوي 48؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "93 − 55 = 38"
+  },
+  {
+    "id": 1308,
+    "text": "هل 94 − 32 يساوي 72؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "94 − 32 = 62"
+  },
+  {
+    "id": 1310,
+    "text": "هل 13 × 6 يساوي 74؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "13 × 6 = 78"
+  },
+  {
+    "id": 1311,
+    "text": "هل 31 + 62 يساوي 93؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1312,
+    "text": "هل 69 + 74 يساوي 153؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "69 + 74 = 143"
+  },
+  {
+    "id": 1313,
+    "text": "هل 16 × 5 يساوي 80؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1314,
+    "text": "هل 18 × 7 يساوي 130؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "18 × 7 = 126"
+  },
+  {
+    "id": 1315,
+    "text": "هل 75 + 35 يساوي 110؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1318,
+    "text": "هل 63 − 31 يساوي 42؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "63 − 31 = 32"
+  },
+  {
+    "id": 1319,
+    "text": "هل 65 ÷ 5 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1320,
+    "text": "هل 57 + 35 يساوي 82؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "57 + 35 = 92"
+  },
+  {
+    "id": 1321,
+    "text": "هل 12 × 4 يساوي 48؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1322,
+    "text": "هل 99 − 59 يساوي 38؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "99 − 59 = 40"
+  },
+  {
+    "id": 1323,
+    "text": "هل 87 + 74 يساوي 161؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1325,
+    "text": "هل 180 ÷ 10 يساوي 18؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1328,
+    "text": "هل 112 − 62 يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "112 − 62 = 50"
+  },
+  {
+    "id": 1332,
+    "text": "هل 168 ÷ 12 يساوي 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "168 ÷ 12 = 14"
+  },
+  {
+    "id": 1333,
+    "text": "هل 62 − 26 يساوي 36؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1334,
+    "text": "هل 53 + 65 يساوي 116؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "53 + 65 = 118"
+  },
+  {
+    "id": 1338,
+    "text": "هل 84 − 55 يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "84 − 55 = 29"
+  },
+  {
+    "id": 1340,
+    "text": "هل 31 + 77 يساوي 106؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "31 + 77 = 108"
+  },
+  {
+    "id": 1342,
+    "text": "هل 70 ÷ 5 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "70 ÷ 5 = 14"
+  },
+  {
+    "id": 1343,
+    "text": "هل 33 + 68 يساوي 101؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1344,
+    "text": "هل 61 + 59 يساوي 118؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "61 + 59 = 120"
+  },
+  {
+    "id": 1346,
+    "text": "هل 19 × 3 يساوي 65؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "19 × 3 = 57"
+  },
+  {
+    "id": 1347,
+    "text": "هل 55 ÷ 5 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1348,
+    "text": "هل 33 + 41 يساوي 76؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "33 + 41 = 74"
+  },
+  {
+    "id": 1349,
+    "text": "هل 162 ÷ 9 يساوي 18؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1351,
+    "text": "هل 18 × 5 يساوي 90؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1352,
+    "text": "هل 20 × 7 يساوي 148؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "20 × 7 = 140"
+  },
+  {
+    "id": 1353,
+    "text": "هل 47 + 47 يساوي 94؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1354,
+    "text": "هل 43 + 23 يساوي 76؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "43 + 23 = 66"
+  },
+  {
+    "id": 1356,
+    "text": "هل 135 ÷ 9 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "135 ÷ 9 = 15"
+  },
+  {
+    "id": 1357,
+    "text": "هل 180 ÷ 9 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1358,
+    "text": "هل 16 × 9 يساوي 152؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "16 × 9 = 144"
+  },
+  {
+    "id": 1359,
+    "text": "هل 75% من 300 يساوي 225؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1361,
+    "text": "هل 19 × 9 يساوي 171؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1362,
+    "text": "هل 13 × 5 يساوي 57؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "13 × 5 = 65"
+  },
+  {
+    "id": 1365,
+    "text": "هل 91 + 59 يساوي 150؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1366,
+    "text": "هل 43 + 77 يساوي 118؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "43 + 77 = 120"
+  },
+  {
+    "id": 1367,
+    "text": "هل 20% من 500 يساوي 100؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1369,
+    "text": "هل 86 − 23 يساوي 63؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1370,
+    "text": "هل 5% من 40 يساوي 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "5% × 40 = 2"
+  },
+  {
+    "id": 1371,
+    "text": "هل 11 × 8 يساوي 88؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1372,
+    "text": "هل 15% من 40 يساوي 1؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15% × 40 = 6"
+  },
+  {
+    "id": 1373,
+    "text": "هل 40% من 500 يساوي 200؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1375,
+    "text": "هل 60% من 500 يساوي 300؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1377,
+    "text": "هل 100 ÷ 10 يساوي 10؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1378,
+    "text": "هل 80% من 80 يساوي 69؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "80% × 80 = 64"
+  },
+  {
+    "id": 1379,
+    "text": "هل 12 × 6 يساوي 72؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1381,
+    "text": "هل 198 ÷ 11 يساوي 18؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1383,
+    "text": "هل 80% من 40 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1384,
+    "text": "هل 75 + 20 يساوي 97؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "75 + 20 = 95"
+  },
+  {
+    "id": 1385,
+    "text": "هل 17 × 8 يساوي 136؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1388,
+    "text": "هل 190 ÷ 10 يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "190 ÷ 10 = 19"
+  },
+  {
+    "id": 1389,
+    "text": "هل 77 + 56 يساوي 133؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1391,
+    "text": "هل 108 − 65 يساوي 43؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1392,
+    "text": "هل 15 × 8 يساوي 124؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1393,
+    "text": "هل 90 − 50 يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1394,
+    "text": "هل 100 − 38 يساوي 52؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "100 − 38 = 62"
+  },
+  {
+    "id": 1395,
+    "text": "هل 87 + 32 يساوي 119؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1397,
+    "text": "هل 91 + 29 يساوي 120؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1398,
+    "text": "هل 69 + 77 يساوي 148؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "69 + 77 = 146"
+  },
+  {
+    "id": 1399,
+    "text": "هل 60 ÷ 6 يساوي 10؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 2
+  },
+  {
+    "id": 1400,
+    "text": "هل 18 × 3 يساوي 46؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 2,
+    "explanation": "18 × 3 = 54"
+  },
+  {
+    "id": 1401,
+    "text": "هل العدد الثنائي 11000 يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1403,
+    "text": "هل 20² يساوي 400؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1406,
+    "text": "هل 409 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "409 ÷ 12 = 34 (الباقي 1)"
+  },
+  {
+    "id": 1408,
+    "text": "هل 16 + 8 × 2 يساوي 48؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 + (8 × 2) = 32"
+  },
+  {
+    "id": 1411,
+    "text": "هل 6 + 9 × 8 يساوي 78؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1412,
+    "text": "هل 365 يقبل القسمة على 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "365 ÷ 11 = 33 (الباقي 2)"
+  },
+  {
+    "id": 1413,
+    "text": "هل الرقم الروماني LXXV يساوي 75؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1415,
+    "text": "هل 18 × 13 يساوي 234؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1416,
+    "text": "هل 16 + 9 × 5 يساوي 125؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 + (9 × 5) = 61"
+  },
+  {
+    "id": 1417,
+    "text": "هل 19² يساوي 361؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1419,
+    "text": "هل 16 + 7 × 6 يساوي 58؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1420,
+    "text": "هل 143 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "143 = 11 × 13"
+  },
+  {
+    "id": 1421,
+    "text": "هل 288 يقبل القسمة على 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1422,
+    "text": "هل 110 يقبل القسمة على 6؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "110 ÷ 6 = 18 (الباقي 2)"
+  },
+  {
+    "id": 1424,
+    "text": "هل 13 × 11 يساوي 153؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13 × 11 = 143"
+  },
+  {
+    "id": 1425,
+    "text": "هل 13 + 6 × 8 يساوي 61؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1427,
+    "text": "هل مجموع زوايا مضلع له 7 أضلاع هو 900°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1428,
+    "text": "هل 19 × 10 يساوي 196؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "19 × 10 = 190"
+  },
+  {
+    "id": 1430,
+    "text": "هل 268 يقبل القسمة على 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "268 ÷ 7 = 38 (الباقي 2)"
+  },
+  {
+    "id": 1431,
+    "text": "هل 341 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1433,
+    "text": "هل 266 يقبل القسمة على 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1434,
+    "text": "هل الرقم الروماني CM يساوي 1100؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "CM = 900"
+  },
+  {
+    "id": 1435,
+    "text": "هل 19 × 15 يساوي 285؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1436,
+    "text": "هل مجموع زوايا مضلع له 9 أضلاع هو 1170°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(9 − 2) × 180° = 1260°"
+  },
+  {
+    "id": 1437,
+    "text": "هل 4 + 8 × 5 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1438,
+    "text": "هل العدد الثنائي 1001 يساوي 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1001₂ = 9"
+  },
+  {
+    "id": 1441,
+    "text": "هل الرقم الروماني MCM يساوي 1900؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1442,
+    "text": "هل 24 × 8 يساوي 198؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24 × 8 = 192"
+  },
+  {
+    "id": 1443,
+    "text": "هل 156 يقبل القسمة على 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1444,
+    "text": "هل الجذر التربيعي لـ 484 هو 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√484 = 22"
+  },
+  {
+    "id": 1445,
+    "text": "هل 200 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1446,
+    "text": "هل 4 + 3 × 4 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "4 + (3 × 4) = 16"
+  },
+  {
+    "id": 1447,
+    "text": "هل 270 يقبل القسمة على 9؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1448,
+    "text": "هل 19 × 12 يساوي 238؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "19 × 12 = 228"
+  },
+  {
+    "id": 1450,
+    "text": "هل الجذر التربيعي لـ 576 هو 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√576 = 24"
+  },
+  {
+    "id": 1452,
+    "text": "هل العدد الثنائي 100000 يساوي 34؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "100000₂ = 32"
+  },
+  {
+    "id": 1453,
+    "text": "هل 7 + 7 × 2 يساوي 21؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1454,
+    "text": "هل 10 + 7 × 8 يساوي 136؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10 + (7 × 8) = 66"
+  },
+  {
+    "id": 1456,
+    "text": "هل الجذر التربيعي لـ 169 هو 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√169 = 13"
+  },
+  {
+    "id": 1457,
+    "text": "هل 193 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1458,
+    "text": "هل 15 × 11 يساوي 175؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 × 11 = 165"
+  },
+  {
+    "id": 1459,
+    "text": "هل العدد الثنائي 1101 يساوي 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1460,
+    "text": "هل 13 + 4 × 8 يساوي 136؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13 + (4 × 8) = 45"
+  },
+  {
+    "id": 1461,
+    "text": "هل 13 × 9 يساوي 117؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1462,
+    "text": "هل 213 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "213 = 3 × 71"
+  },
+  {
+    "id": 1463,
+    "text": "هل 405 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1464,
+    "text": "هل 22² يساوي 494؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "22² = 484"
+  },
+  {
+    "id": 1465,
+    "text": "هل 189 يقبل القسمة على 9؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1466,
+    "text": "هل 12² يساوي 156؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "12² = 144"
+  },
+  {
+    "id": 1467,
+    "text": "هل 23 × 10 يساوي 230؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1468,
+    "text": "هل الرقم الروماني XXIX يساوي 31؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XXIX = 29"
+  },
+  {
+    "id": 1469,
+    "text": "هل الرقم الروماني XXIX يساوي 29؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1472,
+    "text": "هل 16 + 4 × 3 يساوي 60؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 + (4 × 3) = 28"
+  },
+  {
+    "id": 1473,
+    "text": "هل 22 × 13 يساوي 286؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1475,
+    "text": "هل 3³ يساوي 27؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1476,
+    "text": "هل 16 × 7 يساوي 118؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 × 7 = 112"
+  },
+  {
+    "id": 1477,
+    "text": "هل 12 + 8 × 5 يساوي 52؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1478,
+    "text": "هل 21 × 9 يساوي 179؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "21 × 9 = 189"
+  },
+  {
+    "id": 1480,
+    "text": "هل 2⁷ يساوي 124؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "2⁷ = 128"
+  },
+  {
+    "id": 1481,
+    "text": "هل 14 × 15 يساوي 210؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1482,
+    "text": "هل 15 × 10 يساوي 144؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 × 10 = 150"
+  },
+  {
+    "id": 1483,
+    "text": "هل 27 × 10 يساوي 270؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1484,
+    "text": "هل 21 × 13 يساوي 263؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "21 × 13 = 273"
+  },
+  {
+    "id": 1485,
+    "text": "هل 21 × 14 يساوي 294؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1486,
+    "text": "هل 141 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "141 = 3 × 47"
+  },
+  {
+    "id": 1487,
+    "text": "هل 26 × 11 يساوي 286؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1488,
+    "text": "هل مجموع زوايا مضلع له 12 أضلاع هو 1890°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(12 − 2) × 180° = 1800°"
+  },
+  {
+    "id": 1489,
+    "text": "هل 22 × 12 يساوي 264؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1490,
+    "text": "هل 169 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "169 = 13 × 13"
+  },
+  {
+    "id": 1491,
+    "text": "هل 4³ يساوي 64؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1492,
+    "text": "هل 17 × 11 يساوي 177؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17 × 11 = 187"
+  },
+  {
+    "id": 1494,
+    "text": "هل 26 × 9 يساوي 228؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "26 × 9 = 234"
+  },
+  {
+    "id": 1496,
+    "text": "هل العدد الثنائي 11000 يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "11000₂ = 24"
+  },
+  {
+    "id": 1497,
+    "text": "هل 17 + 7 × 3 يساوي 38؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1498,
+    "text": "هل الرقم الروماني MCM يساوي 2100؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "MCM = 1900"
+  },
+  {
+    "id": 1499,
+    "text": "هل 17 × 14 يساوي 238؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1500,
+    "text": "هل 221 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "221 = 13 × 17"
+  },
+  {
+    "id": 1501,
+    "text": "هل العدد الثنائي 10100 يساوي 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1502,
+    "text": "هل 69 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "69 = 3 × 23"
+  },
+  {
+    "id": 1504,
+    "text": "هل 17 + 7 × 7 يساوي 168؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17 + (7 × 7) = 66"
+  },
+  {
+    "id": 1505,
+    "text": "هل 14 + 4 × 2 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1506,
+    "text": "هل مجموع زوايا مضلع له 4 أضلاع هو 450°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(4 − 2) × 180° = 360°"
+  },
+  {
+    "id": 1507,
+    "text": "هل 53 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1508,
+    "text": "هل 23 × 15 يساوي 335؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "23 × 15 = 345"
+  },
+  {
+    "id": 1510,
+    "text": "هل 2⁶ يساوي 36؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "2⁶ = 64"
+  },
+  {
+    "id": 1512,
+    "text": "هل الرقم الروماني XL يساوي 60؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XL = 40"
+  },
+  {
+    "id": 1513,
+    "text": "هل 120 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1514,
+    "text": "هل 2¹⁰ يساوي 1000؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "2¹⁰ = 1024"
+  },
+  {
+    "id": 1515,
+    "text": "هل 11 + 7 × 6 يساوي 53؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1517,
+    "text": "هل 240 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1518,
+    "text": "هل مجموع زوايا مضلع له 7 أضلاع هو 810°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(7 − 2) × 180° = 900°"
+  },
+  {
+    "id": 1519,
+    "text": "هل الرقم الروماني LX يساوي 60؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1520,
+    "text": "هل 193 يقبل القسمة على 6؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "193 ÷ 6 = 32 (الباقي 1)"
+  },
+  {
+    "id": 1521,
+    "text": "هل 59 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1523,
+    "text": "هل 7 + 4 × 6 يساوي 31؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1526,
+    "text": "هل 209 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "209 = 11 × 19"
+  },
+  {
+    "id": 1527,
+    "text": "هل 197 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1528,
+    "text": "هل الرقم الروماني XLII يساوي 62؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XLII = 42"
+  },
+  {
+    "id": 1530,
+    "text": "هل 20 × 12 يساوي 230؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "20 × 12 = 240"
+  },
+  {
+    "id": 1534,
+    "text": "هل الرقم الروماني LXXV يساوي 85؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "LXXV = 75"
+  },
+  {
+    "id": 1535,
+    "text": "هل 3⁵ يساوي 243؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1537,
+    "text": "هل 17 × 9 يساوي 153؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1538,
+    "text": "هل 20 × 11 يساوي 210؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "20 × 11 = 220"
+  },
+  {
+    "id": 1539,
+    "text": "هل 18² يساوي 324؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1542,
+    "text": "هل 177 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "177 ÷ 8 = 22 (الباقي 1)"
+  },
+  {
+    "id": 1543,
+    "text": "هل 131 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1545,
+    "text": "هل 385 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1546,
+    "text": "هل 4⁴ يساوي 128؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "4⁴ = 256"
+  },
+  {
+    "id": 1548,
+    "text": "هل 14 × 13 يساوي 188؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 × 13 = 182"
+  },
+  {
+    "id": 1549,
+    "text": "هل 27 × 13 يساوي 351؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1550,
+    "text": "هل الرقم الروماني MC يساوي 900؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "MC = 1100"
+  },
+  {
+    "id": 1551,
+    "text": "هل مجموع زوايا مضلع له 6 أضلاع هو 720°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1552,
+    "text": "هل 7³ يساوي 349؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "7³ = 343"
+  },
+  {
+    "id": 1553,
+    "text": "هل الرقم الروماني XIV يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1555,
+    "text": "هل 10⁴ يساوي 10000؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1556,
+    "text": "هل العدد الثنائي 1111 يساوي 19؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1111₂ = 15"
+  },
+  {
+    "id": 1557,
+    "text": "هل العدد الثنائي 1001 يساوي 9؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1558,
+    "text": "هل 183 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "183 = 3 × 61"
+  },
+  {
+    "id": 1559,
+    "text": "هل 43 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1561,
+    "text": "هل العدد الثنائي 1111 يساوي 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1562,
+    "text": "هل 3⁵ يساوي 216؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "3⁵ = 243"
+  },
+  {
+    "id": 1563,
+    "text": "هل الرقم الروماني XXIV يساوي 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1565,
+    "text": "هل 336 يقبل القسمة على 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1566,
+    "text": "هل 272 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "272 ÷ 9 = 30 (الباقي 2)"
+  },
+  {
+    "id": 1567,
+    "text": "هل 3⁴ يساوي 81؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1568,
+    "text": "هل 33 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "33 = 3 × 11"
+  },
+  {
+    "id": 1569,
+    "text": "هل 173 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1570,
+    "text": "هل الجذر التربيعي لـ 196 هو 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√196 = 14"
+  },
+  {
+    "id": 1571,
+    "text": "هل 360 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1573,
+    "text": "هل 25 × 10 يساوي 250؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1574,
+    "text": "هل 219 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "219 = 3 × 73"
+  },
+  {
+    "id": 1575,
+    "text": "هل 223 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1576,
+    "text": "هل 8 + 5 × 3 يساوي 39؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "8 + (5 × 3) = 23"
+  },
+  {
+    "id": 1577,
+    "text": "هل 495 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1579,
+    "text": "هل 107 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1581,
+    "text": "هل 6³ يساوي 216؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1583,
+    "text": "هل 11² يساوي 121؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1586,
+    "text": "هل 170 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "170 ÷ 8 = 21 (الباقي 2)"
+  },
+  {
+    "id": 1588,
+    "text": "هل 16² يساوي 252؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16² = 256"
+  },
+  {
+    "id": 1589,
+    "text": "هل 8 + 3 × 8 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1590,
+    "text": "هل 13 + 6 × 3 يساوي 57؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13 + (6 × 3) = 31"
+  },
+  {
+    "id": 1592,
+    "text": "هل 171 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "171 = 3 × 57"
+  },
+  {
+    "id": 1594,
+    "text": "هل 17 × 13 يساوي 211؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17 × 13 = 221"
+  },
+  {
+    "id": 1595,
+    "text": "هل 79 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1596,
+    "text": "هل 7 + 4 × 4 يساوي 44؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "7 + (4 × 4) = 23"
+  },
+  {
+    "id": 1597,
+    "text": "هل 288 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1598,
+    "text": "هل الجذر التربيعي لـ 625 هو 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√625 = 25"
+  },
+  {
+    "id": 1599,
+    "text": "هل 167 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1600,
+    "text": "هل 57 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "57 = 3 × 19"
+  },
+  {
+    "id": 1602,
+    "text": "هل 119 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "119 = 7 × 17"
+  },
+  {
+    "id": 1603,
+    "text": "هل الرقم الروماني XC يساوي 90؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1604,
+    "text": "هل 6³ يساوي 196؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "6³ = 216"
+  },
+  {
+    "id": 1605,
+    "text": "هل 2⁸ يساوي 256؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1606,
+    "text": "هل 13² يساوي 181؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13² = 169"
+  },
+  {
+    "id": 1607,
+    "text": "هل 11 + 9 × 6 يساوي 65؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1609,
+    "text": "هل 10 + 7 × 6 يساوي 52؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1611,
+    "text": "هل 12² يساوي 144؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1613,
+    "text": "هل 13² يساوي 169؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1614,
+    "text": "هل 152 يقبل القسمة على 6؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "152 ÷ 6 = 25 (الباقي 2)"
+  },
+  {
+    "id": 1615,
+    "text": "هل 198 يقبل القسمة على 6؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1616,
+    "text": "هل 316 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "316 ÷ 9 = 35 (الباقي 1)"
+  },
+  {
+    "id": 1617,
+    "text": "هل 9 + 5 × 7 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1618,
+    "text": "هل 22 × 14 يساوي 302؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "22 × 14 = 308"
+  },
+  {
+    "id": 1619,
+    "text": "هل 25 × 8 يساوي 200؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1620,
+    "text": "هل 14 + 4 × 8 يساوي 144؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 + (4 × 8) = 46"
+  },
+  {
+    "id": 1622,
+    "text": "هل العدد الثنائي 1110 يساوي 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1110₂ = 14"
+  },
+  {
+    "id": 1624,
+    "text": "هل 14 + 9 × 5 يساوي 115؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 + (9 × 5) = 59"
+  },
+  {
+    "id": 1625,
+    "text": "هل 4 + 5 × 8 يساوي 44؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1626,
+    "text": "هل 338 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "338 ÷ 12 = 28 (الباقي 2)"
+  },
+  {
+    "id": 1627,
+    "text": "هل الرقم الروماني DC يساوي 600؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1628,
+    "text": "هل 19² يساوي 357؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "19² = 361"
+  },
+  {
+    "id": 1630,
+    "text": "هل 16 × 13 يساوي 198؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 × 13 = 208"
+  },
+  {
+    "id": 1632,
+    "text": "هل 4 + 6 × 2 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "4 + (6 × 2) = 16"
+  },
+  {
+    "id": 1633,
+    "text": "هل الجذر التربيعي لـ 529 هو 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1635,
+    "text": "هل 19 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1636,
+    "text": "هل 7 + 5 × 4 يساوي 48؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "7 + (5 × 4) = 27"
+  },
+  {
+    "id": 1637,
+    "text": "هل مجموع زوايا مضلع له 9 أضلاع هو 1260°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1638,
+    "text": "هل العدد الثنائي 10100 يساوي 24؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10100₂ = 20"
+  },
+  {
+    "id": 1639,
+    "text": "هل الرقم الروماني XL يساوي 40؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1640,
+    "text": "هل 115 يقبل القسمة على 6؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "115 ÷ 6 = 19 (الباقي 1)"
+  },
+  {
+    "id": 1642,
+    "text": "هل 121 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "121 = 11 × 11"
+  },
+  {
+    "id": 1643,
+    "text": "هل 176 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1644,
+    "text": "هل الجذر التربيعي لـ 441 هو 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√441 = 21"
+  },
+  {
+    "id": 1645,
+    "text": "هل 199 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1648,
+    "text": "هل 153 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "153 = 3 × 51"
+  },
+  {
+    "id": 1649,
+    "text": "هل 270 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1650,
+    "text": "هل 11 + 5 × 2 يساوي 32؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "11 + (5 × 2) = 21"
+  },
+  {
+    "id": 1652,
+    "text": "هل 15 × 12 يساوي 174؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 × 12 = 180"
+  },
+  {
+    "id": 1653,
+    "text": "هل 210 يقبل القسمة على 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1654,
+    "text": "هل 15 + 4 × 8 يساوي 152؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 + (4 × 8) = 47"
+  },
+  {
+    "id": 1655,
+    "text": "هل 2⁴ يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1656,
+    "text": "هل 7 + 4 × 3 يساوي 33؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "7 + (4 × 3) = 19"
+  },
+  {
+    "id": 1657,
+    "text": "هل 23² يساوي 529؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1658,
+    "text": "هل 3⁴ يساوي 64؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "3⁴ = 81"
+  },
+  {
+    "id": 1659,
+    "text": "هل مجموع زوايا مضلع له 10 أضلاع هو 1440°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1660,
+    "text": "هل الرقم الروماني XLIX يساوي 51؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XLIX = 49"
+  },
+  {
+    "id": 1664,
+    "text": "هل 5⁴ يساوي 500؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "5⁴ = 625"
+  },
+  {
+    "id": 1665,
+    "text": "هل الرقم الروماني MC يساوي 1100؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1669,
+    "text": "هل العدد الثنائي 10010 يساوي 18؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1670,
+    "text": "هل 22 × 10 يساوي 226؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "22 × 10 = 220"
+  },
+  {
+    "id": 1671,
+    "text": "هل 102 يقبل القسمة على 6؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1672,
+    "text": "هل الرقم الروماني LX يساوي 40؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "LX = 60"
+  },
+  {
+    "id": 1675,
+    "text": "هل 25 × 15 يساوي 375؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1676,
+    "text": "هل 10 + 5 × 8 يساوي 120؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10 + (5 × 8) = 50"
+  },
+  {
+    "id": 1677,
+    "text": "هل 315 يقبل القسمة على 9؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1678,
+    "text": "هل 248 يقبل القسمة على 6؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "248 ÷ 6 = 41 (الباقي 2)"
+  },
+  {
+    "id": 1679,
+    "text": "هل 264 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1680,
+    "text": "هل 371 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "371 ÷ 9 = 41 (الباقي 2)"
+  },
+  {
+    "id": 1681,
+    "text": "هل الجذر التربيعي لـ 121 هو 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1682,
+    "text": "هل 288 يقبل القسمة على 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "288 ÷ 7 = 41 (الباقي 1)"
+  },
+  {
+    "id": 1683,
+    "text": "هل 21 × 12 يساوي 252؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1687,
+    "text": "هل 47 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1690,
+    "text": "هل 177 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "177 = 3 × 59"
+  },
+  {
+    "id": 1691,
+    "text": "هل 285 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1693,
+    "text": "هل 25 × 14 يساوي 350؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1696,
+    "text": "هل 22 × 9 يساوي 204؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "22 × 9 = 198"
+  },
+  {
+    "id": 1697,
+    "text": "هل 24 × 6 يساوي 144؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1698,
+    "text": "هل الرقم الروماني XIX يساوي 21؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XIX = 19"
+  },
+  {
+    "id": 1700,
+    "text": "هل 17 + 6 × 6 يساوي 138؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17 + (6 × 6) = 53"
+  },
+  {
+    "id": 1701,
+    "text": "هل 8 + 6 × 8 يساوي 56؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1702,
+    "text": "هل 320 يقبل القسمة على 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "320 ÷ 11 = 29 (الباقي 1)"
+  },
+  {
+    "id": 1703,
+    "text": "هل مجموع زوايا مضلع له 4 أضلاع هو 360°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1704,
+    "text": "هل 26 × 15 يساوي 396؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "26 × 15 = 390"
+  },
+  {
+    "id": 1705,
+    "text": "هل 14² يساوي 196؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1706,
+    "text": "هل 93 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "93 = 3 × 31"
+  },
+  {
+    "id": 1708,
+    "text": "هل 105 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "105 = 3 × 35"
+  },
+  {
+    "id": 1709,
+    "text": "هل 429 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1712,
+    "text": "هل 199 يقبل القسمة على 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "199 ÷ 11 = 18 (الباقي 1)"
+  },
+  {
+    "id": 1713,
+    "text": "هل الجذر التربيعي لـ 256 هو 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1714,
+    "text": "هل 18 × 15 يساوي 276؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "18 × 15 = 270"
+  },
+  {
+    "id": 1716,
+    "text": "هل 374 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "374 ÷ 12 = 31 (الباقي 2)"
+  },
+  {
+    "id": 1717,
+    "text": "هل 144 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1719,
+    "text": "هل 12 + 9 × 8 يساوي 84؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1721,
+    "text": "هل 5 + 3 × 2 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1723,
+    "text": "هل 252 يقبل القسمة على 9؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1724,
+    "text": "هل 253 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "253 ÷ 12 = 21 (الباقي 1)"
+  },
+  {
+    "id": 1726,
+    "text": "هل العدد الثنائي 110 يساوي 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "110₂ = 6"
+  },
+  {
+    "id": 1727,
+    "text": "هل 21 × 8 يساوي 168؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1728,
+    "text": "هل 10⁴ يساوي 1000؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10⁴ = 10000"
+  },
+  {
+    "id": 1730,
+    "text": "هل 24 × 15 يساوي 366؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24 × 15 = 360"
+  },
+  {
+    "id": 1732,
+    "text": "هل 17 × 10 يساوي 180؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17 × 10 = 170"
+  },
+  {
+    "id": 1733,
+    "text": "هل 5 + 8 × 8 يساوي 69؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1734,
+    "text": "هل 9³ يساوي 719؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "9³ = 729"
+  },
+  {
+    "id": 1736,
+    "text": "هل 2⁹ يساوي 256؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "2⁹ = 512"
+  },
+  {
+    "id": 1737,
+    "text": "هل 10⁵ يساوي 100000؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1739,
+    "text": "هل 8³ يساوي 512؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1740,
+    "text": "هل العدد الثنائي 1011 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1011₂ = 11"
+  },
+  {
+    "id": 1741,
+    "text": "هل مجموع زوايا مضلع له 3 أضلاع هو 180°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1742,
+    "text": "هل الرقم الروماني XCIX يساوي 101؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XCIX = 99"
+  },
+  {
+    "id": 1743,
+    "text": "هل الجذر التربيعي لـ 225 هو 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1744,
+    "text": "هل 25² يساوي 615؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "25² = 625"
+  },
+  {
+    "id": 1745,
+    "text": "هل 5 + 7 × 8 يساوي 61؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1746,
+    "text": "هل 203 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "203 = 7 × 29"
+  },
+  {
+    "id": 1747,
+    "text": "هل 13 + 3 × 3 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1748,
+    "text": "هل الجذر التربيعي لـ 289 هو 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√289 = 17"
+  },
+  {
+    "id": 1749,
+    "text": "هل العدد الثنائي 1011 يساوي 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1750,
+    "text": "هل 24 × 13 يساوي 302؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24 × 13 = 312"
+  },
+  {
+    "id": 1751,
+    "text": "هل العدد الثنائي 1010 يساوي 10؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1752,
+    "text": "هل 63 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "63 = 3 × 21"
+  },
+  {
+    "id": 1753,
+    "text": "هل الرقم الروماني XIX يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1754,
+    "text": "هل 161 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "161 = 7 × 23"
+  },
+  {
+    "id": 1756,
+    "text": "هل 241 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "241 ÷ 8 = 30 (الباقي 1)"
+  },
+  {
+    "id": 1757,
+    "text": "هل 6 + 4 × 4 يساوي 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1759,
+    "text": "هل الجذر التربيعي لـ 169 هو 13؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1760,
+    "text": "هل 14 + 8 × 8 يساوي 176؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 + (8 × 8) = 78"
+  },
+  {
+    "id": 1763,
+    "text": "هل 7³ يساوي 343؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1764,
+    "text": "هل 117 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "117 = 3 × 39"
+  },
+  {
+    "id": 1765,
+    "text": "هل 22 × 8 يساوي 176؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1767,
+    "text": "هل 13 + 3 × 2 يساوي 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1768,
+    "text": "هل 24 × 9 يساوي 206؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24 × 9 = 216"
+  },
+  {
+    "id": 1769,
+    "text": "هل 191 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1770,
+    "text": "هل 15² يساوي 235؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15² = 225"
+  },
+  {
+    "id": 1771,
+    "text": "هل 179 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1773,
+    "text": "هل 22 × 7 يساوي 154؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1774,
+    "text": "هل 10 + 7 × 3 يساوي 51؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10 + (7 × 3) = 31"
+  },
+  {
+    "id": 1775,
+    "text": "هل 168 يقبل القسمة على 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1776,
+    "text": "هل 99 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "99 = 3 × 33"
+  },
+  {
+    "id": 1777,
+    "text": "هل العدد الثنائي 100000 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1779,
+    "text": "هل العدد الثنائي 11111 يساوي 31؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1780,
+    "text": "هل 4 + 4 × 8 يساوي 64؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "4 + (4 × 8) = 36"
+  },
+  {
+    "id": 1785,
+    "text": "هل 14 × 12 يساوي 168؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1786,
+    "text": "هل 8³ يساوي 504؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "8³ = 512"
+  },
+  {
+    "id": 1787,
+    "text": "هل 61 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1789,
+    "text": "هل 83 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1790,
+    "text": "هل 22 × 11 يساوي 252؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "22 × 11 = 242"
+  },
+  {
+    "id": 1791,
+    "text": "هل 26 × 8 يساوي 208؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1793,
+    "text": "هل 71 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1794,
+    "text": "هل الجذر التربيعي لـ 225 هو 13؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√225 = 15"
+  },
+  {
+    "id": 1795,
+    "text": "هل 2¹⁰ يساوي 1024؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1798,
+    "text": "هل 159 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "159 = 3 × 53"
+  },
+  {
+    "id": 1799,
+    "text": "هل 5⁴ يساوي 625؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1800,
+    "text": "هل 211 يقبل القسمة على 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "211 ÷ 11 = 19 (الباقي 2)"
+  },
+  {
+    "id": 1802,
+    "text": "هل 253 يقبل القسمة على 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "253 ÷ 7 = 36 (الباقي 1)"
+  },
+  {
+    "id": 1803,
+    "text": "هل 14 × 10 يساوي 140؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1804,
+    "text": "هل 8 + 4 × 5 يساوي 60؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "8 + (4 × 5) = 28"
+  },
+  {
+    "id": 1805,
+    "text": "هل 17 + 3 × 2 يساوي 23؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1806,
+    "text": "هل الرقم الروماني MMXX يساوي 2010؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "MMXX = 2020"
+  },
+  {
+    "id": 1808,
+    "text": "هل 8 + 3 × 4 يساوي 44؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "8 + (3 × 4) = 20"
+  },
+  {
+    "id": 1809,
+    "text": "هل الجذر التربيعي لـ 625 هو 25؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1812,
+    "text": "هل 235 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "235 ÷ 9 = 26 (الباقي 1)"
+  },
+  {
+    "id": 1816,
+    "text": "هل 21 × 7 يساوي 137؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "21 × 7 = 147"
+  },
+  {
+    "id": 1817,
+    "text": "هل 37 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1818,
+    "text": "هل الرقم الروماني MM يساوي 1000؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "MM = 2000"
+  },
+  {
+    "id": 1819,
+    "text": "هل الرقم الروماني CX يساوي 110؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1820,
+    "text": "هل الجذر التربيعي لـ 324 هو 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√324 = 18"
+  },
+  {
+    "id": 1823,
+    "text": "هل 198 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1825,
+    "text": "هل 127 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1826,
+    "text": "هل 135 يقبل القسمة على 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "135 ÷ 7 = 19 (الباقي 2)"
+  },
+  {
+    "id": 1828,
+    "text": "هل 14² يساوي 208؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14² = 196"
+  },
+  {
+    "id": 1829,
+    "text": "هل 27 × 11 يساوي 297؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1831,
+    "text": "هل 25 × 7 يساوي 175؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1832,
+    "text": "هل 183 يقبل القسمة على 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "183 ÷ 7 = 26 (الباقي 1)"
+  },
+  {
+    "id": 1835,
+    "text": "هل 23 × 11 يساوي 253؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1837,
+    "text": "هل 163 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1838,
+    "text": "هل 13 × 15 يساوي 189؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13 × 15 = 195"
+  },
+  {
+    "id": 1839,
+    "text": "هل 143 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1840,
+    "text": "هل العدد الثنائي 101 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "101₂ = 5"
+  },
+  {
+    "id": 1841,
+    "text": "هل 26 × 7 يساوي 182؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1842,
+    "text": "هل 193 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "193 ÷ 8 = 24 (الباقي 1)"
+  },
+  {
+    "id": 1843,
+    "text": "هل 41 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1844,
+    "text": "هل العدد الثنائي 1100 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1100₂ = 12"
+  },
+  {
+    "id": 1845,
+    "text": "هل الجذر التربيعي لـ 484 هو 22؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1848,
+    "text": "هل 4³ يساوي 48؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "4³ = 64"
+  },
+  {
+    "id": 1849,
+    "text": "هل 25 × 13 يساوي 325؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1850,
+    "text": "هل مجموع زوايا مضلع له 5 أضلاع هو 450°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(5 − 2) × 180° = 540°"
+  },
+  {
+    "id": 1851,
+    "text": "هل الرقم الروماني XCIX يساوي 99؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1852,
+    "text": "هل 201 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "201 = 3 × 67"
+  },
+  {
+    "id": 1855,
+    "text": "هل 227 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "text": "هل 362 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "362 ÷ 9 = 40 (الباقي 2)"
+  },
+  {
+    "id": 1857,
+    "text": "هل العدد الثنائي 10000 يساوي 16؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1858,
+    "text": "هل 18² يساوي 336؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "18² = 324"
+  },
+  {
+    "id": 1859,
+    "text": "هل 2⁶ يساوي 64؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1860,
+    "text": "هل 182 يقبل القسمة على 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "182 ÷ 15 = 12 (الباقي 2)"
+  },
+  {
+    "id": 1861,
+    "text": "هل 16 × 9 يساوي 144؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1864,
+    "text": "هل الجذر التربيعي لـ 256 هو 18؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√256 = 16"
+  },
+  {
+    "id": 1867,
+    "text": "هل 137 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1868,
+    "text": "هل 15 + 9 × 6 يساوي 144؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 + (9 × 6) = 69"
+  },
+  {
+    "id": 1869,
+    "text": "هل 233 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1870,
+    "text": "هل 182 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "182 ÷ 12 = 15 (الباقي 2)"
+  },
+  {
+    "id": 1871,
+    "text": "هل الجذر التربيعي لـ 289 هو 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1872,
+    "text": "هل الجذر التربيعي لـ 361 هو 17؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√361 = 19"
+  },
+  {
+    "id": 1873,
+    "text": "هل 24 × 14 يساوي 336؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1874,
+    "text": "هل العدد الثنائي 10000 يساوي 20؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10000₂ = 16"
+  },
+  {
+    "id": 1875,
+    "text": "هل 15 + 5 × 6 يساوي 45؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1876,
+    "text": "هل 51 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "51 = 3 × 17"
+  },
+  {
+    "id": 1877,
+    "text": "هل 109 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1878,
+    "text": "هل 21 × 10 يساوي 220؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "21 × 10 = 210"
+  },
+  {
+    "id": 1880,
+    "text": "هل 14 + 3 × 5 يساوي 85؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 + (3 × 5) = 29"
+  },
+  {
+    "id": 1881,
+    "text": "هل 19 × 13 يساوي 247؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1882,
+    "text": "هل 9 + 4 × 3 يساوي 39؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "9 + (4 × 3) = 21"
+  },
+  {
+    "id": 1883,
+    "text": "هل 440 يقبل القسمة على 11؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1884,
+    "text": "هل 25 × 6 يساوي 156؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "25 × 6 = 150"
+  },
+  {
+    "id": 1885,
+    "text": "هل 31 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1886,
+    "text": "هل 123 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "123 = 3 × 41"
+  },
+  {
+    "id": 1888,
+    "text": "هل 27 × 6 يساوي 172؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "27 × 6 = 162"
+  },
+  {
+    "id": 1889,
+    "text": "هل 101 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1890,
+    "text": "هل الجذر التربيعي لـ 144 هو 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√144 = 12"
+  },
+  {
+    "id": 1891,
+    "text": "هل 204 يقبل القسمة على 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1892,
+    "text": "هل 12 + 5 × 6 يساوي 102؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "12 + (5 × 6) = 42"
+  },
+  {
+    "id": 1893,
+    "text": "هل 113 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1895,
+    "text": "هل 231 يقبل القسمة على 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1896,
+    "text": "هل 21 × 6 يساوي 136؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "21 × 6 = 126"
+  },
+  {
+    "id": 1897,
+    "text": "هل 12 + 5 × 4 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1898,
+    "text": "هل الرقم الروماني XIV يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XIV = 14"
+  },
+  {
+    "id": 1899,
+    "text": "هل 128 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1902,
+    "text": "هل 195 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "195 = 3 × 65"
+  },
+  {
+    "id": 1904,
+    "text": "هل العدد الثنائي 11111 يساوي 29؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "11111₂ = 31"
+  },
+  {
+    "id": 1905,
+    "text": "هل 23 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1906,
+    "text": "هل 19 × 11 يساوي 215؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "19 × 11 = 209"
+  },
+  {
+    "id": 1907,
+    "text": "هل 272 يقبل القسمة على 8؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1908,
+    "text": "هل 13 + 8 × 4 يساوي 84؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13 + (8 × 4) = 45"
+  },
+  {
+    "id": 1909,
+    "text": "هل 15 × 13 يساوي 195؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1912,
+    "text": "هل 5³ يساوي 75؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "5³ = 125"
+  },
+  {
+    "id": 1914,
+    "text": "هل 20² يساوي 396؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "20² = 400"
+  },
+  {
+    "id": 1916,
+    "text": "هل 24² يساوي 588؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24² = 576"
+  },
+  {
+    "id": 1917,
+    "text": "هل 16² يساوي 256؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1918,
+    "text": "هل 13 + 8 × 6 يساوي 126؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "13 + (8 × 6) = 61"
+  },
+  {
+    "id": 1919,
+    "text": "هل العدد الثنائي 110 يساوي 6؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1920,
+    "text": "هل 24 × 10 يساوي 234؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24 × 10 = 240"
+  },
+  {
+    "id": 1922,
+    "text": "هل 207 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "207 = 3 × 69"
+  },
+  {
+    "id": 1924,
+    "text": "هل 10 + 9 × 7 يساوي 133؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10 + (9 × 7) = 73"
+  },
+  {
+    "id": 1925,
+    "text": "هل 17 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1926,
+    "text": "هل العدد الثنائي 111 يساوي 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "111₂ = 7"
+  },
+  {
+    "id": 1928,
+    "text": "هل 27 × 8 يساوي 210؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "27 × 8 = 216"
+  },
+  {
+    "id": 1930,
+    "text": "هل 14 + 8 × 2 يساوي 44؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 + (8 × 2) = 30"
+  },
+  {
+    "id": 1931,
+    "text": "هل 13 + 6 × 7 يساوي 55؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1932,
+    "text": "هل مجموع زوايا مضلع له 8 أضلاع هو 990°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(8 − 2) × 180° = 1080°"
+  },
+  {
+    "id": 1933,
+    "text": "هل 324 يقبل القسمة على 9؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1934,
+    "text": "هل مجموع زوايا مضلع له 3 أضلاع هو 270°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(3 − 2) × 180° = 180°"
+  },
+  {
+    "id": 1935,
+    "text": "هل 22 × 6 يساوي 132؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1936,
+    "text": "هل مجموع زوايا مضلع له 10 أضلاع هو 1530°؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "(10 − 2) × 180° = 1440°"
+  },
+  {
+    "id": 1937,
+    "text": "هل الرقم الروماني XLII يساوي 42؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1938,
+    "text": "هل 451 يقبل القسمة على 15؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "451 ÷ 15 = 30 (الباقي 1)"
+  },
+  {
+    "id": 1941,
+    "text": "هل 73 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1942,
+    "text": "هل 129 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "129 = 3 × 43"
+  },
+  {
+    "id": 1944,
+    "text": "هل 6 + 8 × 2 يساوي 28؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "6 + (8 × 2) = 22"
+  },
+  {
+    "id": 1946,
+    "text": "هل 169 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "169 ÷ 12 = 14 (الباقي 1)"
+  },
+  {
+    "id": 1949,
+    "text": "هل 149 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1950,
+    "text": "هل 11² يساوي 125؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "11² = 121"
+  },
+  {
+    "id": 1951,
+    "text": "هل 15² يساوي 225؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1952,
+    "text": "هل 21² يساوي 445؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "21² = 441"
+  },
+  {
+    "id": 1953,
+    "text": "هل 2⁹ يساوي 512؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1955,
+    "text": "هل 22² يساوي 484؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1957,
+    "text": "هل 4⁴ يساوي 256؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1958,
+    "text": "هل 17 × 12 يساوي 214؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17 × 12 = 204"
+  },
+  {
+    "id": 1959,
+    "text": "هل 181 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1961,
+    "text": "هل 13 + 5 × 5 يساوي 38؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1965,
+    "text": "هل العدد الثنائي 1110 يساوي 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1966,
+    "text": "هل 154 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "154 ÷ 8 = 19 (الباقي 2)"
+  },
+  {
+    "id": 1967,
+    "text": "هل الجذر التربيعي لـ 576 هو 24؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1969,
+    "text": "هل مجموع زوايا مضلع له 5 أضلاع هو 540°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1971,
+    "text": "هل 23 × 9 يساوي 207؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1972,
+    "text": "هل الرقم الروماني CX يساوي 90؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "CX = 110"
+  },
+  {
+    "id": 1974,
+    "text": "هل 17² يساوي 279؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "17² = 289"
+  },
+  {
+    "id": 1975,
+    "text": "هل 2⁷ يساوي 128؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1976,
+    "text": "هل 137 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "137 ÷ 8 = 17 (الباقي 1)"
+  },
+  {
+    "id": 1977,
+    "text": "هل 21 × 15 يساوي 315؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1978,
+    "text": "هل 350 يقبل القسمة على 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "350 ÷ 12 = 29 (الباقي 2)"
+  },
+  {
+    "id": 1979,
+    "text": "هل 25 × 9 يساوي 225؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1981,
+    "text": "هل الرقم الروماني CM يساوي 900؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1982,
+    "text": "هل 15 × 8 يساوي 110؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 × 8 = 120"
+  },
+  {
+    "id": 1985,
+    "text": "هل 20 × 14 يساوي 280؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1986,
+    "text": "هل الرقم الروماني XXIV يساوي 26؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XXIV = 24"
+  },
+  {
+    "id": 1987,
+    "text": "هل 6 + 4 × 7 يساوي 34؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1988,
+    "text": "هل الرقم الروماني DC يساوي 400؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "DC = 600"
+  },
+  {
+    "id": 1990,
+    "text": "هل 16 + 7 × 5 يساوي 115؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 + (7 × 5) = 51"
+  },
+  {
+    "id": 1992,
+    "text": "هل 14 × 11 يساوي 148؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "14 × 11 = 154"
+  },
+  {
+    "id": 1993,
+    "text": "هل 211 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1994,
+    "text": "هل 254 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "254 ÷ 9 = 28 (الباقي 2)"
+  },
+  {
+    "id": 1995,
+    "text": "هل 11 + 8 × 4 يساوي 43؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1996,
+    "text": "هل 23² يساوي 533؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "23² = 529"
+  },
+  {
+    "id": 1997,
+    "text": "هل 8 + 4 × 6 يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 1998,
+    "text": "هل 27 × 7 يساوي 199؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "27 × 7 = 189"
+  },
+  {
+    "id": 1999,
+    "text": "هل الجذر التربيعي لـ 361 هو 19؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2003,
+    "text": "هل 16 × 14 يساوي 224؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2004,
+    "text": "هل 255 يقبل القسمة على 11؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "255 ÷ 11 = 23 (الباقي 2)"
+  },
+  {
+    "id": 2005,
+    "text": "هل 7 + 5 × 2 يساوي 17؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2006,
+    "text": "هل 26 × 14 يساوي 358؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "26 × 14 = 364"
+  },
+  {
+    "id": 2007,
+    "text": "هل 25² يساوي 625؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2008,
+    "text": "هل 16 × 8 يساوي 138؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 × 8 = 128"
+  },
+  {
+    "id": 2009,
+    "text": "هل 157 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2010,
+    "text": "هل الرقم الروماني XC يساوي 110؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "XC = 90"
+  },
+  {
+    "id": 2011,
+    "text": "هل 139 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2012,
+    "text": "هل 111 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "111 = 3 × 37"
+  },
+  {
+    "id": 2014,
+    "text": "هل 7 + 9 × 8 يساوي 128؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "7 + (9 × 8) = 79"
+  },
+  {
+    "id": 2015,
+    "text": "هل 24² يساوي 576؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2016,
+    "text": "هل 133 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "133 = 7 × 19"
+  },
+  {
+    "id": 2018,
+    "text": "هل 15 × 14 يساوي 220؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 × 14 = 210"
+  },
+  {
+    "id": 2019,
+    "text": "هل 29 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2021,
+    "text": "هل 196 يقبل القسمة على 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2022,
+    "text": "هل الجذر التربيعي لـ 121 هو 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√121 = 11"
+  },
+  {
+    "id": 2025,
+    "text": "هل 420 يقبل القسمة على 15؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2026,
+    "text": "هل 18 × 11 يساوي 208؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "18 × 11 = 198"
+  },
+  {
+    "id": 2027,
+    "text": "هل 21² يساوي 441؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2029,
+    "text": "هل 6 + 7 × 8 يساوي 62؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2030,
+    "text": "هل 27 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "27 = 3 × 9"
+  },
+  {
+    "id": 2031,
+    "text": "هل 182 يقبل القسمة على 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2034,
+    "text": "هل 18 × 14 يساوي 258؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "18 × 14 = 252"
+  },
+  {
+    "id": 2035,
+    "text": "هل الجذر التربيعي لـ 400 هو 20؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2036,
+    "text": "هل 8 + 9 × 3 يساوي 51؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "8 + (9 × 3) = 35"
+  },
+  {
+    "id": 2037,
+    "text": "هل 97 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2038,
+    "text": "هل 39 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "39 = 3 × 13"
+  },
+  {
+    "id": 2039,
+    "text": "هل 20 × 15 يساوي 300؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2040,
+    "text": "هل 187 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "187 = 11 × 17"
+  },
+  {
+    "id": 2041,
+    "text": "هل العدد الثنائي 101 يساوي 5؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2042,
+    "text": "هل 231 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "231 = 3 × 77"
+  },
+  {
+    "id": 2044,
+    "text": "هل الجذر التربيعي لـ 400 هو 22؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√400 = 20"
+  },
+  {
+    "id": 2045,
+    "text": "هل 103 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2046,
+    "text": "هل 326 يقبل القسمة على 9؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "326 ÷ 9 = 36 (الباقي 2)"
+  },
+  {
+    "id": 2047,
+    "text": "هل 133 يقبل القسمة على 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2048,
+    "text": "هل العدد الثنائي 1010 يساوي 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1010₂ = 10"
+  },
+  {
+    "id": 2049,
+    "text": "هل الرقم الروماني MMXX يساوي 2020؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2050,
+    "text": "هل 237 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "237 = 3 × 79"
+  },
+  {
+    "id": 2051,
+    "text": "هل العدد الثنائي 111 يساوي 7؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2052,
+    "text": "هل الرقم الروماني MD يساوي 1400؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "MD = 1500"
+  },
+  {
+    "id": 2053,
+    "text": "هل 12 + 7 × 6 يساوي 54؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2054,
+    "text": "هل الرقم الروماني CD يساوي 600؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "CD = 400"
+  },
+  {
+    "id": 2055,
+    "text": "هل 22 × 15 يساوي 330؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2056,
+    "text": "هل العدد الثنائي 10010 يساوي 16؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10010₂ = 18"
+  },
+  {
+    "id": 2057,
+    "text": "هل الجذر التربيعي لـ 196 هو 14؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2059,
+    "text": "هل الرقم الروماني XLIX يساوي 49؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2060,
+    "text": "هل 15 + 4 × 4 يساوي 76؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "15 + (4 × 4) = 31"
+  },
+  {
+    "id": 2061,
+    "text": "هل مجموع زوايا مضلع له 12 أضلاع هو 1800°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2062,
+    "text": "هل العدد الثنائي 1101 يساوي 17؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "1101₂ = 13"
+  },
+  {
+    "id": 2063,
+    "text": "هل 23 × 14 يساوي 322؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2065,
+    "text": "هل مجموع زوايا مضلع له 8 أضلاع هو 1080°؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2067,
+    "text": "هل 16 × 10 يساوي 160؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2069,
+    "text": "هل 18 × 7 يساوي 126؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2070,
+    "text": "هل 6 + 7 × 5 يساوي 65؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "6 + (7 × 5) = 41"
+  },
+  {
+    "id": 2071,
+    "text": "هل الرقم الروماني CD يساوي 400؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2072,
+    "text": "هل 282 يقبل القسمة على 8؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "282 ÷ 8 = 35 (الباقي 2)"
+  },
+  {
+    "id": 2073,
+    "text": "هل 17² يساوي 289؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2074,
+    "text": "هل 7 + 4 × 8 يساوي 88؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "7 + (4 × 8) = 39"
+  },
+  {
+    "id": 2075,
+    "text": "هل العدد الثنائي 1100 يساوي 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2076,
+    "text": "هل 10⁵ يساوي 10000؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "10⁵ = 100000"
+  },
+  {
+    "id": 2077,
+    "text": "هل 9³ يساوي 729؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2078,
+    "text": "هل 81 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "81 = 3 × 27"
+  },
+  {
+    "id": 2080,
+    "text": "هل 217 عدد أولي؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "217 = 7 × 31"
+  },
+  {
+    "id": 2081,
+    "text": "هل 67 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2084,
+    "text": "هل 19 × 9 يساوي 165؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "19 × 9 = 171"
+  },
+  {
+    "id": 2085,
+    "text": "هل 229 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2087,
+    "text": "هل 2⁵ يساوي 32؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2088,
+    "text": "هل 225 يقبل القسمة على 7؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "225 ÷ 7 = 32 (الباقي 1)"
+  },
+  {
+    "id": 2089,
+    "text": "هل 27 × 12 يساوي 324؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2090,
+    "text": "هل 2⁴ يساوي 12؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "2⁴ = 16"
+  },
+  {
+    "id": 2091,
+    "text": "هل 151 عدد أولي؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2092,
+    "text": "هل 27 × 9 يساوي 249؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "27 × 9 = 243"
+  },
+  {
+    "id": 2093,
+    "text": "هل الجذر التربيعي لـ 144 هو 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2094,
+    "text": "هل 2⁸ يساوي 128؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "2⁸ = 256"
+  },
+  {
+    "id": 2095,
+    "text": "هل الرقم الروماني MM يساوي 2000؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2096,
+    "text": "هل 16 × 15 يساوي 230؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "16 × 15 = 240"
+  },
+  {
+    "id": 2097,
+    "text": "هل 300 يقبل القسمة على 12؟",
+    "answer": true,
+    "category": "الرياضيات والمنطق",
+    "level": 3
+  },
+  {
+    "id": 2098,
+    "text": "هل 24 × 7 يساوي 178؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "24 × 7 = 168"
+  },
+  {
+    "id": 2100,
+    "text": "هل الجذر التربيعي لـ 529 هو 25؟",
+    "answer": false,
+    "category": "الرياضيات والمنطق",
+    "level": 3,
+    "explanation": "√529 = 23"
+  }
+]

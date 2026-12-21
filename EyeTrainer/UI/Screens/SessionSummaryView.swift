@@ -4,6 +4,7 @@ import SwiftUI
 public struct SessionSummaryView: View {
     public let stats: SessionStats
     public let language: AppLanguage
+    public let exerciseMode: ExerciseMode
     public let breaksToday: Int
     public let dailyGoal: Int
     public let workdayStreak: Int
@@ -27,11 +28,11 @@ public struct SessionSummaryView: View {
                         .font(.system(size: 38, weight: .light))
                         .foregroundStyle(Theme.accent)
 
-                    Text(L10n.t(.summaryTitle, lang: language))
+                    Text(exerciseMode.summaryTitle(lang: language))
                         .font(.title2.bold())
                         .foregroundStyle(Theme.textPrimary)
 
-                    Text(L10n.t(.summarySubtitle, lang: language))
+                    Text(exerciseMode.summarySubtitle(lang: language))
                         .font(.subheadline)
                         .foregroundStyle(Theme.textSecondary)
                         .multilineTextAlignment(.center)
@@ -40,23 +41,41 @@ public struct SessionSummaryView: View {
                         .padding(.horizontal, 24)
                 }
 
-                // Daily goal + streak pills
-                HStack(spacing: 12) {
-                    Label("\(breaksToday)/\(max(1, dailyGoal)) \(L10n.t(.todayBreaks, lang: language))", systemImage: "checkmark.circle.fill")
-                        .foregroundStyle(breaksToday >= dailyGoal ? Theme.hitGreen : Theme.accent)
+                // Daily goal + streak pills (unified "Goal met" emerald badge matching HomeView)
+                HStack(spacing: 10) {
+                    let goalMet = breaksToday >= max(1, dailyGoal)
+                    HStack(spacing: 5) {
+                        Image(systemName: "checkmark.circle.fill")
+                            .font(.caption)
+                        Text("\(breaksToday)/\(max(1, dailyGoal))")
+                            .monospacedDigit()
+                        if goalMet {
+                            Text("• \(L10n.t(.goalCompletedBadge, lang: language))")
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.85)
+                        }
+                    }
+                    .foregroundStyle(goalMet ? Theme.hitGreen : Theme.accent)
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 7)
+                    .background(
+                        goalMet ? Theme.hitGreen.opacity(0.16) : Theme.surface,
+                        in: Capsule()
+                    )
+
                     Label("\(workdayStreak)d", systemImage: "flame.fill")
                         .foregroundStyle(workdayStreak > 0 ? Theme.warningAmber : Theme.textSecondary)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 7)
+                        .background(Theme.surface, in: Capsule())
                 }
                 .font(.caption.weight(.semibold))
-                .padding(.horizontal, 14)
-                .padding(.vertical, 8)
-                .background(Theme.surface, in: Capsule())
 
                 LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
                     statCard(title: L10n.t(.scoreLabel, lang: language), value: "\(stats.score)", color: Theme.accent)
                     statCard(title: L10n.t(.hitsLabel, lang: language), value: "\(stats.hits)", color: Theme.hitGreen)
                     statCard(title: L10n.t(.missesLabel, lang: language), value: "\(stats.misses)", color: Theme.missYellow)
-                    statCard(title: L10n.t(.timeoutsLabel, lang: language), value: "\(stats.timeouts)", color: Theme.timeoutRed)
+                    statCard(title: L10n.t(.timeoutsLabel, lang: language), value: "\(stats.timeouts)", color: Theme.warningAmber)
                 }
                 .padding(.horizontal, 24)
 
@@ -113,8 +132,10 @@ public struct SessionSummaryView: View {
                 .foregroundStyle(color)
                 .monospacedDigit()
             Text(title)
-                .font(.caption)
+                .font(.caption.weight(.medium))
                 .foregroundStyle(Theme.textSecondary)
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 16)

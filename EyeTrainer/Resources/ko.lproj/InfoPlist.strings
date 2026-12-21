@@ -1,1 +1,1 @@
-"NSCameraUsageDescription" = "iLoveEyes는 눈 휴식 중 좌우 시선 방향을 감지하기 위해 전면 TrueDepth 카메라를 사용합니다. 100% 기기 내에서 처리되며 영상은 저장되거나 전송되지 않습니다.";
+"NSCameraUsageDescription" = "iLoveEyes는 2분 휴식 중 시선 방향, 머리 움직임, 상체 기울임을 감지하기 위해 전면 TrueDepth 카메라를 사용합니다. 100% 기기 내에서 처리되며 영상은 저장되거나 전송되지 않습니다.";

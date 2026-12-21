@@ -4,6 +4,7 @@ public enum FeedbackEvent: Sendable, Equatable {
     case calibrationComplete
     case countdownTick(secondsLeft: Int)
     case guessingStarted
+    case stretchZoneEntered
     case headTurnWarning
     case roundHit
     case roundMiss

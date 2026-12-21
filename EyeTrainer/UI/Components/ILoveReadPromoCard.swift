@@ -38,9 +38,10 @@ public struct ILoveReadPromoCard: View {
 
                     Text(L10n.t(.promoILoveReadBody, lang: language))
                         .font(.caption)
-                        .foregroundStyle(Theme.textPrimary.opacity(0.82))
+                        .foregroundStyle(Theme.textPrimary.opacity(0.84))
                         .multilineTextAlignment(.leading)
                         .lineLimit(2)
+                        .minimumScaleFactor(0.9)
                         .fixedSize(horizontal: false, vertical: true)
                 }
 
@@ -60,7 +61,7 @@ public struct ILoveReadPromoCard: View {
         }
         .buttonStyle(.plain)
         .sheet(isPresented: $showingStoreSheet) {
-            StoreProductSheet(appID: StoreProductSheet.iLoveReadAppID, campaignToken: "iloveeyes")
+            StoreProductSheet(appID: StoreProductSheet.iLoveReadAppID, campaignToken: "ilovereset")
                 .ignoresSafeArea()
         }
     }

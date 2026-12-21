@@ -21,6 +21,8 @@ public final class HapticFeedbackService {
             lightImpact.impactOccurred(intensity: 0.55)
         case .guessingStarted:
             mediumImpact.impactOccurred(intensity: 0.95)
+        case .stretchZoneEntered:
+            lightImpact.impactOccurred(intensity: 0.70)
         case .headTurnWarning:
             rigidImpact.impactOccurred(intensity: 0.85)
         case .roundHit:

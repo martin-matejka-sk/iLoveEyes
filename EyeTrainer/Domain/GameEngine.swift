@@ -12,6 +12,11 @@ public final class GameEngine {
     public private(set) var categoryQuestionCounts: [QuizCategory: Int]
     public private(set) var currentLevel: Int = 1
     public private(set) var hadTrackingIssueInSession: Bool = false
+    public private(set) var currentExercise: RoundExerciseType = .eyeGaze
+    public private(set) var stretchHoldProgress: Double = 0
+    public private(set) var needsReturnToCenter: Bool = false
+    public private(set) var liveNormalizedDeflection: Double = 0
+    public private(set) var resultRemainingSeconds: TimeInterval = 0
 
     public var onSettingsChanged: (@MainActor (GameSettings) -> Void)?
     public var onCalibrationSaved: (@MainActor (CalibrationProfile) -> Void)?
@@ -64,6 +69,14 @@ public final class GameEngine {
     private var rightGazeSeconds: TimeInterval = 0
     private var centerGazeSeconds: TimeInterval = 0
     private var lastCountdownBeepSecond: Int = 0
+
+    // Stretch hold-to-answer accumulators
+    private var stretchHoldSeconds: TimeInterval = 0
+    private var stretchHeldSide: GazeSide?
+    private var stretchZoneNotifiedSide: GazeSide?
+    private var stretchLeftAccumulated: TimeInterval = 0
+    private var stretchRightAccumulated: TimeInterval = 0
+    private var previousRoundWasStretch: Bool = false
 
     // Adaptive difficulty streaks
     private var consecutiveHits: Int = 0
@@ -135,6 +148,12 @@ public final class GameEngine {
         currentLevel = settings.difficultyMode.startingLevel
         consecutiveHits = 0
         consecutiveMisses = 0
+        questionBank.resetSessionBalance()
+        currentExercise = settings.exerciseMode.exercise(forRound: 1, totalRounds: settings.totalRounds)
+        previousRoundWasStretch = false
+        needsReturnToCenter = false
+        stretchHoldProgress = 0
+        liveNormalizedDeflection = 0
 
         if skipCalibration {
             if includeGazeTest {
@@ -228,9 +247,22 @@ public final class GameEngine {
         restore(target: target)
     }
 
+    /// Allows the user to skip the remaining result/timeout display countdown immediately.
+    public func skipResultToNextRound() {
+        guard case .roundResult(let roundIndex, _, _) = phase else { return }
+        resultRemainingSeconds = 0
+        advanceAfterResult(completedRoundIndex: roundIndex)
+    }
+
     /// Deterministic state machine step (also driven directly by unit tests).
     public func process(sample: GazeSample) {
         latestSample = sample
+        let stretchEval = StretchSignalEvaluator.evaluate(
+            sample: sample,
+            calibration: calibrationProfile,
+            exercise: currentExercise
+        )
+        liveNormalizedDeflection = stretchEval.normalizedDeflection
 
         let dt: TimeInterval
         if let prev = lastTimestamp {
@@ -257,7 +289,7 @@ public final class GameEngine {
 
         case .paused(let reason, let target):
             if case .headMisaligned(let prevIssue, _) = reason {
-                if let activeIssue = sample.alignmentIssue {
+                if let activeIssue = StretchSignalEvaluator.effectiveAlignmentIssue(for: currentExercise, sample: sample) {
                     alignmentRecoveryElapsed = 0
                     phase = .paused(
                         reason: .headMisaligned(issue: activeIssue, recoveryProgress: 0),
@@ -267,7 +299,7 @@ public final class GameEngine {
                     alignmentRecoveryElapsed += dt
                     let progress = min(1.0, alignmentRecoveryElapsed / alignmentRecoveryDuration)
                     if alignmentRecoveryElapsed >= alignmentRecoveryDuration - 1e-6 {
-                        if let obs = sample.rawObservation {
+                        if !currentExercise.isStretch, let obs = sample.rawObservation {
                             applySilentHeadBaseline(yaw: obs.headYawDegrees, pitch: obs.headPitchDegrees)
                         }
                         resumeFromPause()
@@ -285,6 +317,18 @@ public final class GameEngine {
 
         case .gazeTest(let step):
             handleGazeTest(sample: sample, dt: dt, step: step)
+
+        case .exerciseTransition(let nextRoundIndex, let exercise, let remainingTime):
+            let updated = remainingTime - dt
+            if updated <= 1e-6 {
+                startReading(roundIndex: nextRoundIndex)
+            } else {
+                phase = .exerciseTransition(
+                    nextRoundIndex: nextRoundIndex,
+                    exercise: exercise,
+                    remainingTime: updated
+                )
+            }
 
         case .reading(let roundIndex, let question, let remainingTime):
             handleReading(
@@ -307,6 +351,7 @@ public final class GameEngine {
 
         case .roundResult(let roundIndex, _, _):
             resultElapsed += dt
+            resultRemainingSeconds = max(0, settings.resultDisplayDuration - resultElapsed)
             if resultElapsed >= settings.resultDisplayDuration - 1e-6 {
                 advanceAfterResult(completedRoundIndex: roundIndex)
             }
@@ -394,11 +439,19 @@ public final class GameEngine {
         question: QuizQuestion,
         remainingTime: TimeInterval
     ) {
-        // Silently accumulate neutral head pose while user reads the question in the center.
-        if sample.alignmentIssue == nil, let obs = sample.rawObservation {
-            readingHeadYawSum += obs.headYawDegrees
-            readingHeadPitchSum += obs.headPitchDegrees
-            readingHeadSampleCount += 1
+        if currentExercise.isStretch {
+            if needsReturnToCenter,
+               StretchSignalEvaluator.isUprightCenter(sample: sample, calibration: calibrationProfile) {
+                needsReturnToCenter = false
+            }
+        } else {
+            needsReturnToCenter = false
+            // Silently accumulate neutral head pose while user reads the question in the center.
+            if sample.alignmentIssue == nil, let obs = sample.rawObservation {
+                readingHeadYawSum += obs.headYawDegrees
+                readingHeadPitchSum += obs.headPitchDegrees
+                readingHeadSampleCount += 1
+            }
         }
 
         let updatedRemaining = remainingTime - dt
@@ -410,8 +463,8 @@ public final class GameEngine {
         }
 
         if updatedRemaining <= 1e-6 {
-            // Apply silent head re-baseline right before answering begins.
-            if readingHeadSampleCount >= 5 {
+            // Apply silent head re-baseline right before answering begins (Eye mode only).
+            if !currentExercise.isStretch && readingHeadSampleCount >= 5 {
                 let avgYaw = readingHeadYawSum / Double(readingHeadSampleCount)
                 let avgPitch = readingHeadPitchSum / Double(readingHeadSampleCount)
                 applySilentHeadBaseline(yaw: avgYaw, pitch: avgPitch)
@@ -434,6 +487,18 @@ public final class GameEngine {
         remainingTime: TimeInterval,
         elapsedTime: TimeInterval
     ) {
+        if currentExercise.isStretch {
+            handleStretchAnswering(
+                sample: sample,
+                dt: dt,
+                roundIndex: roundIndex,
+                question: question,
+                remainingTime: remainingTime,
+                elapsedTime: elapsedTime
+            )
+            return
+        }
+
         let updatedElapsed = elapsedTime + dt
         let updatedRemaining = remainingTime - dt
         let grace = min(settings.detectionGraceDelay, settings.answeringInterval * 0.5)
@@ -477,6 +542,95 @@ public final class GameEngine {
             liveDetectedSide: liveSide,
             isHeadTurnWarning: sample.isHeadTurnedBeyondLimit
         )
+    }
+
+    private func handleStretchAnswering(
+        sample: GazeSample,
+        dt: TimeInterval,
+        roundIndex: Int,
+        question: QuizQuestion,
+        remainingTime: TimeInterval,
+        elapsedTime: TimeInterval
+    ) {
+        let updatedElapsed = elapsedTime + dt
+        let updatedRemaining = remainingTime - dt
+        let grace = min(0.45, settings.detectionGraceDelay)
+        let isInGrace = updatedElapsed < grace
+
+        let eval = StretchSignalEvaluator.evaluate(
+            sample: sample,
+            calibration: calibrationProfile,
+            exercise: currentExercise
+        )
+
+        if !isInGrace {
+            if let side = eval.detectedSide {
+                if stretchHeldSide == side {
+                    stretchHoldSeconds += dt
+                } else {
+                    stretchHeldSide = side
+                    stretchHoldSeconds = dt
+                }
+                if side == .left {
+                    stretchLeftAccumulated += dt
+                } else {
+                    stretchRightAccumulated += dt
+                }
+                if stretchZoneNotifiedSide != side {
+                    stretchZoneNotifiedSide = side
+                    feedback.trigger(.stretchZoneEntered)
+                }
+            } else {
+                stretchHoldSeconds = max(0, stretchHoldSeconds - dt * 0.5)
+                if stretchHoldSeconds <= 1e-6 {
+                    stretchHeldSide = nil
+                    stretchZoneNotifiedSide = nil
+                }
+            }
+        }
+
+        stretchHoldProgress = min(1.0, stretchHoldSeconds / currentExercise.requiredHoldSeconds)
+
+        // Immediate lock-in once the user completes the smooth 2-second stretch hold.
+        if let chosen = stretchHeldSide, stretchHoldSeconds >= currentExercise.requiredHoldSeconds - 1e-6 {
+            completeStretchRound(roundIndex: roundIndex, question: question, chosenSide: chosen)
+            return
+        }
+
+        if updatedRemaining <= 1e-6 {
+            let maxHeld = max(stretchLeftAccumulated, stretchRightAccumulated)
+            let fallbackSide: GazeSide?
+            if maxHeld >= currentExercise.minimumFallbackHoldSeconds {
+                fallbackSide = stretchLeftAccumulated >= stretchRightAccumulated ? .left : .right
+            } else {
+                fallbackSide = nil
+            }
+            completeStretchRound(roundIndex: roundIndex, question: question, chosenSide: fallbackSide)
+            return
+        }
+
+        phase = .answering(
+            roundIndex: roundIndex,
+            question: question,
+            remainingTime: updatedRemaining,
+            elapsedTime: updatedElapsed,
+            isInGracePeriod: isInGrace,
+            liveDetectedSide: isInGrace ? nil : eval.detectedSide,
+            isHeadTurnWarning: false
+        )
+    }
+
+    private func completeStretchRound(roundIndex: Int, question: QuizQuestion, chosenSide: GazeSide?) {
+        let correctSide = question.correctSide
+        let outcome: RoundOutcome
+        if let chosen = chosenSide {
+            outcome = (chosen == correctSide)
+                ? .hit(side: chosen)
+                : .miss(chosen: chosen, correct: correctSide)
+        } else {
+            outcome = .timeout(correct: correctSide)
+        }
+        completeRound(roundIndex: roundIndex, question: question, outcome: outcome)
     }
 
     private func evaluateQuizRound(roundIndex: Int, question: QuizQuestion) {
@@ -546,6 +700,9 @@ public final class GameEngine {
         }
 
         resultElapsed = 0
+        resultRemainingSeconds = settings.resultDisplayDuration
+        previousRoundWasStretch = currentExercise.isStretch
+        stretchHoldProgress = 0
         resetAnswerAccumulators()
         phase = .roundResult(roundIndex: roundIndex, question: question, outcome: outcome)
     }
@@ -567,14 +724,35 @@ public final class GameEngine {
             return
         }
 
-        startReading(roundIndex: completedRoundIndex + 1)
+        let nextRoundIndex = completedRoundIndex + 1
+        let nextExercise = settings.exerciseMode.exercise(forRound: nextRoundIndex, totalRounds: settings.totalRounds)
+        if settings.exerciseMode == .mix && nextExercise.bodyGroup != currentExercise.bodyGroup {
+            currentExercise = nextExercise
+            stretchHoldProgress = 0
+            needsReturnToCenter = false
+            feedback.trigger(.calibrationComplete)
+            phase = .exerciseTransition(
+                nextRoundIndex: nextRoundIndex,
+                exercise: nextExercise,
+                remainingTime: 2.0
+            )
+            return
+        }
+
+        startReading(roundIndex: nextRoundIndex)
     }
 
     private func startReading(roundIndex: Int) {
+        currentExercise = settings.exerciseMode.exercise(forRound: roundIndex, totalRounds: settings.totalRounds)
+        needsReturnToCenter = previousRoundWasStretch
+        stretchHoldProgress = 0
         resetAnswerAccumulators()
         resetReadingHeadSamples()
         lastCountdownBeepSecond = 0
-        let question = customQuestionProvider?() ?? questionBank.nextQuestion(level: currentLevel)
+        let question = customQuestionProvider?() ?? questionBank.nextQuestion(
+            level: currentLevel,
+            enforceBalancedSides: currentExercise.isStretch
+        )
         phase = .reading(
             roundIndex: roundIndex,
             question: question,
@@ -584,11 +762,15 @@ public final class GameEngine {
 
     private func startAnswering(roundIndex: Int, question: QuizQuestion) {
         resetAnswerAccumulators()
+        stretchHoldProgress = 0
         feedback.trigger(.guessingStarted)
+        let window = currentExercise.isStretch
+            ? max(currentExercise.minimumAnsweringWindow, settings.answeringInterval)
+            : settings.answeringInterval
         phase = .answering(
             roundIndex: roundIndex,
             question: question,
-            remainingTime: settings.answeringInterval,
+            remainingTime: window,
             elapsedTime: 0,
             isInGracePeriod: settings.detectionGraceDelay > 0,
             liveDetectedSide: nil,
@@ -601,7 +783,21 @@ public final class GameEngine {
     private func handleHeadAlignmentIfNeeded(sample: GazeSample, dt: TimeInterval) -> Bool {
         switch phase {
         case .calibration, .gazeTest, .reading, .answering:
-            if let issue = sample.alignmentIssue {
+            let effectiveIssue: HeadAlignmentIssue? = {
+                switch phase {
+                case .gazeTest:
+                    return sample.alignmentIssue
+                case .calibration:
+                    // In Neck/Back modes, posture calibration only needs face/head tracking (not eye framing).
+                    if settings.exerciseMode == .neck || settings.exerciseMode == .back {
+                        return StretchSignalEvaluator.effectiveAlignmentIssue(for: currentExercise, sample: sample)
+                    }
+                    return sample.alignmentIssue
+                default:
+                    return StretchSignalEvaluator.effectiveAlignmentIssue(for: currentExercise, sample: sample)
+                }
+            }()
+            if let issue = effectiveIssue {
                 misalignmentElapsed += dt
                 eyesClosedElapsed = 0
                 if misalignmentElapsed >= misalignmentDebounce, let target = currentResumeTarget() {
@@ -617,7 +813,7 @@ public final class GameEngine {
                     )
                 }
                 return true
-            } else if sample.isBlinking {
+            } else if !currentExercise.isStretch && sample.isBlinking {
                 misalignmentElapsed = 0
                 eyesClosedElapsed += dt
                 if eyesClosedElapsed >= eyesNotDetectedDebounce, let target = currentResumeTarget() {
@@ -651,7 +847,9 @@ public final class GameEngine {
             centerGazeYaw: calibrationProfile.centerGazeYaw,
             centerHorizontalBlend: calibrationProfile.centerHorizontalBlend,
             centerHeadYawDegrees: yaw,
-            centerHeadPitchDegrees: pitch
+            centerHeadPitchDegrees: pitch,
+            centerHeadRollDegrees: calibrationProfile.centerHeadRollDegrees,
+            centerFaceScreenX: calibrationProfile.centerFaceScreenX
         )
         let tracker = trackingService
         Task {
@@ -695,6 +893,11 @@ public final class GameEngine {
         leftGazeSeconds = 0
         rightGazeSeconds = 0
         centerGazeSeconds = 0
+        stretchHoldSeconds = 0
+        stretchHeldSide = nil
+        stretchZoneNotifiedSide = nil
+        stretchLeftAccumulated = 0
+        stretchRightAccumulated = 0
     }
 
     private func resetReadingHeadSamples() {
