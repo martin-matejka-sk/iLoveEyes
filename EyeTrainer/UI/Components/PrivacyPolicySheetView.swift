@@ -32,7 +32,7 @@ public struct PrivacyPolicySheetView: View {
 
                     policySection(
                         title: "TrueDepth Camera & Face Data",
-                        body: "iLoveEyes uses ARKit and the front TrueDepth camera exclusively to detect real-time horizontal eye-gaze direction, head tilt/turn, and torso lean during active micro-breaks. All frames are processed strictly in volatile RAM on your iPhone and discarded immediately. 0% video, photos, face meshes, or biometric identifiers are ever recorded, stored, or shared with any third party."
+                        body: "iLoveReset uses ARKit and the front TrueDepth camera exclusively to detect real-time horizontal eye-gaze direction, head tilt/turn, and torso lean during active micro-breaks. All frames are processed strictly in volatile RAM on your iPhone and discarded immediately. 0% video, photos, face meshes, or biometric identifiers are ever recorded, stored, or shared with any third party."
                     )
 
                     policySection(

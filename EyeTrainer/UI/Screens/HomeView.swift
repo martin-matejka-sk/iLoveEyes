@@ -85,7 +85,7 @@ public struct HomeView: View {
                                     .foregroundStyle(Theme.accent)
                             }
 
-                            Text("iLoveEyes")
+                            Text("iLoveReset")
                                 .font(.system(size: 30, weight: .semibold, design: .rounded))
                                 .foregroundStyle(Theme.textPrimary)
 

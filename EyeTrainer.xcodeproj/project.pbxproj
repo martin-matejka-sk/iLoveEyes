@@ -573,7 +573,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -675,7 +675,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -710,8 +710,8 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = NS3ZDT6FLR;
 				INFOPLIST_FILE = EyeTrainer/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = iLoveEyes;
-				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.";
+				INFOPLIST_KEY_CFBundleDisplayName = iLoveReset;
+				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveReset uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -734,8 +734,8 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = NS3ZDT6FLR;
 				INFOPLIST_FILE = EyeTrainer/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = iLoveEyes;
-				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.";
+				INFOPLIST_KEY_CFBundleDisplayName = iLoveReset;
+				INFOPLIST_KEY_NSCameraUsageDescription = "iLoveReset uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

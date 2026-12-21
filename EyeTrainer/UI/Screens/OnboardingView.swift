@@ -24,7 +24,7 @@ public struct OnboardingView: View {
                         Image(systemName: "eye")
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Theme.accent)
-                        Text("iLoveEyes")
+                        Text("iLoveReset")
                             .font(.headline.weight(.semibold))
                             .foregroundStyle(Theme.textPrimary)
                     }

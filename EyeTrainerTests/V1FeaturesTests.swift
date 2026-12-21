@@ -194,19 +194,19 @@ final class V1FeaturesTests: XCTestCase {
         XCTAssertTrue(ranOnMain, "UNUserNotificationCenterDelegate completionHandler must execute on MainThread")
     }
 
-    func testILoveEyesBrandingSummaryLabelsAndLegacyUserDefaultsCompatibility() throws {
-        // 1. Display name in app host bundle must be iLoveEyes while Bundle ID stays unchanged
-        XCTAssertEqual(Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String, "iLoveEyes")
+    func testILoveResetBrandingSummaryLabelsAndLegacyUserDefaultsCompatibility() throws {
+        // 1. Display name in app host bundle must be iLoveReset while Bundle ID stays unchanged
+        XCTAssertEqual(Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String, "iLoveReset")
         XCTAssertEqual(Bundle.main.bundleIdentifier, "sk.matejka.iloveeyes.app")
 
-        // 2. All 13 localizations use iLoveEyes and clean summary labels without (+1)/(0)
+        // 2. All 13 localizations use iLoveReset and clean summary labels without (+1)/(0)
         for lang in AppLanguage.allCases {
             let disclaimer = L10n.t(.disclaimerText, lang: lang)
             let hwBody = L10n.t(.trueDepthRequiredBody, lang: lang)
-            XCTAssertTrue(disclaimer.contains("iLoveEyes"), "Missing iLoveEyes in disclaimer for \(lang)")
-            XCTAssertFalse(disclaimer.contains("iLoveReset"), "Stale iLoveReset in disclaimer for \(lang)")
-            XCTAssertTrue(hwBody.contains("iLoveEyes"), "Missing iLoveEyes in trueDepthRequiredBody for \(lang)")
-            XCTAssertFalse(hwBody.contains("iLoveReset"), "Stale iLoveReset in trueDepthRequiredBody for \(lang)")
+            XCTAssertTrue(disclaimer.contains("iLoveReset"), "Missing iLoveReset in disclaimer for \(lang)")
+            XCTAssertFalse(disclaimer.contains("iLoveEyes"), "Stale iLoveEyes in disclaimer for \(lang)")
+            XCTAssertTrue(hwBody.contains("iLoveReset"), "Missing iLoveReset in trueDepthRequiredBody for \(lang)")
+            XCTAssertFalse(hwBody.contains("iLoveEyes"), "Stale iLoveEyes in trueDepthRequiredBody for \(lang)")
 
             XCTAssertFalse(L10n.t(.hitsLabel, lang: lang).contains("(+1)"), "Unexpected (+1) in hitsLabel for \(lang)")
             XCTAssertFalse(L10n.t(.missesLabel, lang: lang).contains("(0)"), "Unexpected (0) in missesLabel for \(lang)")

@@ -1,1 +1,1 @@
-"NSCameraUsageDescription" = "iLoveEyesは2分間の休憩中に左右の視線、頭の動き、上半身の傾きを検出するためTrueDepthカメラを使用します。処理は100%端末内で完結し、映像の保存や送信は一切行いません。";
+"NSCameraUsageDescription" = "iLoveResetは2分間の休憩中に左右の視線、頭の動き、上半身の傾きを検出するためTrueDepthカメラを使用します。処理は100%端末内で完結し、映像の保存や送信は一切行いません。";

@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>iLoveEyes</string>
+	<string>iLoveReset</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -23,7 +23,7 @@
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>NSCameraUsageDescription</key>
-	<string>iLoveEyes uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.</string>
+	<string>iLoveReset uses the front TrueDepth camera to detect left/right eye gaze, head movement, and torso lean during your micro-breaks. 100% processed on-device — no video or images are ever stored or sent.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
