@@ -34,6 +34,7 @@
 		54DBE89C31F5A0435A0A37EC /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E50D23A2AEAB512858E8E5 /* SessionSummaryView.swift */; };
 		59A910E8A8858462C0452264 /* QuestionBankQualityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BB956EBF5D95FCF3933AF1 /* QuestionBankQualityTests.swift */; };
 		5BC14DD83F3DD474DE70CB02 /* BreakReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CF01C56410EF6CDDA9655D /* BreakReminderService.swift */; };
+		66C8F45BAF3019914038A49D /* AppStoreScreenshotCaptureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AEBE1456F4427660942CC43 /* AppStoreScreenshotCaptureTests.swift */; };
 		69D48AFBAD5DE9972EFD48CB /* ExerciseMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001E0DBE3237622157ABECC6 /* ExerciseMode.swift */; };
 		77E7F4109DC32B22C2DE20BD /* EyeTrainerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48BD62497CB97C3CBF195768 /* EyeTrainerApp.swift */; };
 		79E9AD9D4B05EDADAD8AC9B0 /* questions_fr.json in Resources */ = {isa = PBXBuildFile; fileRef = 396E73A5FCF805F470D5D541 /* questions_fr.json */; };
@@ -91,6 +92,7 @@
 		195FA53C44D22FDB45127499 /* questions_cs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_cs.json; sourceTree = "<group>"; };
 		1B567F02A5A407089980AA1B /* questions_ko.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_ko.json; sourceTree = "<group>"; };
 		24B96119D125950D83FB6EB1 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		2AEBE1456F4427660942CC43 /* AppStoreScreenshotCaptureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreScreenshotCaptureTests.swift; sourceTree = "<group>"; };
 		324E0B34B97AD72E8ECB375B /* sk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sk; path = sk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		32F80CBFEB44AFB1BB3BCDEB /* PrivacyPolicySheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicySheetView.swift; sourceTree = "<group>"; };
 		396E73A5FCF805F470D5D541 /* questions_fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = questions_fr.json; sourceTree = "<group>"; };
@@ -306,6 +308,7 @@
 		C45023B6185315DB5FBB5C10 /* EyeTrainerTests */ = {
 			isa = PBXGroup;
 			children = (
+				2AEBE1456F4427660942CC43 /* AppStoreScreenshotCaptureTests.swift */,
 				6C26AC9D3D4C694EA2DFC759 /* CalibrationCollectorTests.swift */,
 				D25908D9D251EA4BA29C312B /* GameEngineTests.swift */,
 				9C1C3B8CE1246D5CADB4296F /* GazeSignalProcessorTests.swift */,
@@ -496,6 +499,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				66C8F45BAF3019914038A49D /* AppStoreScreenshotCaptureTests.swift in Sources */,
 				067D0017C8D35BE457038DA2 /* CalibrationCollectorTests.swift in Sources */,
 				CD99A0A9753954DD45604A04 /* GameEngineTests.swift in Sources */,
 				DF6A404205F355CAA15778BC /* GazeSignalProcessorTests.swift in Sources */,

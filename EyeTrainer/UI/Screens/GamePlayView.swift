@@ -91,10 +91,12 @@ public struct GamePlayView: View {
                 .ignoresSafeArea()
 
                 #if DEBUG
-                Rectangle()
-                    .fill(Theme.surfaceElevated.opacity(0.45))
-                    .frame(width: 1)
-                    .ignoresSafeArea()
+                if mockService != nil {
+                    Rectangle()
+                        .fill(Theme.surfaceElevated.opacity(0.45))
+                        .frame(width: 1)
+                        .ignoresSafeArea()
+                }
                 #endif
             }
 

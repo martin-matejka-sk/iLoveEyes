@@ -919,4 +919,21 @@ public final class GameEngine {
         gazeTestCompleteElapsed = 0
         lastHeadWarningTime = -10
     }
+
+    #if DEBUG
+    public func configureForScreenshotPreview(
+        phase: GamePhase,
+        exercise: RoundExerciseType,
+        stretchHoldProgress: Double = 0,
+        stats: SessionStats = SessionStats(),
+        liveNormalizedDeflection: Double = 0
+    ) {
+        self.phase = phase
+        self.currentExercise = exercise
+        self.stretchHoldProgress = stretchHoldProgress
+        self.stats = stats
+        self.liveNormalizedDeflection = liveNormalizedDeflection
+        self.latestSample = nil
+    }
+    #endif
 }
